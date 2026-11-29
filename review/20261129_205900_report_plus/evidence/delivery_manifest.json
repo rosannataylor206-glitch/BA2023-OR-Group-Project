@@ -1,0 +1,30 @@
+{
+  "status": "COMPLETE_FOR_AUTHORIZED_LOCAL_MANUSCRIPT_REVISION",
+  "recorded_at": "2026-11-29T22:27:16.731176+08:00",
+  "deliverables": [
+    {
+      "file": "review\\20261129_205900_report_plus\\Lunar_Colony_Report_Plus.docx",
+      "sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207",
+      "rendered_pages": 38,
+      "course_counted_pages": 25,
+      "qc": "evidence/report_final_qc.json"
+    },
+    {
+      "file": "review\\20261129_205900_report_plus\\修改说明与后续完善计划.docx",
+      "sha256": "7660a738bf9d2f46fefb2b4f0c86dd7fe6c56ecb3013501b828215821527387a",
+      "rendered_pages": 43,
+      "qc": "evidence/change_note_final_qc.json"
+    }
+  ],
+  "matrix_items": 21,
+  "parent_comments": 84,
+  "core_trace_items": 26,
+  "object_dispositions": 34,
+  "original_files_unchanged": 356,
+  "original_changes": [],
+  "independent_verdict": "APPROVED",
+  "independent_record_sha256": "c2771a44a22ab9877ade9b76f2857a219ee7d7d118e9416c5a6b44281bf70b36",
+  "user_deferred": "Cover identities/course/group/section to be supplied manually by the user before submission.",
+  "scope": "Final exact-file manuscript acceptance and local evidence only. No blanket research-gate approval, human submission authorization or rubric Excellent is claimed.",
+  "git_observation": "evidence/git_end.json; this agent performed only read-only git observations."
+}

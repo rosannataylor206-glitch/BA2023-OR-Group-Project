@@ -1,0 +1,1339 @@
+{
+  "verdict": "APPROVED",
+  "approval_scope": "仅批准本最终SHA英文Report及本轮闭环证据的受控文稿修订范围。不是全模型/全课程Gate6、人类或跨模型审批、Excellent评分、工程实施或最终课程提交批准。",
+  "reviewed_at": "2026-11-29T22:13:40.349555+08:00",
+  "candidate": "review/20261129_205900_report_plus/Lunar_Colony_Report_Plus.docx",
+  "candidate_sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207",
+  "pdf": "renders/Report_candidate7.pdf",
+  "pdf_sha256": "c5db27c1c26389791459d7ea02059c48b39e89244e931bf051ce0f0ea1b9fc47",
+  "reviewer": {
+    "agent": "/root/independent_plus_review",
+    "relationship": "本轮唯一未参与改稿的只读子Agent；没有撰写或编辑Report、核心代码或原始材料；只提出意见和创建这两份记录。",
+    "same_model_family_as_author": true,
+    "human_reviewer": false,
+    "cross_model_review": false,
+    "additional_agents_spawned": false
+  },
+  "branch": "feature/paper/huawei-report-20261128",
+  "initial_revision_base_commit": "2b17ce5e593960814f080df8374f37b0f055dd62",
+  "parent_commit": "8a4fb3e556a5d33490636a9538a25240e81178ab",
+  "candidate_committed": false,
+  "git_note": "当前HEAD与初始记录不同；本审阅者仅只读确认，不归因、不提交、不推送，候选按文件SHA绑定。",
+  "prior_candidates": [
+    {
+      "version": "candidate5",
+      "sha256": "9e495d9875ff34d69a4987ced795095677abb351ec7c9bde99bfb6718ba65e49",
+      "review_state": "首轮中期检查未形成最终批准；同一审阅者后续复验"
+    },
+    {
+      "version": "candidate6",
+      "sha256": "0ffd9ebbfe51d140a1d1f5bad372a7172ad477324b6d6eaa5fc28c32b3b718ec",
+      "review_state": "正文、数学、闭环和全部页面已实际复核；最终批准暂缓到元数据清理后"
+    }
+  ],
+  "skills_read": [
+    "AGENTS.md",
+    ".agents/skills/apmcm-independent-review/SKILL.md",
+    ".agents/skills/apmcm-research-philosophy/SKILL.md",
+    ".agents/report-knowledge/OR_ADAPTATION.md",
+    "宿主documents与pdf Skill：只读结构和实际清晰渲染检查"
+  ],
+  "actual_scope": [
+    "直接读取指定教师DOCX和原题PDF，全文核读英文正文/附录、表格、公式，核对Q1–Q5及摘要、结论、单页Agency Letter。",
+    "直接对照physics/construction/water/joint/cost-environment原证明和相关源码；关键数字从原始joint/water/sensitivity JSON及阶段注册表独立复算，没有以作者facts、作者声明或旧PASS替代。",
+    "实际执行本记录保存的标准库独立复算源码：13,728×5预算和代理量、88建设基线整数期限、关键供水证书/设备、代表政策阶段与差额、19点敏感性重选、同约束电网筛选和六CSV。",
+    "读取主Agent隔离复跑的实际记录、日志和源哈希；九命令的运行主体是主Agent，不冒称由本子Agent再次执行。",
+    "原矩阵21条与保存原记录逐条比对；父稿原始84条批注与处置逐条文本核对并阅读全部动作，重要数学/数值/缺项直接回查原证据；抽查原对象及核心内容去向。",
+    "候选5的37张150dpi清晰单页逐页目视；候选6的22个变化页面重新逐页目视，16个相同PNG按完整SHA复用；候选7全部38张PNG再逐项SHA核对，全部与候选6相同。",
+    "最终DOCX全XML的批注/锚点/修订、REF目标、数学对象、字体、行距、纸张；实际PDF计页及机构信边界；candidate6→7逐ZIP成员差异和元数据清理。",
+    "六个引用的元数据及实际使用主张所必需的一手原内容；正文和References双向核对；无Wikipedia。",
+    "按启动清单逐项重新计算356个原始文件SHA，均无变化；核对20个原程序PY与隔离副本一致。"
+  ],
+  "not_checked": [
+    "没有由本子Agent再次执行整套九条项目复跑命令、全部ODE积分或192条供水路径；这些只查实际输出/日志。本记录另有真实独立算术。",
+    "没有逐行形式验证全部核心代码、全部可能事件日历或从零独立重证明整个模型；有限算术一致性不等于无条件最优性或现实有效性证明。",
+    "实际2050技术、三维窗口、结构/核安全、外部仓储/接收设施部署与更新物流、长期价格/寿命、水质、额外农业/工业/冷却需求和完整LCA没有取得外部有效性认证。",
+    "179000t/year题意未取得官方澄清；只核准确披露现行每港情景，未改模型。",
+    "真实Rubrics、Excellent评分、共同作者人工签核、最终课程身份/提交命名/日期/AI政策适用性不属本次认证范围；封面身份字段按用户最新指令后续人工完成。",
+    "中文《修改说明与后续完善计划.docx》的最终完整渲染及交付一致性由主Agent另做，本子Agent不冒称已审其尚未冻结的最终版。"
+  ],
+  "page_and_structure": {
+    "total_physical_pages": 38,
+    "counted_physical_pages": [
+      2,
+      26
+    ],
+    "counted_pages": 25,
+    "cover_page": 1,
+    "letter_page": 26,
+    "references_pages": [
+      27
+    ],
+    "appendix_physical_pages": [
+      28,
+      38
+    ],
+    "abstract_and_contents_included_in_limit": true,
+    "format": "两节A4 11906×16838 twips；四边1440twips=2.54cm；Normal TNR12、line480 auto双倍行距。可见非数学文字均TNR12，Cambria Math及数学下标另计。",
+    "native_math_objects": 116,
+    "numbered_display_equation_paragraphs": 18,
+    "other_math_objects": 98,
+    "tables": 13,
+    "pictures": 5,
+    "comments": 0,
+    "unresolved_revisions": 0,
+    "bookmarks": 82,
+    "duplicate_bookmarks": 0,
+    "unresolved_REF_PAGEREF_targets": 0,
+    "internal_placeholders_or_local_paths_found": 0,
+    "visual_exact_reuse_from_c5_to_c6": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      26,
+      27,
+      29
+    ],
+    "visual_changed_pages_viewed_again_c6": [
+      3,
+      6,
+      11,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "c7_all_38_png_sha_identical_to_c6": true,
+    "c7_all_pdf_page_text_identical_to_c6": true,
+    "uninspected_final_pages": [],
+    "visual_observations": "公式1–18、表1–13、图1–5及续页表头可读；无裁切、重叠、乱码或空白页。Table13一个科学记数上界在单元格内两行完整显示，未损失数字。",
+    "metadata_delta_c6_to_c7": {
+      "changed_zip_members": [
+        "docProps/core.xml"
+      ],
+      "created": "2026-11-29T14:09:24Z",
+      "lastModifiedBy_empty": true,
+      "other_zip_member_bytes_unchanged": true
+    }
+  },
+  "findings": [
+    {
+      "id": "IR-01",
+      "severity": "P2 Minor",
+      "status": "RESOLVED",
+      "origin": "主Agent先提示，本审阅者自行核文与核页确认",
+      "location": "§2.2，物理6页",
+      "issue": "900/450 s曾误称impulses，量纲应为specific impulses。",
+      "evidence": "physics_v9证明及chosen_mission Isp字段；最终正文和Appendix B一致。",
+      "repair": "改specific impulses，参数不变。",
+      "acceptance": "候选6已复验，候选7对应正文成员字节相同；已修复并验证。"
+    },
+    {
+      "id": "IR-02",
+      "severity": "P2 Minor",
+      "status": "RESOLVED",
+      "origin": "主Agent先提示，本审阅者逐页目视确认",
+      "location": "候选5 Table6物理17–18页；最终物理17页",
+      "issue": "Construction被拆成Constructio/n。",
+      "evidence": "两版清晰PNG直接目视；最终完整表头及三条策略可读，数据不变。",
+      "repair": "调列宽并重排。",
+      "acceptance": "不拆词，数字/路线含义不变且计页25；已修复并验证。"
+    },
+    {
+      "id": "IR-03",
+      "severity": "P2 Minor",
+      "status": "RESOLVED",
+      "origin": "§3.5由主Agent先提示，Appendix残留由本审阅者补充定位",
+      "location": "§3.5物理11页；Appendix A物理28、30页",
+      "issue": "e_E/e_L/e_R/u_R/e_P、Q_E/r_E、n_site和H_op残留代码式下划线。",
+      "evidence": "候选5文本/清晰页面；最终目标量转原生数学下标，定义、单位和值保持。",
+      "repair": "转可编辑数学下标，保留必要代码常数和复现文件名。",
+      "acceptance": "新稿可读、下标完整且未改索引/乘法含义；已修复并验证。"
+    },
+    {
+      "id": "IR-04",
+      "severity": "P2 Minor",
+      "status": "RESOLVED",
+      "origin": "本审阅者独立发现",
+      "location": "Appendix A.2物理30页，FIFO接收段",
+      "issue": "旧h_rx说明没有精确区分开放日服务和日历日上界，也未显式给h充分条件。",
+      "evidence": "proofs/water_v8_reference.md §4、reference/water_v8.py:101–132；独立复算Bq=14、最小正h=11、M=34。",
+      "repair": "明确B_rx/B_q、严格接收余量、最小正日历日及m_rx[h_rx−b_Brx(h_rx)]≥B_q，再给M=u+h_rx−1。",
+      "acceptance": "新稿与原证明/源码一致，原结果未变；已修复并验证。"
+    },
+    {
+      "id": "IR-05",
+      "severity": "P2 Minor",
+      "status": "RESOLVED",
+      "origin": "本审阅者独立发现",
+      "location": "comment_dispositions.json C10/C11；相关C12",
+      "issue": "结果导出和模型依据曾被误配通用JPL/比冲动作和位置。",
+      "evidence": "与父稿comments.xml逐条核对；原始84条文本保留，最终各动作与原来源相符。",
+      "repair": "C10指§5.1/Table8/AppendixD；C11指§3/§5/AppendixA/D；C12指物理假设。",
+      "acceptance": "动作、证据和新位置与批注语义对应；已修复并验证。"
+    },
+    {
+      "id": "IR-06",
+      "severity": "P2 Minor",
+      "status": "RESOLVED",
+      "origin": "主Agent最终元数据检查发现，本审阅者独立差异确认",
+      "location": "docProps/core.xml",
+      "issue": "模板created遗留2013年、Word自动写入本机显示名。",
+      "evidence": "c6/c7 ZIP成员逐项比较，只有core.xml变化；最终created为实际新文件日期，lastModifiedBy为空。",
+      "repair": "只清理元数据，其他ZIP成员不变，Word只读导出并重绑SHA。",
+      "acceptance": "38页PDF逐页文本相同、38张PNG SHA全部相同；已修复并验证。"
+    }
+  ],
+  "open_findings": [],
+  "new_unresolved_P0_P1": 0,
+  "closure_checks": {
+    "historical_matrix_rows": 21,
+    "all_original_matrix_records_preserved": true,
+    "parent_comments": 84,
+    "disposition_rows": 84,
+    "all_original_comment_text_preserved": true,
+    "all_dispositions_read": true,
+    "corrected_mapping": [
+      "C10",
+      "C11",
+      "C12"
+    ],
+    "important_items_directly_checked": [
+      "同批joint缺口C33",
+      "公式与4Q/5Q/6Q",
+      "固定份额/重选",
+      "毛净水量与硬件",
+      "同约束环境零可行",
+      "敏感性目录范围",
+      "真实一页信",
+      "引文实际用途"
+    ],
+    "assessment": "21项均有本轮有证据处置，84条均有语义相符处置；没有用泛泛局限替代必答任务或已确认数学/数值错误修复。仅适用于本轮文稿范围。"
+  },
+  "source_hashes": {
+    "XZY修改report版/Lunar_Colony_Report_With_Comments (1).docx": "411057713df8376a6f4d5759ec9787535186c2fb322754e162411827b701539d",
+    "3. BUS2003_Group Assignment Guideline (4).docx": "9433d595fe7077dc1eed0569a45a1e2382e85f2ce1d29554e4c824686c7660a5",
+    "MCM_B_v9_建模/MCM_B_v9/evidence/2026_MCM_Problem_B.pdf": "bbb6efb682e2d4a3cfb4a4170adfdd9184c294f549e03c7ed415dd819bb827ca",
+    "construction_v9.py": "410e75baf3b707c1bdc9ee987ea481193aa261e8a3855d8f68e56f3b1327dd3e",
+    "water_v9.py": "f8d99cdff9ae55e77e508190b069502929907e6e570e6ed0929f167e6bae22a2"
+  },
+  "raw_result_hashes": {
+    "joint_v9.json": "1623a6a2955e85feb824dc3e2a293788391bc94b0f21842c96fc05bcea0694c2",
+    "water_v9.json": "fe368306c82e760da1a1e9f44fc7b0d75397485215f2f55e5510ccff18780639",
+    "sensitivity_v9.json": "4c45706fb0685720332a802669ed1d024b9d3b1a4220feafd2832d3be09ddb5c",
+    "phases_v9.json": "eda270d2650f3e653089850ca17dc3c33f2dd7f430554c37a4c8415963bb586e"
+  },
+  "source_protection": {
+    "original_files_rehashed": 356,
+    "changed_or_missing": [],
+    "originals_written_by_reviewer": false,
+    "original_program_py_compared": 20,
+    "isolated_source_differences": 0
+  },
+  "reference_support_checks": [
+    {
+      "source": "COMAP原题",
+      "read": "用户指定本地PDF三页，研究任务和p1–2数值",
+      "support": "任务规模、2050、三港、Q1–Q5；不为未来日历或最优性背书"
+    },
+    {
+      "source": "Houts et al.",
+      "url": "https://ntrs.nasa.gov/citations/20190032556",
+      "read": "NASA一手元数据和摘要",
+      "support": "作者、2019-10-21、presentation身份及初始900 s概念；不认证本组载具"
+    },
+    {
+      "source": "JPL",
+      "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+      "read": "官方参数表",
+      "support": "Earth/Moon GM、86164.09054 s恒星日；不替代365日物流约定"
+    },
+    {
+      "source": "Le Boudec/Thiran",
+      "url": "https://link.springer.com/book/10.1007/3-540-45318-0",
+      "support_url": "https://leboudec.github.io/netcal/latex/netCalBook.pdf",
+      "read": "出版社原版元数据及作者在线2022版§1.4.3 Theorem1.4.6与rate–latency例",
+      "support": "串接最小率、延迟和；不冒称通读2001印本，不替代团队4Q/5Q/6Q证明"
+    },
+    {
+      "source": "NASA Glenn",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "read": "原页面推导和Isp关系",
+      "support": "理想指数质量比，不认证结构、轨道或发动机"
+    },
+    {
+      "source": "Peet v2",
+      "url": "https://arxiv.org/abs/2008.05244",
+      "support_url": "https://arxiv.org/html/2008.05244v2",
+      "read": "一手元数据、摘要与章节定位，未通读全文",
+      "support": "轨道平面和对齐限制背景；不把项目月球数值归给该文"
+    }
+  ],
+  "independent_recalculation": {
+    "method": "审阅者从原题/证明/源码输入重写标准库算术；不导入项目业务模块、不调用作者facts或27项检查脚本。源码是本次实际执行版本，independently_check(root)参数为仓库根目录。",
+    "python_executable": "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\venv\\Scripts\\python.exe",
+    "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "execution_exit_code": 0,
+    "elapsed_seconds": 1.633273300016299,
+    "tolerances": {
+      "dot_product_relative": 1e-12,
+      "dot_product_absolute": 0.000001,
+      "CSV_relative": 1e-9,
+      "CSV_absolute": 0.000001,
+      "construction_days": "整数精确相同",
+      "phase_days_absolute": 1e-7
+    },
+    "source_code": "from pathlib import Path\nimport json,math,csv,functools,time,sys\nfrom datetime import datetime\nfrom zoneinfo import ZoneInfo\ndef independently_check(root):\n p=Path(root)/'review/20261129_205900_report_plus/isolated/program/results'\n j=json.loads((p/'joint_v9.json').read_text(encoding='utf8')); w=json.loads((p/'water_v9.json').read_text(encoding='utf8')); ph=json.loads((p/'phases_v9.json').read_text(encoding='utf8'))\n defs=j['cost_environment_definitions']\n ck=['earth_electricity_USD_kWh','lift_nonenergy_USD_kg','E_propellant_procurement_USD_kg','R_flight_services_USD','E_hull_manufacture_USD','E_flight_overhaul_USD','water_module_manufacture_USD','tank_manufacture_USD','lunar_electricity_USD_kWh','lunar_power_capacity_USD_kW','warehouse_capacity_USD_t','receiving_slot_capacity_USD','harbour_annual_upkeep_USD','R_site_annual_upkeep_USD','E_hull_annual_upkeep_USD','warehouse_annual_upkeep_USD_t','receiving_slot_annual_upkeep_USD']\n fk=['E_energy_kWh','E_new_lift_t','E_propellant_t','R_launches','E_hulls_initial','E_flights','water_modules','tanks','lunar_energy_kWh','lunar_power_capacity_kW','warehouse_capacity_t','lunar_receiving_slots','harbour_service_years','R_site_service_years','hull_service_years','warehouse_t_years','receiving_slot_years']\n ek=['earth_grid_CO2_kg_kWh','R_direct_launch_CO2_kg','R_upstream_CO2_proxy_kg','E_propellant_production_CO2_proxy_kg_kg','lunar_energy_upstream_CO2_proxy_kg_kWh']; ef=['E_energy_kWh','R_launches','R_launches','E_propellant_t','lunar_energy_kWh']\n scales=[1,1000,1000]+[1]*14; escales=[1,1,1,1000,1]; scenarios={}\n for sn,over in defs['scenarios'].items():\n  co={k:v['central']for k,v in defs['cost_coefficients'].items()}; en={k:v['central']for k,v in defs['environment_coefficients'].items()}\n  co.update({k:v for k,v in over.items()if k in co});en.update({k:v for k,v in over.items()if k in en});scenarios[sn]=(co,en)\n err=[0.,0.];count=0\n for x in j['candidates']:\n  assert all(v>=0 for v in x['features'].values())\n  for sn,(co,en)in scenarios.items():\n   vals=[math.fsum(co[a]*x['features'][b]*s for a,b,s in zip(ck,fk,scales)),math.fsum(en[a]*x['features'][b]*s for a,b,s in zip(ek,ef,escales))]\n   for k,(v,key)in enumerate(zip(vals,['cost_usd','CO2proxy_kg'])):\n    ref=x['scenarios'][sn][key];err[k]=max(err[k],abs(v-ref)/max(1,abs(ref)));assert math.isclose(v,ref,rel_tol=1e-12,abs_tol=1e-6)\n   count+=1\n fs=[x for x in j['candidates']if x['mode']=='fault'and x['mission_key']==j['default_mission_key']]\n lo=min(fs,key=lambda x:x['scenarios']['central']['cost_usd']);fast=min(fs,key=lambda x:(x['habitation_upper_days'],x['scenarios']['central']['cost_usd']));stock=min((x for x in fs if x['water_id']=='stock_all'),key=lambda x:x['scenarios']['central']['cost_usd']);sel={}\n for label,x in [('budget',lo),('shortest',fast),('stock',stock)]:\n  b=next(b for b in j['construction_baselines']if b['mission_key']==x['mission_key']and b['mode']==x['mode']and b['construction_E_share']==x['construction_E_share']);ps=[ph['phases'][k]for k in x['phase_ids']]\n  for a,z in zip(ps,ps[1:]):assert math.isclose(a['start_day']+a['duration_upper_days'],z['start_day'],abs_tol=1e-7)\n  assert math.isclose(ps[-1]['start_day']+ps[-1]['duration_upper_days'],x['habitation_upper_days'],abs_tol=1e-7)\n  assert math.isclose(sum(t['duration_upper_days']for t in ps[1:]),x['additional_preposition_upper_days'],abs_tol=1e-7)\n  sel[label]={'id':x['id'],'construction_E_share':x['construction_E_share'],'preposition_E_share':x['preposition_E_share'],'water_id':x['water_id'],'cost_T_USD':x['scenarios']['central']['cost_usd']/1e12,'proxy_Gt':x['scenarios']['central']['CO2proxy_kg']/1e12,'habitation_days':x['habitation_upper_days'],'habitation_years':x['habitation_upper_days']/365,'preparation_days':x['additional_preposition_upper_days'],'extra_budget_B_USD':(x['scenarios']['central']['cost_usd']-b['scenarios']['central']['cost_usd'])/1e9,'extra_days_after_material':x['habitation_upper_days']-x['generic_construction_delivery_upper_days'],'phases':[[t.get('label',t['kind']),t['start_day'],t['duration_upper_days']]for t in ps]}\n screens={}\n for sn in ['central','low_carbon_grid','high_carbon_grid']:\n  ok=[x for x in fs if x['habitation_upper_days']<=350*365 and x['scenarios'][sn]['CO2proxy_kg']<=2.81e12];b=min(ok,key=lambda x:x['scenarios'][sn]['cost_usd'])if ok else None\n  screens[sn]={'count':len(ok),'best':[b['scenarios'][sn]['cost_usd']/1e12,b['habitation_upper_days']/365,b['scenarios'][sn]['CO2proxy_kg']/1e12]if b else None}\n bud=lambda n,B,P=365:B*(n//P)+min(B,n%P)\n @functools.lru_cache(None)\n def rx(l,u,dt,m,B,P=365):\n  assert m*(1-B/P)>1/dt\n  bq=max(math.ceil((n+u-l)/dt)-m*((n-1)-bud(n-1,B,P))for n in range(1,math.lcm(P,dt)+1));h=next(i for i in range(1,P*math.ceil(bq/(m*(P-B)))+1)if m*(i-bud(i,B,P))>=bq);return u+h-1,bq,h\n hs=[]\n for b in j['construction_baselines']:\n  t=ph['transports'][ph['phases'][b['phase_ids'][0]]['entries'][0]['transport_ref']];x=t['inputs'];P=x['period_days'];m=j['missions'][b['mission_key']];chi=m['return_dry_per_net_cargo'];g=1+(m['beta_outbound_per_net_cargo']-chi-1)/(1-x['propellant_storage_loss_fraction']);L=x['lift_t_year_per_harbour']/P*(1-x['lift_closed_days']/P)\n  Tl=x['lift_closed_days']/(1-x['lift_closed_days']/P)+1;Tp=(1+x['port_closed_days'])/(1-x['port_closed_days']/P)+1\n  rE=min(L/g,x['E_payload_t']*(1/x['E_delta_days']-x['E_closed_days']/P),x['E_payload_t']*(1-x['port_closed_days']/P));rR=min(x['R_payload_t']*(x['rocket_flights_per_site_year']-x['R_closed_days'])/P,2*x['R_payload_t']*(1-x['port_closed_days']/P))\n  Te=Tl+x['climber_transit_days']+(1+x['E_closed_days'])/(1/x['E_delta_days']-x['E_closed_days']/P)+1+m['outbound_ready_to_touchdown_days_integer_scenario']+x['E_delivery_jitter_days']+Tp;Tr=(1+x['R_closed_days'])/((x['rocket_flights_per_site_year']-x['R_closed_days'])/P)+1+x['direct_delivery_days']+Tp\n  M,_,_=rx(m['outbound_ready_to_touchdown_days_integer_scenario'],m['outbound_ready_to_touchdown_days_integer_scenario']+x['E_delivery_jitter_days'],x['E_delta_days'],1,x['port_closed_days']);F=math.ceil((M+m['return_tail_upper_days']+x['hull_activation_days'])/x['E_delta_days']);out=[]\n  for route,share,n,Q,r,T,jj,hh in [('E',b['construction_E_share'],3,x['E_payload_t'],rE,Te,x['cargo_losses_E_per_harbour_year'],x['hull_losses_E_per_harbour_year']),('R',1-b['construction_E_share'],10,x['R_payload_t'],rR,Tr,x['cargo_losses_R_per_site_year'],0)]:\n   if share==0:continue\n   a1=chi*Q*hh/(P*L)if route=='E'else 0.;a0=Tl+x['climber_transit_days']+chi*Q*(F+(hh+1 if hh else 0))/L+1 if route=='E'else 0.;v=r*(1-a1)-Q*jj/P;k=r*(a0+T+1)+4*Q+Q*jj;assert v>0;out.append(math.ceil((1e8*share/n+k)/v))\n  assert max(out)==b['generic_construction_delivery_upper_days'];hs.append([b['id'],b['mode'],b['mission_key'],b['construction_E_share'],max(out)])\n fixed=[]\n for s in [0,.3,1]:\n  d=[next(b['generic_construction_delivery_upper_days']for b in j['construction_baselines']if b['mission_key']==j['default_mission_key']and b['mode']==mode and b['construction_E_share']==s)for mode in ['ideal','fault']];fixed.append([s,d,(d[1]-d[0])/365,100*(d[1]-d[0])/d[0]])\n wc=next(c for c in w['fault']if c['id']=='recycle_0.98_E_every2days');c=wc['components'][0];G=c['G_t_day'];eta=c['eta'];Q=c['Q'];M,bq,h=rx(5,24,2,4,7)\n A=lambda n:(1-eta)*G*n+min(eta*G*(bud(n,10)+10),eta*G*max(10,bud(n,7)+bud(n,3)+bud(n,3)))+Q*bud(n,1)+1000*bud(n,1);S=lambda n:Q*max(0,n//2-bud(n,60))\n end=max(M+math.ceil(61/(.5-60/365)),365*math.ceil(10/3))+math.lcm(365,2);nstar=max(range(M,end+1),key=lambda n:A(n)-S(n-M));raw=Q+A(nstar)-S(nstar-M);safe=math.ceil((raw+.25*G)/500)*500;nm=1+math.ceil(eta*G*365/(25*355));nf=1+math.ceil((safe+G)/1000);nr=1+math.ceil(G*11/1000);annual=math.floor(((1-eta)*G*365+eta*G*10+Q+1000)/Q);fleet=math.ceil((M+15+2)/2)+1\n assert math.isclose(raw,c['certificate']['reserve_t'],abs_tol=1e-7)\n assert [safe+G,nm,nf,nr,annual,fleet]==[wc[k]for k in ['initial_lunar_water_t','processing_modules','fresh_tank_compartments','raw_tank_compartments','annual_E_departures','operating_E_fleet']]\n water={'G':G,'gross_year':G*365,'net_94':.06*G*365,'net_98':.02*G*365,'Bq':bq,'h':h,'M':M,'finite_end':end,'nstar':nstar,'reserve_raw':raw,'rounded_reserve':safe,'initial':safe+G,'stock_only':G*365+1000,'reduction_pct':100*(1-(safe+G)/(G*365+1000)),'modules':nm,'fresh':nf,'raw':nr,'batches':annual,'hulls':fleet,'plant_power_kW':nm*100,'power_units':math.ceil(nm*100/40)+1,'power_mass_t':(math.ceil(nm*100/40)+1)*6}\n m=j['missions'][j['default_mission_key']];at=math.exp(m['tug_delta_v_each_way_km_s']/(.00980665*900));al=math.exp(m['lander_delta_v_each_way_km_s']/(.00980665*450));beta=at*(al*(1+.2*al)+.2+.4*(at-1));assert beta==m['beta_outbound_per_net_cargo']\n sn=json.loads((p/'sensitivity_v9.json').read_text(encoding='utf8'));srows=[]\n for case in sn['cases']:\n  ps=[x for x in sn['policies']if x['id'].startswith(case['point_id']+'__')]\n  if case['integrated_warehouse_limit_t']is not None:ps=[x for x in ps if x['features']['warehouse_capacity_t']<=case['integrated_warehouse_limit_t']+1e-8]\n  if case['integrated_power_limit_kW']is not None:ps=[x for x in ps if x['required_water_plant_power_kW']<=case['integrated_power_limit_kW']+1e-8]\n  assert len(ps)==case['integrated_feasible_policies']\n  for s,rec in case['best_by_coefficient_scenario'].items():assert rec is None if not ps else math.isclose(min(x['scenarios'][s]['cost_usd']for x in ps),rec['cost_USD'],abs_tol=1e-5,rel_tol=0)\n  b=min(ps,key=lambda x:x['scenarios']['central']['cost_usd'])if ps else None;srows.append([case['point_id'],case['parameter_value'],len(ps),b['construction_E_share']if b else None,b['water_id']if b else None])\n old=Path(root)/'月球基地_编程组交付包_修订版/results';cs=[]\n for f in old.rglob('*.csv'):\n  a=list(csv.DictReader(f.read_text(encoding='utf-8-sig').splitlines()));b=list(csv.DictReader((p/f.relative_to(old)).read_text(encoding='utf-8-sig').splitlines()));assert len(a)==len(b);n=0;td=0\n  for aa,bb in zip(a,b):\n   assert list(aa)==list(bb)\n   for k in aa:\n    try:u=float(aa[k]);v=float(bb[k])\n    except (ValueError,TypeError):td+=int(aa[k]!=bb[k]);continue\n    n+=1;assert math.isclose(u,v,abs_tol=1e-6,rel_tol=1e-9)or(math.isnan(u)and math.isnan(v))\n  cs.append([f.relative_to(old).as_posix(),len(a),n,0,td])\n return {'policies':len(j['candidates']),'default_fault':len(fs),'scores_each_metric':count,'maximum_relative_score_error':err,'construction_rows_id_mode_mission_share_days':hs,'fixed_share_s_days_delta_years_percent':fixed,'selections':sel,'screens':screens,'minimum_proxy_Gt':min(x['scenarios']['central']['CO2proxy_kg']for x in fs)/1e12,'water':water,'chosen_beta':beta,'capacity_50_years_Mt':50*(3*179000+10*250*125)/1e6,'sensitivity_saved_instances':len(sn['policies']),'sensitivity_point_value_count_share_water':srows,'csv_file_rows_numericcells_numericdiff_otherdiff':cs,'endpoint_difference_T_USD':(fast['scenarios']['central']['cost_usd']-lo['scenarios']['central']['cost_usd'])/1e12,'endpoint_budget_increase_percent':100*(fast['scenarios']['central']['cost_usd']/lo['scenarios']['central']['cost_usd']-1),'endpoint_bound_reduction_years':(lo['habitation_upper_days']-fast['habitation_upper_days'])/365,'endpoint_bound_reduction_percent':100*(1-fast['habitation_upper_days']/lo['habitation_upper_days'])}\n",
+    "results": {
+      "policies": 13728,
+      "default_fault": 2904,
+      "scores_each_metric": 68640,
+      "maximum_relative_score_error": [
+        2.80162853406744e-16,
+        3.339045170982805e-16
+      ],
+      "construction_rows_id_mode_mission_share_days": [
+        [
+          "05f5b7e9793f7baa67",
+          "ideal",
+          "42ece0ad97c436c7",
+          0,
+          116842
+        ],
+        [
+          "5f4e295472b51856c6",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.05,
+          111002
+        ],
+        [
+          "d8b47748997514dbd5",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.1,
+          105162
+        ],
+        [
+          "f438fca23f781ad73f",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.15,
+          99322
+        ],
+        [
+          "762e223aff9e3c8160",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.2,
+          93482
+        ],
+        [
+          "146bfe2784f6f96270",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.25,
+          87642
+        ],
+        [
+          "49bd9939872f36b167",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.26357498,
+          86056
+        ],
+        [
+          "56763a771534b99a5d",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.3,
+          97935
+        ],
+        [
+          "7c5ee27797d94366c8",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.35,
+          114241
+        ],
+        [
+          "4061f3bf4f70979281",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.4,
+          130547
+        ],
+        [
+          "5c37c2e4a4d2ca078c",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.45,
+          146854
+        ],
+        [
+          "e1a3996afe8444883e",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.5,
+          163160
+        ],
+        [
+          "e6bd51f0f226fc779d",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.55,
+          179466
+        ],
+        [
+          "5a163917c6d588cb3f",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.6,
+          195772
+        ],
+        [
+          "3b90325d53433733ae",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.65,
+          212078
+        ],
+        [
+          "5be01f62f48a889733",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.7,
+          228384
+        ],
+        [
+          "a227a47c8164dbcf16",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.75,
+          244690
+        ],
+        [
+          "dad1b0df2ef37de1e7",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.8,
+          260996
+        ],
+        [
+          "424f3d4c25bcd61691",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.85,
+          277303
+        ],
+        [
+          "05328c98e28bf34267",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.9,
+          293609
+        ],
+        [
+          "5f0fa0accdb1de6e74",
+          "ideal",
+          "42ece0ad97c436c7",
+          0.95,
+          309915
+        ],
+        [
+          "118f9dbce0224dc8c1",
+          "ideal",
+          "42ece0ad97c436c7",
+          1,
+          326221
+        ],
+        [
+          "f85322b99c9b3672bd",
+          "fault",
+          "42ece0ad97c436c7",
+          0,
+          154667
+        ],
+        [
+          "10a1159cc603e0ce98",
+          "fault",
+          "42ece0ad97c436c7",
+          0.05,
+          146942
+        ],
+        [
+          "cd721c97f59bbd2097",
+          "fault",
+          "42ece0ad97c436c7",
+          0.1,
+          139217
+        ],
+        [
+          "0a3b1816744d0bd624",
+          "fault",
+          "42ece0ad97c436c7",
+          0.15,
+          131492
+        ],
+        [
+          "9a3e1cf06d99debe43",
+          "fault",
+          "42ece0ad97c436c7",
+          0.2,
+          123767
+        ],
+        [
+          "20e148e4dbb0eee816",
+          "fault",
+          "42ece0ad97c436c7",
+          0.25,
+          116042
+        ],
+        [
+          "3d1e825d9369d1f399",
+          "fault",
+          "42ece0ad97c436c7",
+          0.29063479,
+          109764
+        ],
+        [
+          "24b2a8b50ec6c3634e",
+          "fault",
+          "42ece0ad97c436c7",
+          0.3,
+          113289
+        ],
+        [
+          "4c015cf57b8b6afec1",
+          "fault",
+          "42ece0ad97c436c7",
+          0.35,
+          132104
+        ],
+        [
+          "61a57f3d0f34118dfe",
+          "fault",
+          "42ece0ad97c436c7",
+          0.4,
+          150920
+        ],
+        [
+          "2e38827f984e833465",
+          "fault",
+          "42ece0ad97c436c7",
+          0.45,
+          169736
+        ],
+        [
+          "70e2d05ea6c2a1fa99",
+          "fault",
+          "42ece0ad97c436c7",
+          0.5,
+          188551
+        ],
+        [
+          "cc5765777b1c95b88b",
+          "fault",
+          "42ece0ad97c436c7",
+          0.55,
+          207367
+        ],
+        [
+          "24e6c4ed0df30311c5",
+          "fault",
+          "42ece0ad97c436c7",
+          0.6,
+          226183
+        ],
+        [
+          "082b19d9c6eb122eb9",
+          "fault",
+          "42ece0ad97c436c7",
+          0.65,
+          244998
+        ],
+        [
+          "5f18874cddf1184a9a",
+          "fault",
+          "42ece0ad97c436c7",
+          0.7,
+          263814
+        ],
+        [
+          "75ffbced50a9e8d92b",
+          "fault",
+          "42ece0ad97c436c7",
+          0.75,
+          282630
+        ],
+        [
+          "9c98067f3837eefda4",
+          "fault",
+          "42ece0ad97c436c7",
+          0.8,
+          301445
+        ],
+        [
+          "8fc343405bdfbb1d27",
+          "fault",
+          "42ece0ad97c436c7",
+          0.85,
+          320261
+        ],
+        [
+          "6733ed376aa146d8d7",
+          "fault",
+          "42ece0ad97c436c7",
+          0.9,
+          339077
+        ],
+        [
+          "7fff3fd4f12b31b1bc",
+          "fault",
+          "42ece0ad97c436c7",
+          0.95,
+          357892
+        ],
+        [
+          "c7a5c71ff4e8430f72",
+          "fault",
+          "42ece0ad97c436c7",
+          1,
+          376708
+        ],
+        [
+          "1636dc07709d02d3df",
+          "ideal",
+          "117e82e2e38229e9",
+          0,
+          116842
+        ],
+        [
+          "543c5f8bb7364939f8",
+          "ideal",
+          "117e82e2e38229e9",
+          0.05,
+          111002
+        ],
+        [
+          "aa833785d8faf928ec",
+          "ideal",
+          "117e82e2e38229e9",
+          0.1,
+          105162
+        ],
+        [
+          "1806eac0f892859672",
+          "ideal",
+          "117e82e2e38229e9",
+          0.15,
+          99322
+        ],
+        [
+          "4f0915502d545bf06f",
+          "ideal",
+          "117e82e2e38229e9",
+          0.2,
+          93482
+        ],
+        [
+          "cf86c62720902671ce",
+          "ideal",
+          "117e82e2e38229e9",
+          0.25,
+          87642
+        ],
+        [
+          "1d9ba44213cad8a47e",
+          "ideal",
+          "117e82e2e38229e9",
+          0.2592989,
+          86556
+        ],
+        [
+          "f0e727fe1b2f29303d",
+          "ideal",
+          "117e82e2e38229e9",
+          0.3,
+          100125
+        ],
+        [
+          "982f70636a40f20fda",
+          "ideal",
+          "117e82e2e38229e9",
+          0.35,
+          116795
+        ],
+        [
+          "96c7e46d3ad9de3a71",
+          "ideal",
+          "117e82e2e38229e9",
+          0.4,
+          133464
+        ],
+        [
+          "face888af4fbb31d4e",
+          "ideal",
+          "117e82e2e38229e9",
+          0.45,
+          150134
+        ],
+        [
+          "ce231654d67b46cd3e",
+          "ideal",
+          "117e82e2e38229e9",
+          0.5,
+          166804
+        ],
+        [
+          "cd37f9e4b61efbe792",
+          "ideal",
+          "117e82e2e38229e9",
+          0.55,
+          183473
+        ],
+        [
+          "daca15cf52e4b18f1c",
+          "ideal",
+          "117e82e2e38229e9",
+          0.6,
+          200143
+        ],
+        [
+          "595d6a42c2c2922a15",
+          "ideal",
+          "117e82e2e38229e9",
+          0.65,
+          216812
+        ],
+        [
+          "8c2cb4d988441f8b11",
+          "ideal",
+          "117e82e2e38229e9",
+          0.7,
+          233482
+        ],
+        [
+          "94ac8f673d7fb3455c",
+          "ideal",
+          "117e82e2e38229e9",
+          0.75,
+          250152
+        ],
+        [
+          "f6b5b14475c345338d",
+          "ideal",
+          "117e82e2e38229e9",
+          0.8,
+          266821
+        ],
+        [
+          "eeccdedfe3747a47e0",
+          "ideal",
+          "117e82e2e38229e9",
+          0.85,
+          283491
+        ],
+        [
+          "0fec47d0d06d863cd6",
+          "ideal",
+          "117e82e2e38229e9",
+          0.9,
+          300160
+        ],
+        [
+          "6bcf361ed3a933dc19",
+          "ideal",
+          "117e82e2e38229e9",
+          0.95,
+          316830
+        ],
+        [
+          "38e69d63fec7a7d5af",
+          "ideal",
+          "117e82e2e38229e9",
+          1,
+          333500
+        ],
+        [
+          "6d94312ad061b6b352",
+          "fault",
+          "117e82e2e38229e9",
+          0,
+          154667
+        ],
+        [
+          "46e736ddcb3fba4e2c",
+          "fault",
+          "117e82e2e38229e9",
+          0.05,
+          146942
+        ],
+        [
+          "5a0ad8602ec9346878",
+          "fault",
+          "117e82e2e38229e9",
+          0.1,
+          139217
+        ],
+        [
+          "39288bc1f7ad0c7a99",
+          "fault",
+          "117e82e2e38229e9",
+          0.15,
+          131492
+        ],
+        [
+          "6c25724859ddb822f9",
+          "fault",
+          "117e82e2e38229e9",
+          0.2,
+          123767
+        ],
+        [
+          "fbfa4d2da9c683fd45",
+          "fault",
+          "117e82e2e38229e9",
+          0.25,
+          116042
+        ],
+        [
+          "daeb56bf8ab203df70",
+          "fault",
+          "117e82e2e38229e9",
+          0.28597736,
+          110484
+        ],
+        [
+          "879d8bcea5e31e0193",
+          "fault",
+          "117e82e2e38229e9",
+          0.3,
+          115882
+        ],
+        [
+          "312d577e492ac702eb",
+          "fault",
+          "117e82e2e38229e9",
+          0.35,
+          135128
+        ],
+        [
+          "3b0ff1d36565f2c6b8",
+          "fault",
+          "117e82e2e38229e9",
+          0.4,
+          154374
+        ],
+        [
+          "8762fdd2db627b5dc7",
+          "fault",
+          "117e82e2e38229e9",
+          0.45,
+          173620
+        ],
+        [
+          "3e82cec24ea61cefa7",
+          "fault",
+          "117e82e2e38229e9",
+          0.5,
+          192866
+        ],
+        [
+          "7de653b2d309f28f58",
+          "fault",
+          "117e82e2e38229e9",
+          0.55,
+          212113
+        ],
+        [
+          "d23cd42fe3bb5a679e",
+          "fault",
+          "117e82e2e38229e9",
+          0.6,
+          231359
+        ],
+        [
+          "ed80b91444461e2692",
+          "fault",
+          "117e82e2e38229e9",
+          0.65,
+          250605
+        ],
+        [
+          "c0c8ebbc08b74c874e",
+          "fault",
+          "117e82e2e38229e9",
+          0.7,
+          269851
+        ],
+        [
+          "4f78a6fb0a48dbaf61",
+          "fault",
+          "117e82e2e38229e9",
+          0.75,
+          289098
+        ],
+        [
+          "b7d9b923db58efc306",
+          "fault",
+          "117e82e2e38229e9",
+          0.8,
+          308344
+        ],
+        [
+          "7c7fc60280f155ba43",
+          "fault",
+          "117e82e2e38229e9",
+          0.85,
+          327590
+        ],
+        [
+          "315ce4750165937923",
+          "fault",
+          "117e82e2e38229e9",
+          0.9,
+          346836
+        ],
+        [
+          "9ad7a99c2834cf64ef",
+          "fault",
+          "117e82e2e38229e9",
+          0.95,
+          366082
+        ],
+        [
+          "1e50e0cbab48c90bea",
+          "fault",
+          "117e82e2e38229e9",
+          1,
+          385329
+        ]
+      ],
+      "fixed_share_s_days_delta_years_percent": [
+        [
+          0,
+          [
+            116842,
+            154667
+          ],
+          103.63013698630137,
+          32.37277691241163
+        ],
+        [
+          0.3,
+          [
+            97935,
+            113289
+          ],
+          42.06575342465754,
+          15.67774544340634
+        ],
+        [
+          1,
+          [
+            326221,
+            376708
+          ],
+          138.32054794520548,
+          15.476318201464652
+        ]
+      ],
+      "selections": {
+        "budget": {
+          "id": "c9cc3b90716159eb6c",
+          "construction_E_share": 1,
+          "preposition_E_share": 0,
+          "water_id": "recycle_0.98_E_every2days",
+          "cost_T_USD": 67.64302218633763,
+          "proxy_Gt": 7.6508998232686505,
+          "habitation_days": 378249.9983585883,
+          "habitation_years": 1036.3013653659955,
+          "preparation_days": 1445,
+          "extra_budget_B_USD": 142.0508901396797,
+          "extra_days_after_material": 1541.9983585883165,
+          "phases": [
+            [
+              "generic_100Mt_construction",
+              0,
+              376804.9983585883
+            ],
+            [
+              "late_water_modules",
+              376804.9983585883,
+              214
+            ],
+            [
+              "late_fresh_tanks",
+              377018.9983585883,
+              211
+            ],
+            [
+              "late_raw_tanks",
+              377229.9983585883,
+              211
+            ],
+            [
+              "late_power_modules",
+              377440.9983585883,
+              211
+            ],
+            [
+              "initial_usable_water",
+              377651.9983585883,
+              250
+            ],
+            [
+              "apex_water_staging",
+              377901.9983585883,
+              348
+            ]
+          ]
+        },
+        "shortest": {
+          "id": "90545590de96ee94ee",
+          "construction_E_share": 0.29063479,
+          "preposition_E_share": 0,
+          "water_id": "recycle_0.98_R_2flights_daily",
+          "cost_T_USD": 85.38370298446526,
+          "proxy_Gt": 3.058336908944024,
+          "habitation_days": 110956.9983585883,
+          "habitation_years": 303.99177632489943,
+          "preparation_days": 1096,
+          "extra_budget_B_USD": 125.99742286028125,
+          "extra_days_after_material": 1192.998358588302,
+          "phases": [
+            [
+              "generic_100Mt_construction",
+              0,
+              109860.9983585883
+            ],
+            [
+              "late_water_modules",
+              109860.9983585883,
+              211
+            ],
+            [
+              "late_fresh_tanks",
+              110071.9983585883,
+              210
+            ],
+            [
+              "late_raw_tanks",
+              110281.9983585883,
+              210
+            ],
+            [
+              "late_power_modules",
+              110491.9983585883,
+              211
+            ],
+            [
+              "initial_usable_water",
+              110702.9983585883,
+              254
+            ]
+          ]
+        },
+        "stock": {
+          "id": "8066846b934681871a",
+          "construction_E_share": 1,
+          "preposition_E_share": 1,
+          "water_id": "stock_all",
+          "cost_T_USD": 67.90441799921429,
+          "proxy_Gt": 7.689041738923009,
+          "habitation_days": 379694.99507576495,
+          "habitation_years": 1040.260260481548,
+          "preparation_days": 2889.996717176633,
+          "extra_budget_B_USD": 403.44670301634375,
+          "extra_days_after_material": 2986.9950757649494,
+          "phases": [
+            [
+              "generic_100Mt_construction",
+              0,
+              376804.9983585883
+            ],
+            [
+              "late_fresh_tanks",
+              376804.9983585883,
+              494.99835858830426
+            ],
+            [
+              "initial_usable_water",
+              377299.99671717663,
+              2394.998358588304
+            ]
+          ]
+        }
+      },
+      "screens": {
+        "central": {
+          "count": 251,
+          "best": [
+            86.86949517515909,
+            321.9917808219178,
+            2.7969604039414766
+          ]
+        },
+        "low_carbon_grid": {
+          "count": 528,
+          "best": [
+            85.10503989279992,
+            314.60547495503647,
+            2.101597981885301
+          ]
+        },
+        "high_carbon_grid": {
+          "count": 0,
+          "best": null
+        }
+      },
+      "minimum_proxy_Gt": 1.17647389176,
+      "water": {
+        "G": 1154.3999999999999,
+        "gross_year": 421355.99999999994,
+        "net_94": 25281.359999999997,
+        "net_98": 8427.119999999999,
+        "Bq": 14,
+        "h": 11,
+        "M": 34,
+        "finite_end": 2190,
+        "nstar": 155,
+        "reserve_raw": 20114.640000000007,
+        "rounded_reserve": 20500,
+        "initial": 21654.4,
+        "stock_only": 422355.99999999994,
+        "reduction_pct": 94.87295078085786,
+        "modules": 48,
+        "fresh": 23,
+        "raw": 14,
+        "batches": 51,
+        "hulls": 27,
+        "plant_power_kW": 4800,
+        "power_units": 121,
+        "power_mass_t": 726
+      },
+      "chosen_beta": 5.198019000713784,
+      "capacity_50_years_Mt": 42.475,
+      "sensitivity_saved_instances": 4872,
+      "sensitivity_point_value_count_share_water": [
+        [
+          "baseline",
+          "declared_defaults",
+          264,
+          1,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "demand_1",
+          1,
+          264,
+          1,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "demand_1.4",
+          1.4,
+          216,
+          1,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "R_calendar_150",
+          150,
+          120,
+          1,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "R_calendar_365",
+          365,
+          336,
+          1,
+          "recycle_0.98_R_2flights_daily"
+        ],
+        [
+          "lift_capacity_0.5",
+          0.5,
+          264,
+          0.5,
+          "recycle_0.98_R_2flights_daily"
+        ],
+        [
+          "lift_capacity_1.5",
+          1.5,
+          264,
+          1,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "counted_faults_0",
+          0,
+          360,
+          1,
+          "recycle_0.98_E_every3days"
+        ],
+        [
+          "counted_faults_1.5",
+          1.5,
+          144,
+          1,
+          "recycle_0.98_R_2independent_zones"
+        ],
+        [
+          "propellant_loss_0",
+          0,
+          264,
+          1,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "propellant_loss_0.2",
+          0.2,
+          264,
+          1,
+          "recycle_0.98_R_2flights_daily"
+        ],
+        [
+          "module_mass_5",
+          5,
+          264,
+          1,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "module_mass_50",
+          50,
+          264,
+          1,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "power_limit_4000",
+          4000,
+          24,
+          1,
+          "stock_all"
+        ],
+        [
+          "power_limit_5000",
+          5000,
+          216,
+          1,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "power_limit_8000",
+          8000,
+          264,
+          1,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "warehouse_limit_250000",
+          250000,
+          22,
+          0,
+          "recycle_0.98_R_2flights_daily"
+        ],
+        [
+          "warehouse_limit_1e+06",
+          1000000,
+          198,
+          0.75,
+          "recycle_0.98_E_every2days"
+        ],
+        [
+          "warehouse_limit_2e+06",
+          2000000,
+          264,
+          1,
+          "recycle_0.98_E_every2days"
+        ]
+      ],
+      "csv_file_rows_numericcells_numericdiff_otherdiff": [
+        [
+          "论文组结果表.csv",
+          117,
+          117,
+          0,
+          0
+        ],
+        [
+          "supplemental/high_carbon_grid.csv",
+          1,
+          8,
+          0,
+          0
+        ],
+        [
+          "supplemental/low_carbon_grid.csv",
+          1,
+          15,
+          0,
+          0
+        ],
+        [
+          "supplemental/q2_fault_attribution.csv",
+          16,
+          172,
+          0,
+          0
+        ],
+        [
+          "supplemental/q4_q5_joint_screening.csv",
+          63,
+          742,
+          0,
+          0
+        ],
+        [
+          "supplemental/q4_q5_joint_screening_custom.csv",
+          2,
+          23,
+          0,
+          0
+        ]
+      ],
+      "endpoint_difference_T_USD": 17.74068079812764,
+      "endpoint_budget_increase_percent": 26.226919236779555,
+      "endpoint_bound_reduction_years": 732.3095890410959,
+      "endpoint_bound_reduction_percent": 70.66569759680503
+    }
+  },
+  "diagnostic_notes": [
+    "首轮一次phase label辅助探测因apex phase无label键退出1，改用kind回退后已重新完成；未作为模型失败或通过依据。",
+    "没有把PyMuPDF与Poppler渲染像素不相同视作论文问题，也未声称跨渲染器逐像素一致。最终用实际Poppler清晰页图及文件SHA核验。",
+    "曾因Windows命令长度限制未能启动一次报告写出命令，该命令没有创建文件；最终改用apply_patch写这两份记录。"
+  ],
+  "revalidation_conditions": [
+    "最终候选任何字节变化须重绑SHA并检查受影响文本/公式/页数及清晰页面。",
+    "原模型、参数、结果或核心代码变化须重查影响链，本批准不能转给新研究结论。",
+    "主Agent须另外完成中文说明最终版结构/渲染及与本记录一致性，方可宣称两份主要交付完成。"
+  ]
+}

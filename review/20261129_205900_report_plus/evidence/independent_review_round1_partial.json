@@ -1,0 +1,35 @@
+{
+  "candidate": "candidate5",
+  "candidate_sha256": "9e495d9875ff34d69a4987ced795095677abb351ec7c9bde99bfb6718ba65e49",
+  "reviewer": "/root/independent_plus_review",
+  "relationship": "A separate non-author subagent; same model family as the main author agent. No human or cross-model independence claimed.",
+  "status": "INCOMPLETE_USAGE_LIMIT",
+  "verdict": null,
+  "record_prepared_by": "Main agent, preserving received reviewer messages after the reviewer's turn ended with a usage-limit error. This is not a reviewer-issued final approval.",
+  "reported_scope": [
+    "Read frozen candidate5 37-page PDF text and DOCX OOXML; verified document hash and course page-count boundaries.",
+    "Direct raw-JSON recalculation of 68,640 budget and proxy scores; 88 construction baselines; 98% E water receiving/reserve/module/tank/fleet values; common 350-year/2.81 Gt screening.",
+    "Read Q1-Q5 answers and limitations; started clear-page visual and citation checks, plus 21 matrix and 84 comment dispositions. Full completion was not recorded."
+  ],
+  "received_numerical_findings": {
+    "budget_max_relative_difference": 2.81e-16,
+    "proxy_max_relative_difference": 3.34e-16,
+    "construction_baselines_rebuilt": 88,
+    "construction_integer_days_all_equal": true,
+    "water_receiving_M_days": 34,
+    "water_certificate_reserve_t": 20114.64,
+    "initial_usable_water_t": 21654.4,
+    "modules": 48,
+    "fresh_raw_compartments": [23,14],
+    "fleet": 27,
+    "same_constraint_counts": [251,528,0]
+  },
+  "reported_findings": [
+    {"id":"IR-P2-01","severity":"P2","location":"Table 6 physical pages 17-18","issue":"Construction header wraps inside the word."},
+    {"id":"IR-P2-02","severity":"P2","location":"Section 2.2","issue":"900 and 450 seconds are specific impulses, rather than impulses."},
+    {"id":"IR-P2-03","severity":"P2","location":"Section 3.5 and Appendix A.1-A.2","issue":"Coefficient, Q_E/r_E, n_site and H_op subscripts need consistent mathematical presentation."},
+    {"id":"IR-P2-04","severity":"P2","location":"Appendix A.2 receiver paragraph","issue":"h_rx is a calendar-day horizon; state m_rx[h_rx-b_Brx(h_rx)] >= B_q, with the original strict receiver slack."},
+    {"id":"IR-P2-05","severity":"P2","location":"Comment disposition records C10 and C11","issue":"Generic JPL/specific-impulse actions are mismatched; identify result-export provenance and model-source evidence respectively."}
+  ],
+  "limitation": "No final verdict was issued. No Gate 6 PASS or final candidate approval may be inferred from these interim messages. A new frozen-candidate review is still required for a final authorship-independent conclusion."
+}

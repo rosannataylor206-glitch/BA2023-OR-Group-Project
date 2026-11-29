@@ -1,0 +1,20 @@
+{
+  "from_candidate": "candidate6",
+  "to_candidate": "candidate7",
+  "before_sha256": "0ffd9ebbfe51d140a1d1f5bad372a7172ad477324b6d6eaa5fc28c32b3b718ec",
+  "after_sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207",
+  "changed_package_members": [
+    "docProps/core.xml"
+  ],
+  "old": {
+    "dcterms:created": "2013-12-23T23:15:00Z",
+    "dcterms:modified": "2026-11-29T14:00:00Z",
+    "cp:lastModifiedBy": "子瑶 肖"
+  },
+  "new": {
+    "created": "2026-11-29T14:09:24Z",
+    "modified": "2026-11-29T14:09:24Z",
+    "lastModifiedBy": ""
+  },
+  "scope": "Only default-template dates and automatically populated profile metadata. Every body/style/media/relationship/field member is byte-identical. Must render the final DOCX read-only and rebind the independent review."
+}

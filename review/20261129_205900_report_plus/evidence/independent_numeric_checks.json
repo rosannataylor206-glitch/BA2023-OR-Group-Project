@@ -1,0 +1,295 @@
+{
+  "method": "Separate standard-library calculations; no project modules imported. Main run project-supplied verification is recorded separately.",
+  "checks": [
+    {
+      "check": "Gross daily and annual service demand",
+      "pass": true,
+      "evidence": {
+        "G": 1154.3999999999999,
+        "annual": 421355.99999999994
+      }
+    },
+    {
+      "check": "Net loss eta=0.94",
+      "pass": true,
+      "evidence": {
+        "computed": 25281.36000000002
+      }
+    },
+    {
+      "check": "Net loss eta=0.98",
+      "pass": true,
+      "evidence": {
+        "computed": 8427.120000000006
+      }
+    },
+    {
+      "check": "Full-year pre-stock including isolated compartment loss",
+      "pass": true,
+      "evidence": 422355.99999999994
+    },
+    {
+      "check": "Processor module sizing for minimum-budget water design",
+      "pass": true,
+      "evidence": {
+        "independent_modules": 48,
+        "processing_outage_days": 10,
+        "remaining_capacity_t_day": 1175
+      }
+    },
+    {
+      "check": "Separate fresh and raw tank capacities",
+      "pass": true,
+      "evidence": {
+        "fresh": 23,
+        "raw": 14
+      }
+    },
+    {
+      "check": "Incremental installed hardware and power",
+      "pass": true,
+      "evidence": {
+        "processor_t": 960,
+        "tank_t": 370,
+        "working_power_units": 120,
+        "spare_power_units": 1,
+        "power_dry_t": 726
+      }
+    },
+    {
+      "check": "Packed usable-water fraction is separately applied",
+      "pass": true,
+      "evidence": {
+        "fraction": 0.828944,
+        "initial_packed_t": 26122.874404061073
+      }
+    },
+    {
+      "check": "Fifty-year capacity relaxation",
+      "pass": true,
+      "evidence": {
+        "annual_t": 849500,
+        "fifty_year_t": 42475000,
+        "minimum_relaxed_years": 117.71630370806356
+      }
+    },
+    {
+      "check": "Main fault/default finite catalogue count",
+      "pass": true,
+      "evidence": 2904
+    },
+    {
+      "check": "Construction summary ideal R",
+      "pass": true,
+      "evidence": {
+        "days": 116842,
+        "cost_USD": 93782756520547.94
+      }
+    },
+    {
+      "check": "Construction summary ideal E",
+      "pass": true,
+      "evidence": {
+        "days": 326221,
+        "cost_USD": 55712786429668.22
+      }
+    },
+    {
+      "check": "Construction summary ideal ER",
+      "pass": true,
+      "evidence": {
+        "days": 86056,
+        "cost_USD": 83769577310435.98
+      }
+    },
+    {
+      "check": "Construction summary fault R",
+      "pass": true,
+      "evidence": {
+        "days": 154667,
+        "cost_USD": 94335981589041.1
+      }
+    },
+    {
+      "check": "Construction summary fault E",
+      "pass": true,
+      "evidence": {
+        "days": 376708,
+        "cost_USD": 67500971296197.945
+      }
+    },
+    {
+      "check": "Construction summary fault ER",
+      "pass": true,
+      "evidence": {
+        "days": 109764,
+        "cost_USD": 85257705561604.98
+      }
+    },
+    {
+      "check": "Fixed 30 percent fault comparison before rounding",
+      "pass": true,
+      "evidence": {
+        "difference_days": 15354,
+        "difference_years": 42.06575342465754,
+        "percentage": 15.67774544340634
+      }
+    },
+    {
+      "check": "Independent complete-catalogue budget dot products",
+      "pass": true,
+      "evidence": {
+        "records": 68640,
+        "max_abs_USD": 0.0625,
+        "max_relative_error": 2.80162853406744e-16,
+        "relative_tolerance": 1e-12
+      }
+    },
+    {
+      "check": "Independent complete-catalogue emissions dot products",
+      "pass": true,
+      "evidence": {
+        "records": 68640,
+        "max_relative_error": 3.414077138975665e-16,
+        "relative_tolerance": 1e-12
+      }
+    },
+    {
+      "check": "Same-constraint grid screen central",
+      "pass": true,
+      "evidence": {
+        "independent_count": 251,
+        "expected": 251,
+        "deadline_y": 350,
+        "cap_Gt": 2.81
+      }
+    },
+    {
+      "check": "Same-constraint grid screen low_carbon_grid",
+      "pass": true,
+      "evidence": {
+        "independent_count": 528,
+        "expected": 528,
+        "deadline_y": 350,
+        "cap_Gt": 2.81
+      }
+    },
+    {
+      "check": "Same-constraint grid screen high_carbon_grid",
+      "pass": true,
+      "evidence": {
+        "independent_count": 0,
+        "expected": 0,
+        "deadline_y": 350,
+        "cap_Gt": 2.81
+      }
+    },
+    {
+      "check": "Supplemental six-table replay comparison",
+      "pass": true,
+      "evidence": [
+        {
+          "path": "论文组结果表.csv",
+          "rows": 117,
+          "changed_numeric_cells": 0,
+          "changed_id_cells": 0,
+          "beyond_tolerance": [],
+          "pass": true,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09
+        },
+        {
+          "path": "supplemental/q2_fault_attribution.csv",
+          "rows": 16,
+          "changed_numeric_cells": 0,
+          "changed_id_cells": 0,
+          "beyond_tolerance": [],
+          "pass": true,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09
+        },
+        {
+          "path": "supplemental/q4_q5_joint_screening.csv",
+          "rows": 63,
+          "changed_numeric_cells": 0,
+          "changed_id_cells": 0,
+          "beyond_tolerance": [],
+          "pass": true,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09
+        },
+        {
+          "path": "supplemental/q4_q5_joint_screening_custom.csv",
+          "rows": 2,
+          "changed_numeric_cells": 0,
+          "changed_id_cells": 0,
+          "beyond_tolerance": [],
+          "pass": true,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09
+        },
+        {
+          "path": "supplemental/low_carbon_grid.csv",
+          "rows": 1,
+          "changed_numeric_cells": 0,
+          "changed_id_cells": 0,
+          "beyond_tolerance": [],
+          "pass": true,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09
+        },
+        {
+          "path": "supplemental/high_carbon_grid.csv",
+          "rows": 1,
+          "changed_numeric_cells": 0,
+          "changed_id_cells": 0,
+          "beyond_tolerance": [],
+          "pass": true,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09
+        }
+      ]
+    },
+    {
+      "check": "Habitation staging identity minimum_budget",
+      "pass": true,
+      "evidence": {
+        "habitation_days": 378249.9983585883,
+        "ready_days": 376804.9983585883,
+        "preposition_days": 1445.0
+      }
+    },
+    {
+      "check": "Habitation staging identity shortest_bound",
+      "pass": true,
+      "evidence": {
+        "habitation_days": 110956.9983585883,
+        "ready_days": 109860.9983585883,
+        "preposition_days": 1096.0
+      }
+    },
+    {
+      "check": "Habitation staging identity stock",
+      "pass": true,
+      "evidence": {
+        "habitation_days": 379694.99507576495,
+        "ready_days": 376804.9983585883,
+        "preposition_days": 2889.996717176633
+      }
+    },
+    {
+      "check": "Habitation staging identity minimum_proxy",
+      "pass": true,
+      "evidence": {
+        "habitation_days": 155805.0,
+        "ready_days": 154707.0,
+        "preposition_days": 1098.0
+      }
+    }
+  ],
+  "passed": 27,
+  "total": 27,
+  "all_pass": true,
+  "seconds": 0.957907099975273,
+  "raw_joint_sha256": "1623a6a2955e85feb824dc3e2a293788391bc94b0f21842c96fc05bcea0694c2"
+}

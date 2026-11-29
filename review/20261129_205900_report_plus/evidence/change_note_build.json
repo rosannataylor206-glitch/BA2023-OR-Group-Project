@@ -1,0 +1,11 @@
+{
+  "sha256": "7660a738bf9d2f46fefb2b4f0c86dd7fe6c56ecb3013501b828215821527387a",
+  "report_sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207",
+  "matrix_rows": 21,
+  "comments": 84,
+  "core_changes": 26,
+  "independent_verdict": "APPROVED",
+  "visual_status": "PASS",
+  "paragraphs": 547,
+  "tables": 11
+}

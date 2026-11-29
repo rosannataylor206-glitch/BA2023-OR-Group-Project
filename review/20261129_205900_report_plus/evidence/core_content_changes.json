@@ -1,0 +1,262 @@
+[
+  {
+    "original_location": "P0–8",
+    "original_expression": "Optimizing Agricultural Crop Allocation / December 15, 2025",
+    "basis": "原题p1–2；用户指定研究对象",
+    "new_location": "封面",
+    "new_expression": "Lunar Colony Construction and First Year Water Supply / 29 November 2026",
+    "change_type": "依据证据修正错误",
+    "research_meaning_changed": "研究对象纠正；原有效月球研究未变",
+    "verification": "题名/日期及模板扫描"
+  },
+  {
+    "original_location": "P50–61",
+    "original_expression": "Introduction / Problem Restatement / Data 与工作图混在长段",
+    "basis": "原题五问；教师Guideline",
+    "new_location": "§1–2",
+    "new_expression": "业务问题→任务映射→输入身份→边界",
+    "change_type": "调整结构或位置",
+    "research_meaning_changed": "否",
+    "verification": "章节映射与衔接检查"
+  },
+  {
+    "original_location": "表1 / P57–60",
+    "original_expression": "179000 t/year each harbour",
+    "basis": "原题歧义；ConstructionInputs原值",
+    "new_location": "§2.1",
+    "new_expression": "Adopted per-harbour scenario; no official clarification claimed",
+    "change_type": "仅改善表达",
+    "research_meaning_changed": "否；未改数值或假设",
+    "verification": "原题逐字边界与输入哈希"
+  },
+  {
+    "original_location": "P61 / 假设",
+    "original_expression": "Ready external services / excluded facility logistics",
+    "basis": "joint证明§5",
+    "new_location": "§2.2、§6.1–6.2",
+    "new_expression": "Required readiness before first cargo; provider deployment remains outside ledger",
+    "change_type": "调整结构或位置",
+    "research_meaning_changed": "否",
+    "verification": "保证前提与管理门槛对应"
+  },
+  {
+    "original_location": "表2 / P64",
+    "original_expression": "s是决策；N/S/H为辅助输出（含中文）",
+    "basis": "share_catalogue/_route_plan",
+    "new_location": "§2.2、Appendix B",
+    "new_expression": "Separate decisions, states and derived certificate quantities",
+    "change_type": "仅改善表达",
+    "research_meaning_changed": "否",
+    "verification": "变量字典及域/单位"
+  },
+  {
+    "original_location": "P76–80 / Eq1–3",
+    "original_expression": "AT/AL；ML/β；g/χ",
+    "basis": "模型原生式、physics证明与NASA方程",
+    "new_location": "§3.1 / Eq1–3",
+    "new_expression": "保留原生质量链，清理内部书签，统一12pt",
+    "change_type": "仅改善表达",
+    "research_meaning_changed": "否",
+    "verification": "原数学树与语义逐项检查"
+  },
+  {
+    "original_location": "P85 / Eq4",
+    "original_expression": "β_j stage index; comment 后续改i",
+    "basis": "服务串接定理；货损j另有意义",
+    "new_location": "§3.2 / Eq5",
+    "new_expression": "β_i; min_i R_i; sum_i T_i",
+    "change_type": "依据证据修正错误",
+    "research_meaning_changed": "否；仅消除符号冲突",
+    "verification": "只改阶段索引节点"
+  },
+  {
+    "original_location": "P92 / Eq5",
+    "original_expression": "b_B(n) rolling count",
+    "basis": "construction证明§1",
+    "new_location": "§3.2 / Eq4",
+    "new_expression": "保留任意平移/部分窗口的同一包络",
+    "change_type": "调整结构或位置",
+    "research_meaning_changed": "否",
+    "verification": "源式与条件比对"
+  },
+  {
+    "original_location": "P94–98 / Eq6–8",
+    "original_expression": "S(H), L(H), H=ceil((m+k)/v)",
+    "basis": "construction证明§3–4；源码",
+    "new_location": "§3.3 / Eq6–8",
+    "new_expression": "保留充分上界；Eq8重排为原生分式/上取整；明示v/k量纲",
+    "change_type": "仅改善表达",
+    "research_meaning_changed": "否",
+    "verification": "公式条件、整数复核与源式映射"
+  },
+  {
+    "original_location": "P88–99",
+    "original_expression": "4Q / cutoff / handoff",
+    "basis": "construction证明§5及命名常数",
+    "new_location": "§3.3、Appendix A.1",
+    "new_expression": "4Q整批结算、5Q尾货、6Q排空、1天取整分别说明",
+    "change_type": "基于已有结果补充分析",
+    "research_meaning_changed": "否",
+    "verification": "源码常数及证明逐项"
+  },
+  {
+    "original_location": "P102–109 / 5.4.1–4",
+    "original_expression": "Plain-text D, inventory, modules, tanks",
+    "basis": "water证明及代码",
+    "new_location": "§3.4 / Eq9–12",
+    "new_expression": "同义转为可编辑Word数学；区分Q_w、s_mod及周期P",
+    "change_type": "仅改善表达",
+    "research_meaning_changed": "否",
+    "verification": "守恒与48/23/14设备独立核算"
+  },
+  {
+    "original_location": "P112–118 / 5.5.1–2",
+    "original_expression": "budget / finite environment filter",
+    "basis": "joint/cost证明与补充筛选代码",
+    "new_location": "§3.5 / Eq13–15",
+    "new_expression": "补5项代理公式及已实现的同时deadline/cap约束",
+    "change_type": "基于已有结果补充分析",
+    "research_meaning_changed": "否；整理已实现筛选",
+    "verification": "68640×2账本评分独立重算"
+  },
+  {
+    "original_location": "P123–142 / Tables4–5",
+    "original_expression": "Time comparisons; construction cost in prose",
+    "basis": "同批construction_summary",
+    "new_location": "§4.1–4.2 / Tables2–3",
+    "new_expression": "六行同时列份额、工期和成本，固定份额单列",
+    "change_type": "基于已有结果补充分析",
+    "research_meaning_changed": "否",
+    "verification": "六路线及整数天核算"
+  },
+  {
+    "original_location": "P141",
+    "original_expression": "849500 t/year × 50",
+    "basis": "固定运力与日历情景",
+    "new_location": "§4.1、§6.1",
+    "new_expression": "保持42.475Mt容量松弛论证，未从大上界推不可能",
+    "change_type": "仅改善表达",
+    "research_meaning_changed": "否",
+    "verification": "独立算术"
+  },
+  {
+    "original_location": "P145–158 / 表6",
+    "original_expression": "gross 421356; normal net loss; initial usable water",
+    "basis": "water原输出",
+    "new_location": "§4.3 / Table4",
+    "new_expression": "保留6代表设计及毛/净/初始区别；补包装比例",
+    "change_type": "仅改善表达",
+    "research_meaning_changed": "否",
+    "verification": "年度与各代表数据反查"
+  },
+  {
+    "original_location": "P156–158",
+    "original_expression": "48 modules; tanks; 120+1 power",
+    "basis": "water/joint已实现配置",
+    "new_location": "§4.3",
+    "new_expression": "960t+370t+726t安装需求；与保守采购上界分开",
+    "change_type": "基于已有结果补充分析",
+    "research_meaning_changed": "否",
+    "verification": "独立设备/功率算术"
+  },
+  {
+    "original_location": "P53 / Q3",
+    "original_expression": "additional delivery cost and timeline 未集中回答",
+    "basis": "同路线construction与complete policy",
+    "new_location": "§4.3 / Table5、Figure2",
+    "new_expression": "142.05/126.00/403.45 USD billion；1445/1096/2889.9967天准备及交接差额",
+    "change_type": "基于已有结果补充分析",
+    "research_meaning_changed": "否",
+    "verification": "未舍入差额与时序恒等式"
+  },
+  {
+    "original_location": "P161–164",
+    "original_expression": "67.643 / 85.384 / 67.904 USD T",
+    "basis": "同批2904候选",
+    "new_location": "§4.4 / Table6、Figure3",
+    "new_expression": "保持代表值；补17.74068T/26.2269%和732.3096年/70.6657%",
+    "change_type": "基于已有结果补充分析",
+    "research_meaning_changed": "否",
+    "verification": "同分母、原始精度"
+  },
+  {
+    "original_location": "P168–173",
+    "original_expression": "environment proxy; sensitivity summary",
+    "basis": "cost环境账本；同约束补充CSV",
+    "new_location": "§4.5 / Table7",
+    "new_expression": "350年/2.81Gt同域251/528/0与0可行解释",
+    "change_type": "基于已有结果补充分析",
+    "research_meaning_changed": "否",
+    "verification": "独立遍历同一候选集合"
+  },
+  {
+    "original_location": "P171 / 表7",
+    "original_expression": "250000t/4000kW等定性敏感性",
+    "basis": "19个已运行点和粗目录",
+    "new_location": "§5.2 / Table9",
+    "new_expression": "列实际输入范围、重选规则、粗细目录、离散案例而非精确阈值",
+    "change_type": "基于已有结果补充分析",
+    "research_meaning_changed": "否",
+    "verification": "sensitivity19cases与代码声明"
+  },
+  {
+    "original_location": "P72 / C33/C35",
+    "original_expression": "saved checks; same-batch raw absent",
+    "basis": "本轮9命令与27独立检查",
+    "new_location": "§5.1、Appendix D",
+    "new_expression": "引用本轮完整批次，项目检查/外部脚本/子Agent/人工验收分别说明",
+    "change_type": "依据证据修正错误",
+    "research_meaning_changed": "否",
+    "verification": "实际命令、退出码、输入/输出哈希"
+  },
+  {
+    "original_location": "P175–193",
+    "original_expression": "conditional actions and limitations",
+    "basis": "当前数字与保证边界",
+    "new_location": "§6–7、Agency Letter",
+    "new_expression": "保留局限并收束完整结论及一页信，实施前门槛明确",
+    "change_type": "调整结构或位置",
+    "research_meaning_changed": "否",
+    "verification": "摘要、正文、信件反向证据链"
+  },
+  {
+    "original_location": "P196–201",
+    "original_expression": "6 references; old JPL retrieval date",
+    "basis": "本轮一手访问",
+    "new_location": "References",
+    "new_expression": "APA、支持范围、NTRS准确标识、当前JPL检索日",
+    "change_type": "依据证据修正错误",
+    "research_meaning_changed": "否",
+    "verification": "元数据/主张分别核验；双向引用"
+  },
+  {
+    "original_location": "整份父稿",
+    "original_expression": "旧目录/6纯文本式/8图/84批注",
+    "basis": "对象清单、批注逐项处置",
+    "new_location": "全文及中文附录",
+    "new_expression": "13表/5图/18显示数学式；84批注清理；图像数量变化有去向",
+    "change_type": "调整结构或位置",
+    "research_meaning_changed": "否",
+    "verification": "OOXML与所有最终页面"
+  },
+  {
+    "original_location": "原题179000解释/外部设施闭合",
+    "original_expression": "未确认官方口径及长期工程参数",
+    "basis": "明确情景可支撑本轮文稿；如要消除需新研究",
+    "new_location": "后续计划",
+    "new_expression": "保持现有情景；双口径新实验或设施闭合另行批准",
+    "change_type": "涉及实质研究变化，等待确认",
+    "research_meaning_changed": "未实施任何变化",
+    "verification": "未来按具体方案重算/复验"
+  },
+  {
+    "original_location": "候选5 §2.2、§3.5、Appendix A.1–A.2",
+    "original_expression": "impulses of 900 and 450 s；h_rx open-day service；部分下划线符号",
+    "basis": "原物理定义；proofs/water_v8_reference.md §4；reference/water_v8.py receiver_bound",
+    "new_location": "§2.2、§3.5、Appendix A.1–A.2",
+    "new_expression": "specific impulses；h_rx为最小正日历日跨度，m_rx[h_rx−b_Brx(h_rx)]≥B_q且接收余量严格为正；行内数学下标原生化",
+    "change_type": "依据证据修正错误",
+    "research_meaning_changed": "否；精确表述既有定义和条件，不改模型或输出",
+    "verification": "直接对照既有证明、receiver_bound实现和最终数学渲染"
+  }
+]

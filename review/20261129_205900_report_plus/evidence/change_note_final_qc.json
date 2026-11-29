@@ -1,0 +1,323 @@
+{
+  "candidate": "candidate3",
+  "docx_sha256": "7660a738bf9d2f46fefb2b4f0c86dd7fe6c56ecb3013501b828215821527387a",
+  "pdf_sha256": "4d96c42b4b18672ed33fdfb5d5f5030784eab40a548728986fd41152203d06a1",
+  "pages": 43,
+  "checks": [
+    {
+      "check": "Exact English candidate remains frozen",
+      "pass": true,
+      "evidence": {
+        "sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207"
+      }
+    },
+    {
+      "check": "Manuscript acceptance is bounded and independent",
+      "pass": true,
+      "evidence": {
+        "acceptance": "PASS_FOR_AUTHORIZED_MANUSCRIPT_SCOPE",
+        "cover": "USER_DEFERRED; user will manually supply identity/course/group/section information before submission",
+        "reviewer": {
+          "agent": "/root/independent_plus_review",
+          "relationship": "本轮唯一未参与改稿的只读子Agent；没有撰写或编辑Report、核心代码或原始材料；只提出意见和创建这两份记录。",
+          "same_model_family_as_author": true,
+          "human_reviewer": false,
+          "cross_model_review": false,
+          "additional_agents_spawned": false
+        }
+      }
+    },
+    {
+      "check": "Final independent record is stable and complete",
+      "pass": true,
+      "evidence": {
+        "json_sha256": "c2771a44a22ab9877ade9b76f2857a219ee7d7d118e9416c5a6b44281bf70b36",
+        "md_sha256": "0d412f8e3577e99e06e5867ea4d88f15ba0ee03954cbf531df0a0a9f96dca460"
+      }
+    },
+    {
+      "check": "Frozen matrix and comment dispositions remain unchanged",
+      "pass": true,
+      "evidence": {
+        "matrix": "19971df4f2a89a8739db46e095b153a681123b62bb63708e47f3fb207e0f543b",
+        "comments": "6ee5a31ab7e0fff2b67b0e307354c634cbdf43b32a1a83da3f9ee1347aea5afb"
+      }
+    },
+    {
+      "check": "Object trace copyedit changes descriptions only",
+      "pass": true,
+      "evidence": {
+        "changed_rows": 8,
+        "unchanged_other_rows": 26,
+        "english_sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207"
+      }
+    },
+    {
+      "check": "Chinese metadata has an accurate creation date and blank profile fields",
+      "pass": true,
+      "evidence": {
+        "dc:creator": "",
+        "cp:lastModifiedBy": "",
+        "dcterms:created": "2026-11-29T14:23:16Z"
+      }
+    },
+    {
+      "check": "Chinese note has no comments, anchors, relationships or unhandled revisions",
+      "pass": true,
+      "evidence": {
+        "commentRangeStart": 0,
+        "commentRangeEnd": 0,
+        "commentReference": 0,
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "pPrChange": 0,
+        "rPrChange": 0,
+        "tblPrChange": 0,
+        "sectPrChange": 0
+      }
+    },
+    {
+      "check": "Chinese note binds the final English SHA",
+      "pass": true,
+      "evidence": {
+        "report_sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207"
+      }
+    },
+    {
+      "check": "All historical matrix rows and parent comments represented",
+      "pass": true,
+      "evidence": {
+        "matrix_ids": [
+          "RM-01",
+          "RM-02",
+          "RM-03",
+          "RM-04",
+          "RM-05",
+          "RM-06",
+          "RM-07",
+          "RM-08",
+          "RM-09",
+          "RM-10",
+          "RM-11",
+          "RM-12",
+          "RM-13",
+          "RM-14",
+          "RM-15",
+          "RM-16",
+          "RM-17",
+          "RM-18",
+          "RM-19",
+          "RM-20",
+          "RM-21"
+        ],
+        "comment_ids": [
+          "C0",
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "C9",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "C19",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C25",
+          "C26",
+          "C27",
+          "C28",
+          "C29",
+          "C30",
+          "C31",
+          "C32",
+          "C33",
+          "C34",
+          "C35",
+          "C36",
+          "C37",
+          "C38",
+          "C39",
+          "C40",
+          "C41",
+          "C42",
+          "C43",
+          "C44",
+          "C45",
+          "C46",
+          "C47",
+          "C48",
+          "C49",
+          "C50",
+          "C51",
+          "C52",
+          "C53",
+          "C54",
+          "C55",
+          "C56",
+          "C57",
+          "C58",
+          "C59",
+          "C60",
+          "C61",
+          "C62",
+          "C63",
+          "C64",
+          "C65",
+          "C66",
+          "C67",
+          "C68",
+          "C69",
+          "C70",
+          "C71",
+          "C72",
+          "C73",
+          "C74",
+          "C75",
+          "C76",
+          "C77",
+          "C78",
+          "C79",
+          "C80",
+          "C81",
+          "C82",
+          "C83"
+        ]
+      }
+    },
+    {
+      "check": "No unresolved placeholder status",
+      "pass": true,
+      "evidence": {
+        "PENDING": 0,
+        "replacement_glyphs": 0
+      }
+    },
+    {
+      "check": "Chinese tables repeat their headers",
+      "pass": true,
+      "evidence": {
+        "tables": 11
+      }
+    },
+    {
+      "check": "Independent conclusion represented",
+      "pass": true,
+      "evidence": {
+        "verdict": "APPROVED"
+      }
+    },
+    {
+      "check": "User-deferred cover and research boundaries disclosed",
+      "pass": true,
+      "evidence": {
+        "cover_identity_status": "USER_DEFERRED"
+      }
+    },
+    {
+      "check": "Chinese rendered pages are A4 without text overflow or blank pages",
+      "pass": true,
+      "evidence": {
+        "pages": 43,
+        "outside": [],
+        "blank": []
+      }
+    },
+    {
+      "check": "No rendered field error",
+      "pass": true,
+      "evidence": {
+        "pages_checked": 43
+      }
+    },
+    {
+      "check": "Every final Chinese page has actual clear-image inspection",
+      "pass": true,
+      "evidence": {
+        "visual_record": "visual_review_change_note.json",
+        "pages": 43
+      }
+    },
+    {
+      "check": "All original files remain unchanged at delivery",
+      "pass": true,
+      "evidence": {
+        "checked": 356,
+        "changes": []
+      }
+    }
+  ],
+  "all_pass": true,
+  "fonts": [
+    {
+      "name": "TimesNewRomanPSMT",
+      "size": 11.04,
+      "chars": 16690
+    },
+    {
+      "name": "SimSun",
+      "size": 11.04,
+      "chars": 22090
+    },
+    {
+      "name": "SimHei",
+      "size": 15.96,
+      "chars": 11
+    },
+    {
+      "name": "TimesNewRomanPS-BoldMT",
+      "size": 15.96,
+      "chars": 1
+    },
+    {
+      "name": "TimesNewRomanPS-BoldMT",
+      "size": 12.96,
+      "chars": 43
+    },
+    {
+      "name": "SimHei",
+      "size": 12.96,
+      "chars": 126
+    },
+    {
+      "name": "TimesNewRomanPS-BoldMT",
+      "size": 10.56,
+      "chars": 28
+    },
+    {
+      "name": "SimSun",
+      "size": 10.56,
+      "chars": 6874
+    },
+    {
+      "name": "TimesNewRomanPSMT",
+      "size": 10.56,
+      "chars": 5432
+    },
+    {
+      "name": "TimesNewRomanPS-BoldMT",
+      "size": 11.52,
+      "chars": 1031
+    },
+    {
+      "name": "SimHei",
+      "size": 11.52,
+      "chars": 909
+    }
+  ]
+}

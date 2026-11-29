@@ -1,0 +1,356 @@
+{
+  "candidate": "change_candidate3",
+  "kind": "change",
+  "status": "PASS",
+  "docx_sha256": "7660a738bf9d2f46fefb2b4f0c86dd7fe6c56ecb3013501b828215821527387a",
+  "pdf_sha256": "4d96c42b4b18672ed33fdfb5d5f5030784eab40a548728986fd41152203d06a1",
+  "pages": [
+    {
+      "page": 1,
+      "png": "renders\\change_candidate3\\page-1.png",
+      "png_sha256": "97226459494baf6b74ff557a52cb15637b824e0b8697f307a7096777579a5e16",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 1 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 2,
+      "png": "renders\\change_candidate3\\page-2.png",
+      "png_sha256": "9dfe67fd73924c465d404c9283614124a537ea3a2999dc3b8b7db424f34e2dbb",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 2 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 3,
+      "png": "renders\\change_candidate3\\page-3.png",
+      "png_sha256": "3fc7a5df92dc0fc41d29d691fdd43b9f88ca1842854c1582b73a0b48c6f30430",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 3 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 4,
+      "png": "renders\\change_candidate3\\page-4.png",
+      "png_sha256": "6f101d4362ddd49a46c696c94da4c8d4f53dd86a1e6ca51278074574a974e086",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 4 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 5,
+      "png": "renders\\change_candidate3\\page-5.png",
+      "png_sha256": "659d0a65accdb32eda146701246a9bbde1fc00164dc4d1bc0f9fc31598edf602",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 5 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 6,
+      "png": "renders\\change_candidate3\\page-6.png",
+      "png_sha256": "f808f073eaec7bdd3232947295b2cf9c2243d35edc517004e1554e6d822ba95f",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 6 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 7,
+      "png": "renders\\change_candidate3\\page-7.png",
+      "png_sha256": "6aed07c9b5ad67f585bffe95a864c8c129a26cca14a350f4016b002b43afa573",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 7 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 8,
+      "png": "renders\\change_candidate3\\page-8.png",
+      "png_sha256": "1fb043aeb98ef66434e4ca6c1157805f8dcfd567332cc5bf11f6b84fdb25c1c4",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 8 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 9,
+      "png": "renders\\change_candidate3\\page-9.png",
+      "png_sha256": "f4c4099ec5e2224b58aac986b587f2116df669eb54453ad637ee819b75d19d3e",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 9 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 10,
+      "png": "renders\\change_candidate3\\page-10.png",
+      "png_sha256": "f6195da4674439d6fae3940e35803b40c433877a93536a2f5945b59dc59f8ffa",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 10 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 11,
+      "png": "renders\\change_candidate3\\page-11.png",
+      "png_sha256": "6c1b36081be05be56b1b52bb16fbaa1806eee89a133fea245e621e43caa97649",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 11 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 12,
+      "png": "renders\\change_candidate3\\page-12.png",
+      "png_sha256": "a58dd33339e363bd921ad22b12b54365a606b160bc7b41520d0d52a9cd3736ef",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 12 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 13,
+      "png": "renders\\change_candidate3\\page-13.png",
+      "png_sha256": "ef76b8fb60ca9419467185939327f54ec85c6a69042950ed087096b0d5225f57",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 13 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 14,
+      "png": "renders\\change_candidate3\\page-14.png",
+      "png_sha256": "ae86ca5be2a7326ecdae3014c80de771247b55e8fd9d3ca33071e1c19014e6be",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 14 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 15,
+      "png": "renders\\change_candidate3\\page-15.png",
+      "png_sha256": "0d40d57ff61b5a498caafdc4ca4740cf7ac8eaf23a4ecf3f250fd1f054e2c53f",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 15 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 16,
+      "png": "renders\\change_candidate3\\page-16.png",
+      "png_sha256": "f29648384b0d3acd45ffedd38dcb9faace8c5797ca97c08d4d3b679cb088c86c",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 16 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 17,
+      "png": "renders\\change_candidate3\\page-17.png",
+      "png_sha256": "6f8e14b3e37a91a0157f80e11eae1466476d4ef7cfd44d4ebd470ae751c5befa",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 17 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 18,
+      "png": "renders\\change_candidate3\\page-18.png",
+      "png_sha256": "2bac270f7f0937565c3ffbb37659f5e22e2b7dc40f693ef23ce341f5d061e970",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 18 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 19,
+      "png": "renders\\change_candidate3\\page-19.png",
+      "png_sha256": "5345b8b95ff3afef020ee67f658c6354f2331585e8f90ec3379fd1baa4546faa",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 19 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 20,
+      "png": "renders\\change_candidate3\\page-20.png",
+      "png_sha256": "3eb2572cf75cb9520c3ee92934774e884c4d34a17dddd1cc8ace7eb7b9a53f1f",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 20 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 21,
+      "png": "renders\\change_candidate3\\page-21.png",
+      "png_sha256": "9b5739532a2ad26c92358115bebd8ae52dc45eacfbacb8901316a47d70ddb119",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 21 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 22,
+      "png": "renders\\change_candidate3\\page-22.png",
+      "png_sha256": "9946980b668f21a57fbe1e56566be0831eeaf235cd0ead045154f0dc0a763107",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 22 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 23,
+      "png": "renders\\change_candidate3\\page-23.png",
+      "png_sha256": "c727f8b5d6f3388e48485ef60b32c09d86649e8044cde7b7873f58306bc76ee4",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 23 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 24,
+      "png": "renders\\change_candidate3\\page-24.png",
+      "png_sha256": "c1fadcd50c1fc788b70f28d88cb0e980114e6027a51b65de5d1cf694d6efbe30",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 24 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 25,
+      "png": "renders\\change_candidate3\\page-25.png",
+      "png_sha256": "8ab5cbceede8e96aee66181efe03c361b906b956591c50d2e937b40564ed6dc3",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 25 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 26,
+      "png": "renders\\change_candidate3\\page-26.png",
+      "png_sha256": "911739701c158a469663d1b19b8f47c28ed2f49b282e1de541d9f949d6fd0726",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 26 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 27,
+      "png": "renders\\change_candidate3\\page-27.png",
+      "png_sha256": "1d65b73dea6cedf9653b749654ceeb38d295cd6b544cfc3a4d438fa3afccf5a3",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 27 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 28,
+      "png": "renders\\change_candidate3\\page-28.png",
+      "png_sha256": "30e6c4e0a5a4b193beca245760b1ee9c03b7ea8d139cb412b562c6fbf407a655",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 28 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 29,
+      "png": "renders\\change_candidate3\\page-29.png",
+      "png_sha256": "9c56bb6932ae7ff213f5fa736db72f770706d551dfbe24fe532308fca837eb56",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 29 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 30,
+      "png": "renders\\change_candidate3\\page-30.png",
+      "png_sha256": "01ca69de50ac5adce098471f17bc0159fa57720181e75d39f4e325a908538801",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 30 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 31,
+      "png": "renders\\change_candidate3\\page-31.png",
+      "png_sha256": "f2b4ffccdeac6581f0a35746029749a01f9a8d6c79654cbdea817036089110ec",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 31 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 32,
+      "png": "renders\\change_candidate3\\page-32.png",
+      "png_sha256": "9c6b3187bf87f7078b698d45113c3e4b754e1913a0f4a18fbb5971e081b76d91",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 32 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 33,
+      "png": "renders\\change_candidate3\\page-33.png",
+      "png_sha256": "c256d38acf1156c6243249afbfe9f66763d48239479a7ef548972a164b466dfa",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 33 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 34,
+      "png": "renders\\change_candidate3\\page-34.png",
+      "png_sha256": "a38ee0a0553205bc09a83382952770f4170a263e4d0f611b88ad7ed594ee63d6",
+      "inspected": true,
+      "method": "Exact PNG SHA matches previously inspected 34 in visual_change_candidate2.json",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 35,
+      "png": "renders\\change_candidate3\\page-35.png",
+      "png_sha256": "7b975127068e5035a50d47f8ee262d1bb8489fc04fd25ee540abea8c1504286f",
+      "inspected": true,
+      "method": "Clear full-page image inspected through view_image",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 36,
+      "png": "renders\\change_candidate3\\page-36.png",
+      "png_sha256": "a8422efb263e8179c0b3238a4e543bfa7a96de42fa9c00590ddc2cc0aa09da4c",
+      "inspected": true,
+      "method": "Clear full-page image inspected through view_image",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 37,
+      "png": "renders\\change_candidate3\\page-37.png",
+      "png_sha256": "3c561d77013ad21659283a023bd8e4d2e71fa445fa301752890be1374740fd7f",
+      "inspected": true,
+      "method": "Clear full-page image inspected through view_image",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 38,
+      "png": "renders\\change_candidate3\\page-38.png",
+      "png_sha256": "2c25b384442cf3e7e1090f4771e8fb7fc483af8a430102cac080fe2c4d96813d",
+      "inspected": true,
+      "method": "Clear full-page image inspected through view_image",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 39,
+      "png": "renders\\change_candidate3\\page-39.png",
+      "png_sha256": "3f341e66ce1d41182b39afd01930daea37b3c4d96f3c160da99aad7f1512367b",
+      "inspected": true,
+      "method": "Clear full-page image inspected through view_image",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 40,
+      "png": "renders\\change_candidate3\\page-40.png",
+      "png_sha256": "49644283bc4c05ed1d08e039cf543835b02b7092c86c44c12ec72d05fe008b64",
+      "inspected": true,
+      "method": "Clear full-page image inspected through view_image",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 41,
+      "png": "renders\\change_candidate3\\page-41.png",
+      "png_sha256": "77fa757b02bc20c35367886ae9cea26bb15d105d8253e0c6a6b7953610b0bead",
+      "inspected": true,
+      "method": "Clear full-page image inspected through view_image",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 42,
+      "png": "renders\\change_candidate3\\page-42.png",
+      "png_sha256": "b54989c73fc69fbe407892bcbd6b20c1002a9672a79678cd4dadc09609290617",
+      "inspected": true,
+      "method": "Clear full-page image inspected through view_image",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    },
+    {
+      "page": 43,
+      "png": "renders\\change_candidate3\\page-43.png",
+      "png_sha256": "9a919226521a54541371307b3dd569491c56714d0796e63fb09da7c6a52e0705",
+      "inspected": true,
+      "method": "Clear full-page image inspected through view_image",
+      "checks": "Typeface and glyphs; equations and labels; table widths, headers and numbers; figure/axis/legend readability; captions; pagination, whitespace and page numbers."
+    }
+  ],
+  "reviewer": "Main author agent; visual self-check, not authorship-independent review",
+  "notes": "All 43 final clear pages covered: pages35-43 inspected anew after readable scope/findings and exact object-action revisions; pages1-34 have identical PNG SHA to previously inspected pages. All table continuation headers, fonts, page numbers, text, citations and plans readable without clipping or blank pages. Main-agent acceptance of Chinese note only; independent reviewer approval separately binds the unchanged English artifact.",
+  "recorded_at": "2026-11-29T22:27:14.655403+08:00"
+}
