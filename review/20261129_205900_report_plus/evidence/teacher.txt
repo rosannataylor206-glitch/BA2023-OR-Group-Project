@@ -1,0 +1,76 @@
+P000 [] Group Component Guideline
+P001 [] BUS2003 Operation research
+P002 [] The goal of this assignment is to conduct data analytics for a business company/event and suggest design improvement(s) for the company/event, using the visualization and operations research techniques you have learned so far. Remember that you are taking a business course - you are learning how to connect the use of the techniques of analytics with real business issues. The ability to infer the data generation process of your dataset, understand relationships between variables, interpret the data analysis results, and formulate solutions to business problems is of particular importance. 
+P003 [] 
+P004 [ListParagraph] You are asked to use Lingo or Python to conduct data processing and operations analysis.
+P005 [] 
+P006 [ListParagraph] You can use any topic in mathematical competitions of China or USA recent years. 
+P007 [] 
+P008 [ListParagraph] A problem around operations research is recommended.
+P009 [] 
+P010 [Default] Recommended Group Size: 
+P011 [Default] 5 or 5- students
+P012 [Default] 
+P013 [Default] Group Assignment Guideline:
+P014 [] 
+P015 [] Cover Page (1 page)
+P016 [] Project Title
+P017 [] Details of the Group
+P018 [] Students' IDs
+P019 [] Names
+P020 [] Course name
+P021 [] Section Number
+P022 [] 
+P023 [Default] Introduction:
+P024 [Default] Identify the business problem you aim to solve and define the topic that represents this problem.
+P025 [Default] Model Building:
+P026 [Default] Build a model (e.g., operations research models) to identify significant factors affecting the dependent variable.
+P027 [Default] Discuss your model building process, variable selection, diagnostic checking techniques, and your rationale for the final model chosen.
+P028 [Default] Data and Variables:
+P029 [Default] Explain the source of your data.
+P030 [Default] Create a data dictionary detailing your variables.
+P031 [Default] Data Processing and Transformation:
+P032 [Default] Process and transform your data as needed. This may include dealing with missing values.
+P033 [Default] Empirical results and Implications:
+P034 [Default] Summarize your findings and discuss their general implications based on data.
+P035 [Default] Propose an actionable solution to the business problem based on your results.
+P036 [Default] Discuss how your results can help predict the dependent variable and influence business strategy.
+P037 [Default] Discuss any potential limitations of your project.
+P038 [] 
+P039 [] References (about 1-2 pages)
+P040 [] Follow the APA guidelines for references and in-text citations. 
+P041 [] Please DO NOT use Wikipedia as a reference.
+P042 [] Provide a complete and accurate list of "References." Each claim should be supported by at least one citation.
+P043 [] 
+P044 [Default] Formatting:
+P045 [Default] 
+P046 [] Page Length: up to 25 pages (strict upper limit, excluding cover page, references and appendix)
+P047 [] 
+P048 [] Page size: A4
+P049 [] Margin: 2.54 cm per Side
+P050 [] Spacing: Double Spacing
+P051 [] Font: Times New Roman, Size 12.
+P052 [] 
+P053 [Default] 
+P054 [Default] 
+P055 [Default] 
+P056 [Default] 
+P057 [Default] 
+P058 [Default] 
+P059 [Default] 
+P060 [Default] Submission:
+P061 [Default] 
+P062 [] Deadline: Weekend of Week 13. Only submit the soft copy (in word/pdf format) of your reports.
+P063 [] Please name the soft copy of the group project report using the group number and section number, e.g., “Group1_1001.docx”. 
+P064 [ListParagraph] The project/proposal must be written in English Language only. Follow the APA guidelines for references and in-text citations. Provide a complete and accurate list of "References." Each claim should be supported by at least one citation.
+P065 [ListParagraph] Late submissions: Assignment submissions after the due date will be considered late. Late submissions will be subjected to a penalty of 30% of the total points. No submission will be accepted after one week beyond the due date.
+P066 [ListParagraph] 
+P067 [] Note that plagiarism is a severe offense. Any group that committed plagiarism will get a zero for the project.
+P068 [] 
+P069 [Default] Group Presentations Guideline (Recommended)
+P070 [Default] 
+P071 [ListParagraph] Time: 18-20 minutes + 5-10 minutes Q&A
+P072 [ListParagraph] Order of groups: decided by a lucky draw.
+P073 [ListParagraph] Slides: Print a hard copy of your slides and submit it to me before presenting your presentation.
+P074 [] 
+P075 [] 

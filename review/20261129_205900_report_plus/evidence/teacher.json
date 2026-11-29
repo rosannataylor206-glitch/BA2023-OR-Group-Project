@@ -1,0 +1,633 @@
+{
+  "file": "3. BUS2003_Group Assignment Guideline (4).docx",
+  "sha256": "9433d595fe7077dc1eed0569a45a1e2382e85f2ce1d29554e4c824686c7660a5",
+  "paragraphs": 76,
+  "tables": 0,
+  "equations": 0,
+  "drawings": 0,
+  "media": [],
+  "revisions": {
+    "ins": 0,
+    "del": 0,
+    "moveFrom": 0,
+    "moveTo": 0,
+    "pPrChange": 0,
+    "rPrChange": 0,
+    "tblPrChange": 0,
+    "sectPrChange": 0
+  },
+  "comments": [],
+  "blocks": [
+    {
+      "block": 0,
+      "paragraph": 0,
+      "style": "",
+      "text": "Group Component Guideline",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 1,
+      "paragraph": 1,
+      "style": "",
+      "text": "BUS2003 Operation research",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 2,
+      "paragraph": 2,
+      "style": "",
+      "text": "The goal of this assignment is to conduct data analytics for a business company/event and suggest design improvement(s) for the company/event, using the visualization and operations research techniques you have learned so far. Remember that you are taking a business course - you are learning how to connect the use of the techniques of analytics with real business issues. The ability to infer the data generation process of your dataset, understand relationships between variables, interpret the data analysis results, and formulate solutions to business problems is of particular importance. ",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 3,
+      "paragraph": 3,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 4,
+      "paragraph": 4,
+      "style": "ListParagraph",
+      "text": "You are asked to use Lingo or Python to conduct data processing and operations analysis.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 5,
+      "paragraph": 5,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 6,
+      "paragraph": 6,
+      "style": "ListParagraph",
+      "text": "You can use any topic in mathematical competitions of China or USA recent years. ",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 7,
+      "paragraph": 7,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 8,
+      "paragraph": 8,
+      "style": "ListParagraph",
+      "text": "A problem around operations research is recommended.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 9,
+      "paragraph": 9,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 10,
+      "paragraph": 10,
+      "style": "Default",
+      "text": "Recommended Group Size: ",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 11,
+      "paragraph": 11,
+      "style": "Default",
+      "text": "5 or 5- students",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 12,
+      "paragraph": 12,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 13,
+      "paragraph": 13,
+      "style": "Default",
+      "text": "Group Assignment Guideline:",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 14,
+      "paragraph": 14,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 15,
+      "paragraph": 15,
+      "style": "",
+      "text": "Cover Page (1 page)",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 16,
+      "paragraph": 16,
+      "style": "",
+      "text": "Project Title",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 17,
+      "paragraph": 17,
+      "style": "",
+      "text": "Details of the Group",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 18,
+      "paragraph": 18,
+      "style": "",
+      "text": "Students' IDs",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 19,
+      "paragraph": 19,
+      "style": "",
+      "text": "Names",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 20,
+      "paragraph": 20,
+      "style": "",
+      "text": "Course name",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 21,
+      "paragraph": 21,
+      "style": "",
+      "text": "Section Number",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 22,
+      "paragraph": 22,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 23,
+      "paragraph": 23,
+      "style": "Default",
+      "text": "Introduction:",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 24,
+      "paragraph": 24,
+      "style": "Default",
+      "text": "Identify the business problem you aim to solve and define the topic that represents this problem.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 25,
+      "paragraph": 25,
+      "style": "Default",
+      "text": "Model Building:",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 26,
+      "paragraph": 26,
+      "style": "Default",
+      "text": "Build a model (e.g., operations research models) to identify significant factors affecting the dependent variable.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 27,
+      "paragraph": 27,
+      "style": "Default",
+      "text": "Discuss your model building process, variable selection, diagnostic checking techniques, and your rationale for the final model chosen.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 28,
+      "paragraph": 28,
+      "style": "Default",
+      "text": "Data and Variables:",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 29,
+      "paragraph": 29,
+      "style": "Default",
+      "text": "Explain the source of your data.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 30,
+      "paragraph": 30,
+      "style": "Default",
+      "text": "Create a data dictionary detailing your variables.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 31,
+      "paragraph": 31,
+      "style": "Default",
+      "text": "Data Processing and Transformation:",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 32,
+      "paragraph": 32,
+      "style": "Default",
+      "text": "Process and transform your data as needed. This may include dealing with missing values.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 33,
+      "paragraph": 33,
+      "style": "Default",
+      "text": "Empirical results and Implications:",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 34,
+      "paragraph": 34,
+      "style": "Default",
+      "text": "Summarize your findings and discuss their general implications based on data.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 35,
+      "paragraph": 35,
+      "style": "Default",
+      "text": "Propose an actionable solution to the business problem based on your results.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 36,
+      "paragraph": 36,
+      "style": "Default",
+      "text": "Discuss how your results can help predict the dependent variable and influence business strategy.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 37,
+      "paragraph": 37,
+      "style": "Default",
+      "text": "Discuss any potential limitations of your project.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 38,
+      "paragraph": 38,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 39,
+      "paragraph": 39,
+      "style": "",
+      "text": "References (about 1-2 pages)",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 40,
+      "paragraph": 40,
+      "style": "",
+      "text": "Follow the APA guidelines for references and in-text citations. ",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 41,
+      "paragraph": 41,
+      "style": "",
+      "text": "Please DO NOT use Wikipedia as a reference.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 42,
+      "paragraph": 42,
+      "style": "",
+      "text": "Provide a complete and accurate list of \"References.\" Each claim should be supported by at least one citation.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 43,
+      "paragraph": 43,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 44,
+      "paragraph": 44,
+      "style": "Default",
+      "text": "Formatting:",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 45,
+      "paragraph": 45,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 46,
+      "paragraph": 46,
+      "style": "",
+      "text": "Page Length: up to 25 pages (strict upper limit, excluding cover page, references and appendix)",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 47,
+      "paragraph": 47,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 48,
+      "paragraph": 48,
+      "style": "",
+      "text": "Page size: A4",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 49,
+      "paragraph": 49,
+      "style": "",
+      "text": "Margin: 2.54 cm per Side",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 50,
+      "paragraph": 50,
+      "style": "",
+      "text": "Spacing: Double Spacing",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 51,
+      "paragraph": 51,
+      "style": "",
+      "text": "Font: Times New Roman, Size 12.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 52,
+      "paragraph": 52,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 53,
+      "paragraph": 53,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 54,
+      "paragraph": 54,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 55,
+      "paragraph": 55,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 56,
+      "paragraph": 56,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 57,
+      "paragraph": 57,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 58,
+      "paragraph": 58,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 59,
+      "paragraph": 59,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 60,
+      "paragraph": 60,
+      "style": "Default",
+      "text": "Submission:",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 61,
+      "paragraph": 61,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 62,
+      "paragraph": 62,
+      "style": "",
+      "text": "Deadline: Weekend of Week 13. Only submit the soft copy (in word/pdf format) of your reports.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 63,
+      "paragraph": 63,
+      "style": "",
+      "text": "Please name the soft copy of the group project report using the group number and section number, e.g., “Group1_1001.docx”. ",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 64,
+      "paragraph": 64,
+      "style": "ListParagraph",
+      "text": "The project/proposal must be written in English Language only. Follow the APA guidelines for references and in-text citations. Provide a complete and accurate list of \"References.\" Each claim should be supported by at least one citation.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 65,
+      "paragraph": 65,
+      "style": "ListParagraph",
+      "text": "Late submissions: Assignment submissions after the due date will be considered late. Late submissions will be subjected to a penalty of 30% of the total points. No submission will be accepted after one week beyond the due date.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 66,
+      "paragraph": 66,
+      "style": "ListParagraph",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 67,
+      "paragraph": 67,
+      "style": "",
+      "text": "Note that plagiarism is a severe offense. Any group that committed plagiarism will get a zero for the project.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 68,
+      "paragraph": 68,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 69,
+      "paragraph": 69,
+      "style": "Default",
+      "text": "Group Presentations Guideline (Recommended)",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 70,
+      "paragraph": 70,
+      "style": "Default",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 71,
+      "paragraph": 71,
+      "style": "ListParagraph",
+      "text": "Time: 18-20 minutes + 5-10 minutes Q&A",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 72,
+      "paragraph": 72,
+      "style": "ListParagraph",
+      "text": "Order of groups: decided by a lucky draw.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 73,
+      "paragraph": 73,
+      "style": "ListParagraph",
+      "text": "Slides: Print a hard copy of your slides and submit it to me before presenting your presentation.",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 74,
+      "paragraph": 74,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    },
+    {
+      "block": 75,
+      "paragraph": 75,
+      "style": "",
+      "text": "",
+      "comments": [],
+      "equations": []
+    }
+  ],
+  "sections": [
+    "<ns0:sectPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" ns0:rsidR=\"00355CE4\" ns0:rsidRPr=\"00355CE4\"><ns0:pgSz ns0:w=\"12240\" ns0:h=\"15840\" /><ns0:pgMar ns0:top=\"1440\" ns0:right=\"1440\" ns0:bottom=\"1440\" ns0:left=\"1440\" ns0:header=\"720\" ns0:footer=\"720\" ns0:gutter=\"0\" /><ns0:pgNumType ns0:start=\"1\" /><ns0:cols ns0:space=\"720\" /></ns0:sectPr>"
+  ]
+}

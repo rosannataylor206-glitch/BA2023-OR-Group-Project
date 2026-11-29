@@ -1,0 +1,92 @@
+[
+  {
+    "path": "results/independent_v9.json",
+    "sha256": "d7f6d97669947eefefc67448cd0451766cab529314871d0592e04d5c3f5da90d",
+    "bytes": 3660
+  },
+  {
+    "path": "results/joint_v9.json",
+    "sha256": "1623a6a2955e85feb824dc3e2a293788391bc94b0f21842c96fc05bcea0694c2",
+    "bytes": 67332577
+  },
+  {
+    "path": "results/phases_v9.json",
+    "sha256": "eda270d2650f3e653089850ca17dc3c33f2dd7f430554c37a4c8415963bb586e",
+    "bytes": 45532268
+  },
+  {
+    "path": "results/physics_v9.json",
+    "sha256": "f4d9fa35deff71e4216fcbaba88e4de5cb9b01980b54a6fa33bc216b4ee5faeb",
+    "bytes": 163619
+  },
+  {
+    "path": "results/physics_v9_catalogue.csv",
+    "sha256": "14e24a1a082ee842414104a38dc23399d6891383443b3a407e112567d2b5e0b2",
+    "bytes": 4845
+  },
+  {
+    "path": "results/policy_summary_v9.csv",
+    "sha256": "6b4d132ae2adc5ec863cb3a93b4f4d39ae4e90f1208fb68b80fd639c98fb574b",
+    "bytes": 2021980
+  },
+  {
+    "path": "results/run_record.json",
+    "sha256": "9641d4a5723f8e4d398f1fae2abf44e622efff340b2906df37c19d48fcf2d3ac",
+    "bytes": 3577
+  },
+  {
+    "path": "results/sensitivity_phases_v9.json",
+    "sha256": "1c634c83ceec2a8cf09e743f418fcb18cda8027515d41ab358cf1f0286340ead",
+    "bytes": 12767498
+  },
+  {
+    "path": "results/sensitivity_v9.csv",
+    "sha256": "dde1b5783de2fea3e3a2f5068c274fe169448e75731420494fbf361cbafaaa84",
+    "bytes": 16921
+  },
+  {
+    "path": "results/sensitivity_v9.json",
+    "sha256": "4c45706fb0685720332a802669ed1d024b9d3b1a4220feafd2832d3be09ddb5c",
+    "bytes": 28258363
+  },
+  {
+    "path": "results/share_lp_check_v9.json",
+    "sha256": "225609bbe986c23861c4ed3de46dccad2a4090eb154bc2a5bdedb63b10908ac4",
+    "bytes": 3728
+  },
+  {
+    "path": "results/supplemental/high_carbon_grid.csv",
+    "sha256": "4ed55e7bdc99c217ac022054c26b06d0ccdc648fc5f9d530f82bc5fce1f47cc6",
+    "bytes": 633
+  },
+  {
+    "path": "results/supplemental/low_carbon_grid.csv",
+    "sha256": "351aef7d4f98bedcbbcf068acbbc8304983e74b694d7eaa52fd2fc99eb42c83f",
+    "bytes": 755
+  },
+  {
+    "path": "results/supplemental/q2_fault_attribution.csv",
+    "sha256": "a178aa9cba4904e9793df2f5af1acfbfb6065815443107dba06b7223806f50db",
+    "bytes": 4187
+  },
+  {
+    "path": "results/supplemental/q4_q5_joint_screening.csv",
+    "sha256": "4f4f1361f8c8f7911daaafb8ef545016fe6d72bf8731981d2db812ab257f0a7c",
+    "bytes": 13377
+  },
+  {
+    "path": "results/supplemental/q4_q5_joint_screening_custom.csv",
+    "sha256": "f5e239f4635c2adc81afb4efa75f280dc4f3551e659d2e253676e35239c79a40",
+    "bytes": 867
+  },
+  {
+    "path": "results/water_v9.json",
+    "sha256": "fe368306c82e760da1a1e9f44fc7b0d75397485215f2f55e5510ccff18780639",
+    "bytes": 480992
+  },
+  {
+    "path": "results/论文组结果表.csv",
+    "sha256": "cc2964129a31bf9dfede9e5beba3202528ddc6bdbf25423e9aba28e5a7571778",
+    "bytes": 16610
+  }
+]

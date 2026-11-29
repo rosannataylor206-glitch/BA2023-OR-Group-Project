@@ -1,0 +1,113 @@
+[
+  {
+    "command": [
+      "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\venv\\Scripts\\python.exe",
+      "run_v9.py"
+    ],
+    "cwd": "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\program",
+    "exit_code": 0,
+    "seconds": 98.97864659997867,
+    "log_sha256": "e1e5e8b6a1bc6de2d9f4c394894451cd15553a4ad5a29585c89059542f46014a"
+  },
+  {
+    "command": [
+      "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\venv\\Scripts\\python.exe",
+      "share_lp_check_v9.py"
+    ],
+    "cwd": "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\program",
+    "exit_code": 0,
+    "seconds": 1.8319822999765165,
+    "log_sha256": "8c8cad5d076b15fdfa5a42cfc45a17e576cb013875bcf7eb99f4aa8ad531c935"
+  },
+  {
+    "command": [
+      "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\venv\\Scripts\\python.exe",
+      "programming_handoff.py"
+    ],
+    "cwd": "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\program",
+    "exit_code": 0,
+    "seconds": 1.0816939999931492,
+    "log_sha256": "7f665992ce9bcf55108c121e8041da0781add3ce465a3af8fd942f91cde7cc51"
+  },
+  {
+    "command": [
+      "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\venv\\Scripts\\python.exe",
+      "plot_handoff.py"
+    ],
+    "cwd": "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\program",
+    "exit_code": 0,
+    "seconds": 9.486623400007375,
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "command": [
+      "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\venv\\Scripts\\python.exe",
+      "fault_attribution_v9.py"
+    ],
+    "cwd": "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\program",
+    "exit_code": 0,
+    "seconds": 3.754335000005085,
+    "log_sha256": "34f680c509a90a45a882da21ec2d9115ff6ba77d7ed3754af72d508be10e5f85"
+  },
+  {
+    "command": [
+      "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\venv\\Scripts\\python.exe",
+      "joint_screening_v9.py"
+    ],
+    "cwd": "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\program",
+    "exit_code": 0,
+    "seconds": 1.2554231000249274,
+    "log_sha256": "075bedaf04ea46dbfba65a3e74190e52fe4ebd45217a81a28f4d60d05749e5e4"
+  },
+  {
+    "command": [
+      "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\venv\\Scripts\\python.exe",
+      "joint_screening_v9.py",
+      "--deadline-years",
+      "350",
+      "--emissions-cap-gt",
+      "1.99",
+      "2.81"
+    ],
+    "cwd": "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\program",
+    "exit_code": 0,
+    "seconds": 1.1388193999882787,
+    "log_sha256": "888fa252aa5bba548c370756d35916d7d7ceb14e0f73a80e6366cc0d372807ff"
+  },
+  {
+    "command": [
+      "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\venv\\Scripts\\python.exe",
+      "joint_screening_v9.py",
+      "--scenario",
+      "low_carbon_grid",
+      "--deadline-years",
+      "350",
+      "--emissions-cap-gt",
+      "2.81",
+      "--output",
+      "results/supplemental/low_carbon_grid.csv"
+    ],
+    "cwd": "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\program",
+    "exit_code": 0,
+    "seconds": 1.0129183999961242,
+    "log_sha256": "614f1498a6dc5251f3fbcc5f07176c1d22675169c090bea245bb8a8e56735cb2"
+  },
+  {
+    "command": [
+      "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\venv\\Scripts\\python.exe",
+      "joint_screening_v9.py",
+      "--scenario",
+      "high_carbon_grid",
+      "--deadline-years",
+      "350",
+      "--emissions-cap-gt",
+      "2.81",
+      "--output",
+      "results/supplemental/high_carbon_grid.csv"
+    ],
+    "cwd": "C:\\Users\\HUAWEI\\Documents\\GitHub\\BA2023-OR-Group-Project\\review\\20261129_205900_report_plus\\isolated\\program",
+    "exit_code": 0,
+    "seconds": 0.9987936999532394,
+    "log_sha256": "2cdda315c8012400dfe6f08e113a409e7ce5460d1d9b7321890795014eb15dcb"
+  }
+]

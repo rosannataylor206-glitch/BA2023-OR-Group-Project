@@ -1,0 +1,82 @@
+[
+  {
+    "parent_paragraph": 50,
+    "relationship": "rId9",
+    "target": "media/image1.png",
+    "sha256": "1555e1e477806a428ee13a74b5ee1554e158df374764952bba4f2c710421e875",
+    "pixels": [
+      1152,
+      1814
+    ]
+  },
+  {
+    "parent_paragraph": 61,
+    "relationship": "rId10",
+    "target": "media/image2.png",
+    "sha256": "b44e3c61914934b83c5057ae826099dd35056da68fecbe322f0ad25887c238e2",
+    "pixels": [
+      1656,
+      1448
+    ]
+  },
+  {
+    "parent_paragraph": 61,
+    "relationship": "rId11",
+    "target": "media/image3.png",
+    "sha256": "9d69fc0148ef9864f7593d645bd2534136ad2b2fe2f935e8d60076e93629af25",
+    "pixels": [
+      1486,
+      1242
+    ]
+  },
+  {
+    "parent_paragraph": 62,
+    "relationship": "rId12",
+    "target": "media/image4.png",
+    "sha256": "18ba668276e5079298383a53d03133e977b9404e747487d54947282e99764a63",
+    "pixels": [
+      3016,
+      1306
+    ]
+  },
+  {
+    "parent_paragraph": 134,
+    "relationship": "rId13",
+    "target": "media/image5.png",
+    "sha256": "c2c2a6c37e0e3b87846a822adf9cc0f7b430a50e0bb140fa259b249af7667097",
+    "pixels": [
+      1890,
+      825
+    ]
+  },
+  {
+    "parent_paragraph": 151,
+    "relationship": "rId14",
+    "target": "media/image6.png",
+    "sha256": "8491d8f8fca3efd1d82085f03c7dcbc683ba3745021a96923c9e276e4223fbdf",
+    "pixels": [
+      1870,
+      837
+    ]
+  },
+  {
+    "parent_paragraph": 165,
+    "relationship": "rId15",
+    "target": "media/image7.png",
+    "sha256": "b0ec72b2869c74c0b0c6068e85edf7593074fcdab88d14a49930e1cb29911fe9",
+    "pixels": [
+      1456,
+      874
+    ]
+  },
+  {
+    "parent_paragraph": 170,
+    "relationship": "rId16",
+    "target": "media/image8.png",
+    "sha256": "954d3c37cb170374ef673bd573c4bd8ab19caa0ccd802f92517fd942cff1372d",
+    "pixels": [
+      1442,
+      874
+    ]
+  }
+]
