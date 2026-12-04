@@ -1,0 +1,61 @@
+{
+  "repository": "rosannataylor206-glitch/BA2023-OR-Group-Project",
+  "visibility": "Public verified before publication",
+  "target_branch": "feature/paper/huawei-report-20261128",
+  "base_commit": "ae9349d217343a8f6cce882e2aa9060c1e23de97",
+  "pr": 28,
+  "authorization": "用户明确要求整理本次修改并同步到指定仓库；范围限于本次自有Pro稿和配套说明/验证/管理记录。",
+  "payload_files": [
+    {
+      "path": "review/20261205_report_pro/Lunar_Colony_Report_pro.docx",
+      "size_bytes": 470819,
+      "sha256": "810bb05f185922c1bec3105c848f0adf2563369057fb4e22660d8af5d60df971",
+      "git_blob_sha1": "f82156932400bca62cb901645ecf015521dd2f2e",
+      "privacy_scan": "PASS"
+    },
+    {
+      "path": "review/20261205_report_pro/README.md",
+      "size_bytes": 4059,
+      "sha256": "b1cf15bb3bd52d7ae6549425170003321e93831da6b7d268c8895fec8f7bd3f1",
+      "git_blob_sha1": "a00e49d0f4b5cfe6bc04062d6a07f3b751b63243",
+      "privacy_scan": "PASS"
+    },
+    {
+      "path": "review/20261205_report_pro/.gitignore",
+      "size_bytes": 108,
+      "sha256": "2a26f6850251869b4edbe4ba008d84e6097020a15cb7a8314f67c9dbd59557fc",
+      "git_blob_sha1": "a57bf45cf77897bda4c92dcfb80a684bb47c367d",
+      "privacy_scan": "PASS"
+    },
+    {
+      "path": "review/20261205_report_pro/evidence/revision_manifest.json",
+      "size_bytes": 18565,
+      "sha256": "cb56fc1303a085e53abe87847cf26aec3745eb8dec634acf7696f8f5e02d7ea8",
+      "git_blob_sha1": "945b50b19c6dd948dd56752df7bda96f2ebc7d1d",
+      "privacy_scan": "PASS"
+    },
+    {
+      "path": "review/20261205_report_pro/evidence/public_validation_summary.json",
+      "size_bytes": 5712,
+      "sha256": "ac04621f50d61760de240f1f4033f9fecfe991fff37c9e67bd100e1b2ea233c8",
+      "git_blob_sha1": "f0df7fb04e4528230c8d0db8d262cfc9aa10be4f",
+      "privacy_scan": "PASS"
+    },
+    {
+      "path": "PROGRESS.md",
+      "size_bytes": 14478,
+      "sha256": "b673c4432740ff457c14003ce6211474411bb6736fffb1c18a38272fe0504162",
+      "git_blob_sha1": "f7f83242dc7e9d7ef9215f8c5bfe09658680abb0",
+      "privacy_scan": "PASS"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 4064,
+      "sha256": "6ac5b9cc389dfe624f04d4fe00301b15cb60e0b06a18eb971369a0f2592cd964",
+      "git_blob_sha1": "da6b2da467994f643af34124205b1be6c9a6fb33",
+      "privacy_scan": "PASS"
+    }
+  ],
+  "manifest_self_note": "本清单不包含自身哈希，避免自引用；发布提交的Git树和远程比较另外核验清单本身。",
+  "excluded": "本次本地渲染PNG/PDF、脚本、课程/题面全文、临时稿、含本机路径的原始执行记录和旧历史成果不作为本次新增上传。"
+}
