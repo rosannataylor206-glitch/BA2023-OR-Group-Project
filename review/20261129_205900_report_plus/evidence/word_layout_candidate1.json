@@ -1,0 +1,259 @@
+﻿{
+    "renderer":  "Microsoft Word",
+    "version":  "16.0",
+    "pages":  42,
+    "words":  7795,
+    "equations":  18,
+    "tables":  13,
+    "inline_shapes":  5,
+    "comments":  0,
+    "revisions":  0,
+    "headings":  [
+                     {
+                         "text":  "Abstract",
+                         "style":  "Heading 1",
+                         "physical_page":  2,
+                         "adjusted_page":  1
+                     },
+                     {
+                         "text":  "Contents",
+                         "style":  "Heading 1",
+                         "physical_page":  3,
+                         "adjusted_page":  2
+                     },
+                     {
+                         "text":  "Abstract\t1",
+                         "style":  "TOC 1",
+                         "physical_page":  3,
+                         "adjusted_page":  2
+                     },
+                     {
+                         "text":  "Contents\t2",
+                         "style":  "TOC 1",
+                         "physical_page":  3,
+                         "adjusted_page":  2
+                     },
+                     {
+                         "text":  "Agency Letter\t26",
+                         "style":  "TOC 1",
+                         "physical_page":  3,
+                         "adjusted_page":  2
+                     },
+                     {
+                         "text":  "References\t28",
+                         "style":  "TOC 1",
+                         "physical_page":  3,
+                         "adjusted_page":  2
+                     },
+                     {
+                         "text":  "Appendix A Certificate details\t29",
+                         "style":  "TOC 1",
+                         "physical_page":  3,
+                         "adjusted_page":  2
+                     },
+                     {
+                         "text":  "Appendix B Variable and parameter dictionary\t32",
+                         "style":  "TOC 1",
+                         "physical_page":  3,
+                         "adjusted_page":  2
+                     },
+                     {
+                         "text":  "Appendix C Cost and emissions coefficients\t36",
+                         "style":  "TOC 1",
+                         "physical_page":  3,
+                         "adjusted_page":  2
+                     },
+                     {
+                         "text":  "Appendix D Reproducibility and validation scope\t39",
+                         "style":  "TOC 1",
+                         "physical_page":  3,
+                         "adjusted_page":  2
+                     },
+                     {
+                         "text":  "1 Introduction and decision problem",
+                         "style":  "Heading 1",
+                         "physical_page":  4,
+                         "adjusted_page":  3
+                     },
+                     {
+                         "text":  "2 Data assumptions and variables",
+                         "style":  "Heading 1",
+                         "physical_page":  4,
+                         "adjusted_page":  3
+                     },
+                     {
+                         "text":  "2.1 Input identities and preparation",
+                         "style":  "Heading 2",
+                         "physical_page":  4,
+                         "adjusted_page":  3
+                     },
+                     {
+                         "text":  "2.2 Boundaries and decision roles",
+                         "style":  "Heading 2",
+                         "physical_page":  6,
+                         "adjusted_page":  5
+                     },
+                     {
+                         "text":  "3 Mathematical model and solution",
+                         "style":  "Heading 1",
+                         "physical_page":  7,
+                         "adjusted_page":  6
+                     },
+                     {
+                         "text":  "3.1 Mission mass interface",
+                         "style":  "Heading 2",
+                         "physical_page":  7,
+                         "adjusted_page":  6
+                     },
+                     {
+                         "text":  "3.2 Transport services and rolling faults",
+                         "style":  "Heading 2",
+                         "physical_page":  8,
+                         "adjusted_page":  7
+                     },
+                     {
+                         "text":  "3.3 A sufficient integer construction certificate",
+                         "style":  "Heading 2",
+                         "physical_page":  9,
+                         "adjusted_page":  8
+                     },
+                     {
+                         "text":  "3.4 Water service inventory and equipment",
+                         "style":  "Heading 2",
+                         "physical_page":  10,
+                         "adjusted_page":  9
+                     },
+                     {
+                         "text":  "3.5 Integrated objectives and finite solution method",
+                         "style":  "Heading 2",
+                         "physical_page":  11,
+                         "adjusted_page":  10
+                     },
+                     {
+                         "text":  "4 Results and decision analysis",
+                         "style":  "Heading 1",
+                         "physical_page":  12,
+                         "adjusted_page":  11
+                     },
+                     {
+                         "text":  "4.1 Q1 Construction cost and time",
+                         "style":  "Heading 2",
+                         "physical_page":  12,
+                         "adjusted_page":  11
+                     },
+                     {
+                         "text":  "4.2 Q2 Fixed allocation and reselection under faults",
+                         "style":  "Heading 2",
+                         "physical_page":  14,
+                         "adjusted_page":  13
+                     },
+                     {
+                         "text":  "4.3 Q3 First-year water and additional preparation",
+                         "style":  "Heading 2",
+                         "physical_page":  15,
+                         "adjusted_page":  14
+                     },
+                     {
+                         "text":  "4.4 Complete policies and the cost of a shorter bound",
+                         "style":  "Heading 2",
+                         "physical_page":  18,
+                         "adjusted_page":  17
+                     },
+                     {
+                         "text":  "4.5 Q4 Environmental screening and adjustment",
+                         "style":  "Heading 2",
+                         "physical_page":  19,
+                         "adjusted_page":  18
+                     },
+                     {
+                         "text":  "5 Verification and sensitivity",
+                         "style":  "Heading 1",
+                         "physical_page":  21,
+                         "adjusted_page":  20
+                     },
+                     {
+                         "text":  "5.1 Numerical and structural checks",
+                         "style":  "Heading 2",
+                         "physical_page":  21,
+                         "adjusted_page":  20
+                     },
+                     {
+                         "text":  "5.2 Tested engineering sensitivities",
+                         "style":  "Heading 2",
+                         "physical_page":  22,
+                         "adjusted_page":  21
+                     },
+                     {
+                         "text":  "6 Management implications and limitations",
+                         "style":  "Heading 1",
+                         "physical_page":  24,
+                         "adjusted_page":  23
+                     },
+                     {
+                         "text":  "6.1 Conditions for an agency decision",
+                         "style":  "Heading 2",
+                         "physical_page":  24,
+                         "adjusted_page":  23
+                     },
+                     {
+                         "text":  "6.2 Strengths and material limitations",
+                         "style":  "Heading 2",
+                         "physical_page":  25,
+                         "adjusted_page":  24
+                     },
+                     {
+                         "text":  "7 Conclusion",
+                         "style":  "Heading 1",
+                         "physical_page":  25,
+                         "adjusted_page":  24
+                     },
+                     {
+                         "text":  "Agency Letter",
+                         "style":  "Heading 1",
+                         "physical_page":  27,
+                         "adjusted_page":  26
+                     },
+                     {
+                         "text":  "References",
+                         "style":  "Heading 1",
+                         "physical_page":  29,
+                         "adjusted_page":  28
+                     },
+                     {
+                         "text":  "Appendix A Certificate details",
+                         "style":  "Heading 1",
+                         "physical_page":  30,
+                         "adjusted_page":  29
+                     },
+                     {
+                         "text":  "A.1 Deployment packetization and phase handoff",
+                         "style":  "Heading 2",
+                         "physical_page":  30,
+                         "adjusted_page":  29
+                     },
+                     {
+                         "text":  "A.2 Water reserve and receiving certificate",
+                         "style":  "Heading 2",
+                         "physical_page":  31,
+                         "adjusted_page":  30
+                     },
+                     {
+                         "text":  "Appendix B Variable and parameter dictionary",
+                         "style":  "Heading 1",
+                         "physical_page":  33,
+                         "adjusted_page":  32
+                     },
+                     {
+                         "text":  "Appendix C Cost and emissions coefficients",
+                         "style":  "Heading 1",
+                         "physical_page":  37,
+                         "adjusted_page":  36
+                     },
+                     {
+                         "text":  "Appendix D Reproducibility and validation scope",
+                         "style":  "Heading 1",
+                         "physical_page":  40,
+                         "adjusted_page":  39
+                     }
+                 ]
+}

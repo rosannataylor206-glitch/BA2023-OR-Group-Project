@@ -1,0 +1,159 @@
+{
+  "docx_sha256": "9e495d9875ff34d69a4987ced795095677abb351ec7c9bde99bfb6718ba65e49",
+  "pdf_sha256": "1a8a82561002762ed6aafbd84912a3cc3004c1742f785fb7579c9ce5a06ab770",
+  "host_renderer": "C:\\Users\\HUAWEI\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1123.11515\\skills\\documents\\render_docx.py",
+  "host_renderer_sha256": "8b48b8f05f30cc6c7b5a7bd8e18e7ea93a61aec1ea601026a3358b2105f0903a",
+  "adapter": "Word16 PDF -> original render_docx.py rasterize -> bundled Poppler",
+  "dpi": 150,
+  "pages": 37,
+  "images": [
+    {
+      "path": "renders/candidate5/page-1.png",
+      "sha256": "c7ead6c7261c0a726c4f55d79439016f02476bfbab308e0e004c98ae489a482d"
+    },
+    {
+      "path": "renders/candidate5/page-2.png",
+      "sha256": "d2fd702a552cf4ad3776d3f5cc41ba6fa0e76edb0f3f680a86867b8f0a2ec412"
+    },
+    {
+      "path": "renders/candidate5/page-3.png",
+      "sha256": "b42f60e6bd5009d43485f66ebbfd485db54da7d5bacb1052c2863a742f6d317a"
+    },
+    {
+      "path": "renders/candidate5/page-4.png",
+      "sha256": "59e77a837d29e73e3e47f01f62f5c1c61f25eb7516f31a4ab10f851c1e47dfed"
+    },
+    {
+      "path": "renders/candidate5/page-5.png",
+      "sha256": "caefd9a6d0bf78d364c31c43828e0ac63048d63cf85431775ba3aa989d93d803"
+    },
+    {
+      "path": "renders/candidate5/page-6.png",
+      "sha256": "9356ae24e9297d1827c51148883fe14474495847afc70e28267e86b8e00d524a"
+    },
+    {
+      "path": "renders/candidate5/page-7.png",
+      "sha256": "675f55455f438226640f342b40eafb9e43c941e26819d0a106cc1d22cc54432d"
+    },
+    {
+      "path": "renders/candidate5/page-8.png",
+      "sha256": "c88842fd27217b0449eb379d78804342996792b3bb2391fbf0f139547dd23aed"
+    },
+    {
+      "path": "renders/candidate5/page-9.png",
+      "sha256": "fc1b148bcbd0f3ddc9734f8988073e5949b3a35b96d7d5af88886f9e48520b97"
+    },
+    {
+      "path": "renders/candidate5/page-10.png",
+      "sha256": "aebc52aa4e89bea51e4e6f507ec3334c585595c708de109c90b8482723b49ec2"
+    },
+    {
+      "path": "renders/candidate5/page-11.png",
+      "sha256": "40913642a948a0877817b2359c94db65248d365c4f53accd069690c6697b8492"
+    },
+    {
+      "path": "renders/candidate5/page-12.png",
+      "sha256": "7d5a7b98780c8bea9c3536c8f026a9ba0e59616bb0e2751de4509434b1327cfa"
+    },
+    {
+      "path": "renders/candidate5/page-13.png",
+      "sha256": "7023f9a9b47f14fdf97868a4a09d41f0b85658fcdba371e0c2ca2715c12d47b0"
+    },
+    {
+      "path": "renders/candidate5/page-14.png",
+      "sha256": "2baf5d63cad7c94235a13b3b60c22c95a84549eed1bfb088e402c0fcbb407b9f"
+    },
+    {
+      "path": "renders/candidate5/page-15.png",
+      "sha256": "984ef9fe60fc068b3fe6de6e4ffcb44e08a5f8470132ad694df245d6da86202e"
+    },
+    {
+      "path": "renders/candidate5/page-16.png",
+      "sha256": "7ed5890e2498a887c08d8a581a62c9bdfee6a44a06a6fada83372f057d0176ae"
+    },
+    {
+      "path": "renders/candidate5/page-17.png",
+      "sha256": "c2d9b858efd259e232853b5ec7313f9949d59f91389d5e716156ca847b16811b"
+    },
+    {
+      "path": "renders/candidate5/page-18.png",
+      "sha256": "1b048263195a7e51d172e6aed53650528bc84496374d1504ffa5b5ef56587d74"
+    },
+    {
+      "path": "renders/candidate5/page-19.png",
+      "sha256": "f3d6873e3a2bf26a553b0da5c54ea2d87f3153de126172bd3c776942d8de0735"
+    },
+    {
+      "path": "renders/candidate5/page-20.png",
+      "sha256": "0520654a70497d06b5bb8402e103372b33e3a045ea5f3a52e8b8f7918376bb32"
+    },
+    {
+      "path": "renders/candidate5/page-21.png",
+      "sha256": "c7d45c07638951da7e99e8c3879b9d17650a76ad7e0abba7cd47a3060a5dc31f"
+    },
+    {
+      "path": "renders/candidate5/page-22.png",
+      "sha256": "e3109f2013e4a543eb6fea7d83ea780e0080f661d1b0b6af5cc08caf5cd45c77"
+    },
+    {
+      "path": "renders/candidate5/page-23.png",
+      "sha256": "184aa56646a61c52c19b0321f3d69967681e87c1baa8e52d6b6e50c5b1879fc6"
+    },
+    {
+      "path": "renders/candidate5/page-24.png",
+      "sha256": "a771cc7647e52666c00561a6b8f89d56f868845c505f2fda8b4a73e35cc6fc49"
+    },
+    {
+      "path": "renders/candidate5/page-25.png",
+      "sha256": "65ff78fe70587cf4ac73b9f440a2de03e9e302ac780563e22f617984735fb39c"
+    },
+    {
+      "path": "renders/candidate5/page-26.png",
+      "sha256": "59080a27be0a34a33168fd5fa058c5c4e306c3bdff7563f0935cf5a48bfc399e"
+    },
+    {
+      "path": "renders/candidate5/page-27.png",
+      "sha256": "7e0349db9ba4e42f03cd47ea7766d8145027d95c0240519b3c75f0fd1add5928"
+    },
+    {
+      "path": "renders/candidate5/page-28.png",
+      "sha256": "5abf75ea011eb955d9bbbd9563304fcf20a7575d594b614555fa467cce0fdf48"
+    },
+    {
+      "path": "renders/candidate5/page-29.png",
+      "sha256": "2e2eed2613e0fb23a55fc7dcae2b9b8295a76ee6700411d2953abc113137926f"
+    },
+    {
+      "path": "renders/candidate5/page-30.png",
+      "sha256": "59645f89609535f185ea93a966fd44f8e5bca8f337cc24a94273e28e9b449fac"
+    },
+    {
+      "path": "renders/candidate5/page-31.png",
+      "sha256": "9fe236143e5243793b8a64dab9d236286ce9417b8ee282335c39efae2d4a47a9"
+    },
+    {
+      "path": "renders/candidate5/page-32.png",
+      "sha256": "16ac0b8cbaeb16f44f5a386042e958dda7ae7b5d2a605f551d2badff27038939"
+    },
+    {
+      "path": "renders/candidate5/page-33.png",
+      "sha256": "bb035937668dd7e6383b30f8f62a3cfc32f1a4e17af884ca19e6659e2e987b9c"
+    },
+    {
+      "path": "renders/candidate5/page-34.png",
+      "sha256": "ed2ba545fecc6583e6320c6bda9492ff0793674d27b2a42ed132da84bdcc8299"
+    },
+    {
+      "path": "renders/candidate5/page-35.png",
+      "sha256": "6ff0428f0632ce3c9f9f68f454c00ce46c6fa97794e81aa51182060702264e97"
+    },
+    {
+      "path": "renders/candidate5/page-36.png",
+      "sha256": "6f4e1b2a716016efa109c9e1a83489f75095d564a8021b2316bab459be52c18f"
+    },
+    {
+      "path": "renders/candidate5/page-37.png",
+      "sha256": "cbd248204221bd413a79e5542579b64d892b671b73e27ad69daf810acdef52bf"
+    }
+  ]
+}

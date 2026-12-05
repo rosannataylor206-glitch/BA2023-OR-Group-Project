@@ -1,0 +1,55 @@
+{
+  "version": "v9_complete_numerical_run",
+  "completed_at": "2026-11-29T21:08:47.090059+08:00",
+  "timezone": "Asia/Shanghai",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "stage_seconds": {
+    "physics_v9.py": 8.59399999998277,
+    "water_v9.py": 5.561999999976251,
+    "joint_v9.py": 44.76600000000326,
+    "sensitivity_v9.py": 8.98399999999674,
+    "verify_v9.py": 29.93800000002375
+  },
+  "total_seconds": 98.78099999995902,
+  "independent_checks_pass": true,
+  "producer_sources_unchanged": true,
+  "producer_code_sha256": {
+    "physics_v9.py": "470667e401a345caa0f34bac886a71293f807944b5ee1575f3bc6b9eaef390a8",
+    "water_v9.py": "f8d99cdff9ae55e77e508190b069502929907e6e570e6ed0929f167e6bae22a2",
+    "joint_v9.py": "3d21d64b393a9114155dafdd4400973e5f7ffc78ac40e00c26a4c19eb59f125b",
+    "sensitivity_v9.py": "869cc13d74bb7996b652f729f0709f22a88c01884626df159239ef7d50de6e9d",
+    "verify_v9.py": "0b7b3dc34b345300b5d52afafe779ecb43035cb68e056ff73c53a2e95f50d99f",
+    "construction_v9.py": "410e75baf3b707c1bdc9ee987ea481193aa261e8a3855d8f68e56f3b1327dd3e",
+    "cost_environment_v9.py": "9004b4b28f0296e30af7ca6689ec58a39ff65b12d28780748b95ec65511b1e68",
+    "registry_v9.py": "5148133225c40e5bb15996878872c3ccf46060ed38a8071e933747aae7142f7d",
+    "phase_audit_v9.py": "3cf3d299c310d54eb93b939f8a088c8b7326c73a2c17ef77d6837b645f3e1378",
+    "share_lp_check_v9.py": "f2947af63ba5986a3402b4ac3f3afb6d5b3e0feb8feba7d42dc171555241c91f",
+    "reference/physics_v8.py": "255302ad87740b5111067682c203f576c657e2e92a734afa7a44b67dcd1bda22",
+    "reference/water_v8.py": "6f35029a00c039499c77389fd7ec57b0edb72ba0312e7c023ccfabd7812c54f6",
+    "reference/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "root_code_sha256": {
+    "construction_v9.py": "410e75baf3b707c1bdc9ee987ea481193aa261e8a3855d8f68e56f3b1327dd3e",
+    "cost_environment_v9.py": "9004b4b28f0296e30af7ca6689ec58a39ff65b12d28780748b95ec65511b1e68",
+    "fault_attribution_v9.py": "d48fcdeef5d0a97eb4cd85e8b70185787bbae09db142dafdb4c11b6c2d119aa8",
+    "joint_screening_v9.py": "326d77a82bdffd89c10308dcd039cf1f21d959b0d9701d4746445e42c5c5dfbc",
+    "joint_v9.py": "3d21d64b393a9114155dafdd4400973e5f7ffc78ac40e00c26a4c19eb59f125b",
+    "phase_audit_v9.py": "3cf3d299c310d54eb93b939f8a088c8b7326c73a2c17ef77d6837b645f3e1378",
+    "physics_v9.py": "470667e401a345caa0f34bac886a71293f807944b5ee1575f3bc6b9eaef390a8",
+    "plot_handoff.py": "a48347fe02ddf72ef85d1c5fea49c41dbb83aa71774f87ba91b192e93a648e7d",
+    "programming_handoff.py": "c4d5fe90389ccd89021843ab068fb7b79785407cc02bc73f1f917351f1f8c012",
+    "registry_v9.py": "5148133225c40e5bb15996878872c3ccf46060ed38a8071e933747aae7142f7d",
+    "run_v9.py": "38da8bdd6d051798e639a8a0ae6ed9f4cf4a06f2228dbf3acd7b4d3ed575cc93",
+    "sensitivity_v9.py": "869cc13d74bb7996b652f729f0709f22a88c01884626df159239ef7d50de6e9d",
+    "share_lp_check_v9.py": "f2947af63ba5986a3402b4ac3f3afb6d5b3e0feb8feba7d42dc171555241c91f",
+    "verify_v9.py": "0b7b3dc34b345300b5d52afafe779ecb43035cb68e056ff73c53a2e95f50d99f",
+    "water_v9.py": "f8d99cdff9ae55e77e508190b069502929907e6e570e6ed0929f167e6bae22a2"
+  },
+  "scope": "Reproducibility and checks of explicitly stated model supports. Not empirical lunar reliability, actual future prices, unrestricted optimality or engineering certification."
+}

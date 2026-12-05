@@ -1,0 +1,55 @@
+{
+  "docx_sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207",
+  "performer": "Main author agent; independently reviewed separately",
+  "passes": [
+    {
+      "pass": 1,
+      "name": "Structure and reading logic",
+      "status": "PASS",
+      "evidence": [
+        "execution_plan.md",
+        "report_build_records.json",
+        "matrix_closure.json",
+        "core_content_changes.json"
+      ],
+      "scope": "Question-to-section functions, prerequisites, staged handoff, main/appendix separation, Q1-Q5 and reverse checks from abstract/conclusion/letter."
+    },
+    {
+      "pass": 2,
+      "name": "Mathematics, data and computation",
+      "status": "PASS",
+      "evidence": [
+        "replay_commands.json",
+        "report_facts.json",
+        "independent_numeric_checks.json",
+        "core_content_changes.json",
+        "independent_review.json"
+      ],
+      "scope": "Specified model and batch only; numerical identities, definitions, units, conditions, bounds, finite catalogue and coefficient scenarios. External engineering validity is excluded."
+    },
+    {
+      "pass": 3,
+      "name": "English and academic argument",
+      "status": "PASS",
+      "evidence": [
+        "report_build_records.json",
+        "core_content_changes.json",
+        "visual_review_report.json",
+        "independent_review.json"
+      ],
+      "scope": "Complete authorized rewrite checked for consistent terminology, evidence strength, transitions, comparison denominators, managerial conditions and precise limitations."
+    },
+    {
+      "pass": 4,
+      "name": "References and formatting",
+      "status": "PASS",
+      "evidence": [
+        "citation_verification.json",
+        "qc_candidate7.json",
+        "pdf_qc_candidate7.json",
+        "visual_review_report.json"
+      ],
+      "scope": "Six actual sources, metadata and claim support, bidirectional use, editable math, clean OOXML and all rendered pages; cover identities expressly deferred by user."
+    }
+  ]
+}

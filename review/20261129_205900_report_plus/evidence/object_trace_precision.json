@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "reviewer": "Main agent Chinese-note consistency check; independent reviewer approved the English artifact separately",
+  "english_sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207",
+  "changed_rows": [
+    {
+      "row": 18,
+      "source": "原生式1",
+      "changed_fields": [
+        "action"
+      ],
+      "before_action": "保留数学含义；清理内部锚点。阶段索引j改i；第8式重排原生分式及上取整。",
+      "after_action": "保留数学含义；清理内部锚点并统一字号。"
+    },
+    {
+      "row": 19,
+      "source": "原生式2",
+      "changed_fields": [
+        "action"
+      ],
+      "before_action": "保留数学含义；清理内部锚点。阶段索引j改i；第8式重排原生分式及上取整。",
+      "after_action": "保留数学含义；清理内部锚点并统一字号。"
+    },
+    {
+      "row": 20,
+      "source": "原生式3",
+      "changed_fields": [
+        "action"
+      ],
+      "before_action": "保留数学含义；清理内部锚点。阶段索引j改i；第8式重排原生分式及上取整。",
+      "after_action": "保留数学含义；清理内部锚点并统一字号。"
+    },
+    {
+      "row": 21,
+      "source": "原生式4",
+      "changed_fields": [
+        "action"
+      ],
+      "before_action": "保留数学含义；清理内部锚点。阶段索引j改i；第8式重排原生分式及上取整。",
+      "after_action": "保留数学含义；清理内部锚点并统一字号。本式的阶段索引j改为i，避免与货损j冲突。"
+    },
+    {
+      "row": 22,
+      "source": "原生式5",
+      "changed_fields": [
+        "action"
+      ],
+      "before_action": "保留数学含义；清理内部锚点。阶段索引j改i；第8式重排原生分式及上取整。",
+      "after_action": "保留数学含义；清理内部锚点并统一字号。"
+    },
+    {
+      "row": 23,
+      "source": "原生式6",
+      "changed_fields": [
+        "action"
+      ],
+      "before_action": "保留数学含义；清理内部锚点。阶段索引j改i；第8式重排原生分式及上取整。",
+      "after_action": "保留数学含义；清理内部锚点并统一字号。"
+    },
+    {
+      "row": 24,
+      "source": "原生式7",
+      "changed_fields": [
+        "action"
+      ],
+      "before_action": "保留数学含义；清理内部锚点。阶段索引j改i；第8式重排原生分式及上取整。",
+      "after_action": "保留数学含义；清理内部锚点并统一字号。"
+    },
+    {
+      "row": 25,
+      "source": "原生式8",
+      "changed_fields": [
+        "action"
+      ],
+      "before_action": "保留数学含义；清理内部锚点。阶段索引j改i；第8式重排原生分式及上取整。",
+      "after_action": "保留数学含义；清理内部锚点并统一字号。本式重排为可编辑原生分式和上取整。"
+    }
+  ],
+  "scope": "Only per-equation descriptions were made specific. Equations, values, destinations, source identifiers and all other object rows are unchanged."
+}

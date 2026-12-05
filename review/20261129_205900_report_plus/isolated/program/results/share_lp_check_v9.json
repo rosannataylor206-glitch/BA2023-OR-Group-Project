@@ -1,0 +1,112 @@
+{
+  "version": "v9_share_lp_cross_check",
+  "target_t": 100000000.0,
+  "purpose": "Independent LP cross-check of the closed-form balancing share; verification only.",
+  "not_used_by_main_pipeline": true,
+  "model": {
+    "variables": [
+      "s: elevator share of the construction target (dimensionless, [0,1])",
+      "z: construction completion upper bound (days)"
+    ],
+    "objective": "minimise z",
+    "constraints": [
+      "z >= aE*s + bE",
+      "z >= aR*(1-s) + bR",
+      "0 <= s <= 1"
+    ],
+    "parameter_units": {
+      "aE": "days per unit share",
+      "bE": "days",
+      "aR": "days per unit share",
+      "bR": "days",
+      "rE_t_day": "guaranteed elevator tonnes per day per harbour",
+      "rR_t_day": "guaranteed rocket tonnes per day per site",
+      "cE_t": "elevator affine intercept (tonnes)",
+      "cR_t": "rocket affine intercept (tonnes)"
+    }
+  },
+  "cases": [
+    {
+      "mode": "ideal",
+      "solved": true,
+      "parameters": {
+        "aE": 326122.3343129481,
+        "bE": 98.05337357832997,
+        "aR": 116800.0,
+        "bR": 41.300000000000004,
+        "rE_t_day": 102.21113314289771,
+        "cE_t": 10022.146421924972,
+        "rR_t_day": 85.61643835616438,
+        "cR_t": 3535.958904109589
+      },
+      "lp": {
+        "share": 0.26357498275066976,
+        "z_days": 86055.74201472178,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "nit": 2
+      },
+      "analytic": {
+        "share": 0.26357498275066976
+      },
+      "agreement": {
+        "share_gap_abs": 0.0,
+        "lp_z_days": 86055.74201472178,
+        "bound_E_at_lp_days": 86055.74201472178,
+        "bound_R_at_lp_days": 86055.74201472178,
+        "residual_E_days": 0.0,
+        "residual_R_days": 0.0
+      },
+      "certificate": {
+        "days_at_lp_share": 86056,
+        "days_at_analytic_share": 86056,
+        "years_at_lp_share": 235.76986301369863,
+        "years_at_analytic_share": 235.76986301369863,
+        "delivered_t_at_lp_share": 100001149.48783576
+      },
+      "consistent": true
+    },
+    {
+      "mode": "fault",
+      "solved": true,
+      "parameters": {
+        "aE": 376313.1792228316,
+        "bE": 394.18353259231924,
+        "aR": 154497.3544973545,
+        "bR": 168.83450090154,
+        "rE_t_day": 88.57870298928648,
+        "cE_t": 34916.266056762775,
+        "rR_t_day": 64.72602739726027,
+        "cR_t": 10927.98653095584
+      },
+      "lp": {
+        "share": 0.29063478523014274,
+        "z_days": 109763.8835552922,
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "nit": 2
+      },
+      "analytic": {
+        "share": 0.29063478523014274
+      },
+      "agreement": {
+        "share_gap_abs": 0.0,
+        "lp_z_days": 109763.8835552922,
+        "bound_E_at_lp_days": 109763.8835552922,
+        "bound_R_at_lp_days": 109763.8835552922,
+        "residual_E_days": 0.0,
+        "residual_R_days": 0.0
+      },
+      "certificate": {
+        "days_at_lp_share": 109764,
+        "days_at_analytic_share": 109764,
+        "years_at_lp_share": 300.72328767123287,
+        "years_at_analytic_share": 300.72328767123287,
+        "delivered_t_at_lp_share": 100002741.74554886
+      },
+      "consistent": true
+    }
+  ],
+  "scope": "Finite two-route share decomposition under the declared affine sufficient certificates. Agreement shows the analytic share is the LP optimum of this declared metric; it is not evidence that the main pipeline uses simplex, and it does not certify global optimality.",
+  "all_consistent": true
+}

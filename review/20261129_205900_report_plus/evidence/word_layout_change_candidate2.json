@@ -1,0 +1,853 @@
+﻿{
+    "renderer":  "Microsoft Word",
+    "version":  "16.0",
+    "pages":  42,
+    "words":  32381,
+    "equations":  0,
+    "tables":  11,
+    "inline_shapes":  0,
+    "comments":  0,
+    "revisions":  0,
+    "headings":  [
+                     {
+                         "text":  "1 本轮结果与验收边界",
+                         "style":  "Heading 1",
+                         "physical_page":  1,
+                         "adjusted_page":  1
+                     },
+                     {
+                         "text":  "2 父版本与证据冻结",
+                         "style":  "Heading 1",
+                         "physical_page":  1,
+                         "adjusted_page":  1
+                     },
+                     {
+                         "text":  "3 采用的方法与参考范围",
+                         "style":  "Heading 1",
+                         "physical_page":  2,
+                         "adjusted_page":  2
+                     },
+                     {
+                         "text":  "4 研究主线与新旧结构",
+                         "style":  "Heading 1",
+                         "physical_page":  3,
+                         "adjusted_page":  3
+                     },
+                     {
+                         "text":  "References；Appendices B–D",
+                         "style":  "Normal",
+                         "physical_page":  4,
+                         "adjusted_page":  4
+                     },
+                     {
+                         "text":  "5 核心研究含义修改前后对照",
+                         "style":  "Heading 1",
+                         "physical_page":  4,
+                         "adjusted_page":  4
+                     },
+                     {
+                         "text":  "1 依据证据修正错误",
+                         "style":  "Heading 2",
+                         "physical_page":  4,
+                         "adjusted_page":  4
+                     },
+                     {
+                         "text":  "2 调整结构或位置",
+                         "style":  "Heading 2",
+                         "physical_page":  4,
+                         "adjusted_page":  4
+                     },
+                     {
+                         "text":  "3 仅改善表达",
+                         "style":  "Heading 2",
+                         "physical_page":  5,
+                         "adjusted_page":  5
+                     },
+                     {
+                         "text":  "4 调整结构或位置",
+                         "style":  "Heading 2",
+                         "physical_page":  5,
+                         "adjusted_page":  5
+                     },
+                     {
+                         "text":  "5 仅改善表达",
+                         "style":  "Heading 2",
+                         "physical_page":  5,
+                         "adjusted_page":  5
+                     },
+                     {
+                         "text":  "6 仅改善表达",
+                         "style":  "Heading 2",
+                         "physical_page":  5,
+                         "adjusted_page":  5
+                     },
+                     {
+                         "text":  "7 依据证据修正错误",
+                         "style":  "Heading 2",
+                         "physical_page":  5,
+                         "adjusted_page":  5
+                     },
+                     {
+                         "text":  "8 调整结构或位置",
+                         "style":  "Heading 2",
+                         "physical_page":  5,
+                         "adjusted_page":  5
+                     },
+                     {
+                         "text":  "9 仅改善表达",
+                         "style":  "Heading 2",
+                         "physical_page":  6,
+                         "adjusted_page":  6
+                     },
+                     {
+                         "text":  "10 基于已有结果补充分析",
+                         "style":  "Heading 2",
+                         "physical_page":  6,
+                         "adjusted_page":  6
+                     },
+                     {
+                         "text":  "11 仅改善表达",
+                         "style":  "Heading 2",
+                         "physical_page":  6,
+                         "adjusted_page":  6
+                     },
+                     {
+                         "text":  "12 基于已有结果补充分析",
+                         "style":  "Heading 2",
+                         "physical_page":  6,
+                         "adjusted_page":  6
+                     },
+                     {
+                         "text":  "13 基于已有结果补充分析",
+                         "style":  "Heading 2",
+                         "physical_page":  6,
+                         "adjusted_page":  6
+                     },
+                     {
+                         "text":  "14 仅改善表达",
+                         "style":  "Heading 2",
+                         "physical_page":  6,
+                         "adjusted_page":  6
+                     },
+                     {
+                         "text":  "15 仅改善表达",
+                         "style":  "Heading 2",
+                         "physical_page":  7,
+                         "adjusted_page":  7
+                     },
+                     {
+                         "text":  "16 基于已有结果补充分析",
+                         "style":  "Heading 2",
+                         "physical_page":  7,
+                         "adjusted_page":  7
+                     },
+                     {
+                         "text":  "17 基于已有结果补充分析",
+                         "style":  "Heading 2",
+                         "physical_page":  7,
+                         "adjusted_page":  7
+                     },
+                     {
+                         "text":  "18 基于已有结果补充分析",
+                         "style":  "Heading 2",
+                         "physical_page":  7,
+                         "adjusted_page":  7
+                     },
+                     {
+                         "text":  "19 基于已有结果补充分析",
+                         "style":  "Heading 2",
+                         "physical_page":  7,
+                         "adjusted_page":  7
+                     },
+                     {
+                         "text":  "20 基于已有结果补充分析",
+                         "style":  "Heading 2",
+                         "physical_page":  7,
+                         "adjusted_page":  7
+                     },
+                     {
+                         "text":  "21 依据证据修正错误",
+                         "style":  "Heading 2",
+                         "physical_page":  8,
+                         "adjusted_page":  8
+                     },
+                     {
+                         "text":  "22 调整结构或位置",
+                         "style":  "Heading 2",
+                         "physical_page":  8,
+                         "adjusted_page":  8
+                     },
+                     {
+                         "text":  "23 依据证据修正错误",
+                         "style":  "Heading 2",
+                         "physical_page":  8,
+                         "adjusted_page":  8
+                     },
+                     {
+                         "text":  "24 调整结构或位置",
+                         "style":  "Heading 2",
+                         "physical_page":  8,
+                         "adjusted_page":  8
+                     },
+                     {
+                         "text":  "25 涉及实质研究变化，等待确认",
+                         "style":  "Heading 2",
+                         "physical_page":  8,
+                         "adjusted_page":  8
+                     },
+                     {
+                         "text":  "26 依据证据修正错误",
+                         "style":  "Heading 2",
+                         "physical_page":  8,
+                         "adjusted_page":  8
+                     },
+                     {
+                         "text":  "6 教师要求与原题任务验收",
+                         "style":  "Heading 1",
+                         "physical_page":  9,
+                         "adjusted_page":  9
+                     },
+                     {
+                         "text":  "References约1–2页",
+                         "style":  "Normal",
+                         "physical_page":  9,
+                         "adjusted_page":  9
+                     },
+                     {
+                         "text":  "7 数值公式引用与复现记录",
+                         "style":  "Heading 1",
+                         "physical_page":  10,
+                         "adjusted_page":  10
+                     },
+                     {
+                         "text":  "REF-01 2026 MCM problem B: Creating a Moon colony using a space elevator system",
+                         "style":  "Heading 2",
+                         "physical_page":  11,
+                         "adjusted_page":  11
+                     },
+                     {
+                         "text":  "REF-02 Versatile nuclear thermal propulsion (NTP)",
+                         "style":  "Heading 2",
+                         "physical_page":  11,
+                         "adjusted_page":  11
+                     },
+                     {
+                         "text":  "REF-03 Astrodynamic parameters",
+                         "style":  "Heading 2",
+                         "physical_page":  12,
+                         "adjusted_page":  12
+                     },
+                     {
+                         "text":  "REF-04 Network calculus: A theory of deterministic queuing systems for the Internet",
+                         "style":  "Heading 2",
+                         "physical_page":  12,
+                         "adjusted_page":  12
+                     },
+                     {
+                         "text":  "REF-05 Ideal rocket equation",
+                         "style":  "Heading 2",
+                         "physical_page":  12,
+                         "adjusted_page":  12
+                     },
+                     {
+                         "text":  "REF-06 The orbital mechanics of space elevator launch systems",
+                         "style":  "Heading 2",
+                         "physical_page":  12,
+                         "adjusted_page":  12
+                     },
+                     {
+                         "text":  "8 结构和逐页视觉检查",
+                         "style":  "Heading 1",
+                         "physical_page":  13,
+                         "adjusted_page":  13
+                     },
+                     {
+                         "text":  "9 原矩阵与父稿批注闭环",
+                         "style":  "Heading 1",
+                         "physical_page":  13,
+                         "adjusted_page":  13
+                     },
+                     {
+                         "text":  "references_web.json、引用核验表；无Wikipedia\u000b验证：本轮数值/结构/引用/逐页检查，详见绑定最终SHA的验收证据\u000b结果：已修复并验证\u000b状态：已修复并验证；负责人待确认",
+                         "style":  "Normal",
+                         "physical_page":  17,
+                         "adjusted_page":  17
+                     },
+                     {
+                         "text":  "C0 修改建议",
+                         "style":  "Heading 2",
+                         "physical_page":  18,
+                         "adjusted_page":  18
+                     },
+                     {
+                         "text":  "C1 来源说明/作者声明",
+                         "style":  "Heading 2",
+                         "physical_page":  18,
+                         "adjusted_page":  18
+                     },
+                     {
+                         "text":  "C2 来源说明/作者声明",
+                         "style":  "Heading 2",
+                         "physical_page":  18,
+                         "adjusted_page":  18
+                     },
+                     {
+                         "text":  "C3 来源说明/作者声明",
+                         "style":  "Heading 2",
+                         "physical_page":  18,
+                         "adjusted_page":  18
+                     },
+                     {
+                         "text":  "C4 来源说明/作者声明",
+                         "style":  "Heading 2",
+                         "physical_page":  18,
+                         "adjusted_page":  18
+                     },
+                     {
+                         "text":  "C5 来源说明/作者声明",
+                         "style":  "Heading 2",
+                         "physical_page":  19,
+                         "adjusted_page":  19
+                     },
+                     {
+                         "text":  "C6 来源说明/作者声明",
+                         "style":  "Heading 2",
+                         "physical_page":  19,
+                         "adjusted_page":  19
+                     },
+                     {
+                         "text":  "C7 来源说明/作者声明",
+                         "style":  "Heading 2",
+                         "physical_page":  19,
+                         "adjusted_page":  19
+                     },
+                     {
+                         "text":  "C8 来源说明/作者声明",
+                         "style":  "Heading 2",
+                         "physical_page":  19,
+                         "adjusted_page":  19
+                     },
+                     {
+                         "text":  "C9 来源说明/作者声明",
+                         "style":  "Heading 2",
+                         "physical_page":  19,
+                         "adjusted_page":  19
+                     },
+                     {
+                         "text":  "C10 来源说明/结果导出",
+                         "style":  "Heading 2",
+                         "physical_page":  20,
+                         "adjusted_page":  20
+                     },
+                     {
+                         "text":  "C11 来源说明/模型依据",
+                         "style":  "Heading 2",
+                         "physical_page":  20,
+                         "adjusted_page":  20
+                     },
+                     {
+                         "text":  "C12 来源说明/物理假设",
+                         "style":  "Heading 2",
+                         "physical_page":  20,
+                         "adjusted_page":  20
+                     },
+                     {
+                         "text":  "C13 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  20,
+                         "adjusted_page":  20
+                     },
+                     {
+                         "text":  "C14 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  20,
+                         "adjusted_page":  20
+                     },
+                     {
+                         "text":  "C15 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  21,
+                         "adjusted_page":  21
+                     },
+                     {
+                         "text":  "C16 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  21,
+                         "adjusted_page":  21
+                     },
+                     {
+                         "text":  "C17 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  21,
+                         "adjusted_page":  21
+                     },
+                     {
+                         "text":  "C18 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  21,
+                         "adjusted_page":  21
+                     },
+                     {
+                         "text":  "C19 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  21,
+                         "adjusted_page":  21
+                     },
+                     {
+                         "text":  "C20 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  21,
+                         "adjusted_page":  21
+                     },
+                     {
+                         "text":  "C21 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  22,
+                         "adjusted_page":  22
+                     },
+                     {
+                         "text":  "C22 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  22,
+                         "adjusted_page":  22
+                     },
+                     {
+                         "text":  "C23 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  22,
+                         "adjusted_page":  22
+                     },
+                     {
+                         "text":  "C24 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  22,
+                         "adjusted_page":  22
+                     },
+                     {
+                         "text":  "C25 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  22,
+                         "adjusted_page":  22
+                     },
+                     {
+                         "text":  "C26 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  22,
+                         "adjusted_page":  22
+                     },
+                     {
+                         "text":  "C27 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  23,
+                         "adjusted_page":  23
+                     },
+                     {
+                         "text":  "C28 来源说明/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  23,
+                         "adjusted_page":  23
+                     },
+                     {
+                         "text":  "C29 修改建议/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  23,
+                         "adjusted_page":  23
+                     },
+                     {
+                         "text":  "C30 修改建议/解释",
+                         "style":  "Heading 2",
+                         "physical_page":  23,
+                         "adjusted_page":  23
+                     },
+                     {
+                         "text":  "C31 来源说明",
+                         "style":  "Heading 2",
+                         "physical_page":  23,
+                         "adjusted_page":  23
+                     },
+                     {
+                         "text":  "C32 来源说明",
+                         "style":  "Heading 2",
+                         "physical_page":  24,
+                         "adjusted_page":  24
+                     },
+                     {
+                         "text":  "C33 待核实问题",
+                         "style":  "Heading 2",
+                         "physical_page":  24,
+                         "adjusted_page":  24
+                     },
+                     {
+                         "text":  "C34 来源说明",
+                         "style":  "Heading 2",
+                         "physical_page":  24,
+                         "adjusted_page":  24
+                     },
+                     {
+                         "text":  "C35 作者声明/状态",
+                         "style":  "Heading 2",
+                         "physical_page":  24,
+                         "adjusted_page":  24
+                     },
+                     {
+                         "text":  "C36 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  25,
+                         "adjusted_page":  25
+                     },
+                     {
+                         "text":  "C37 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  25,
+                         "adjusted_page":  25
+                     },
+                     {
+                         "text":  "C38 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  25,
+                         "adjusted_page":  25
+                     },
+                     {
+                         "text":  "C39 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  25,
+                         "adjusted_page":  25
+                     },
+                     {
+                         "text":  "C40 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  25,
+                         "adjusted_page":  25
+                     },
+                     {
+                         "text":  "C41 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  26,
+                         "adjusted_page":  26
+                     },
+                     {
+                         "text":  "C42 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  26,
+                         "adjusted_page":  26
+                     },
+                     {
+                         "text":  "C43 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  26,
+                         "adjusted_page":  26
+                     },
+                     {
+                         "text":  "C44 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  26,
+                         "adjusted_page":  26
+                     },
+                     {
+                         "text":  "C45 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  27,
+                         "adjusted_page":  27
+                     },
+                     {
+                         "text":  "C46 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  27,
+                         "adjusted_page":  27
+                     },
+                     {
+                         "text":  "C47 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  27,
+                         "adjusted_page":  27
+                     },
+                     {
+                         "text":  "C48 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  27,
+                         "adjusted_page":  27
+                     },
+                     {
+                         "text":  "C49 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  27,
+                         "adjusted_page":  27
+                     },
+                     {
+                         "text":  "C50 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  28,
+                         "adjusted_page":  28
+                     },
+                     {
+                         "text":  "C51 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  28,
+                         "adjusted_page":  28
+                     },
+                     {
+                         "text":  "C52 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  28,
+                         "adjusted_page":  28
+                     },
+                     {
+                         "text":  "C53 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  28,
+                         "adjusted_page":  28
+                     },
+                     {
+                         "text":  "C54 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  29,
+                         "adjusted_page":  29
+                     },
+                     {
+                         "text":  "C55 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  29,
+                         "adjusted_page":  29
+                     },
+                     {
+                         "text":  "C56 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  29,
+                         "adjusted_page":  29
+                     },
+                     {
+                         "text":  "C57 来源说明/数学解释",
+                         "style":  "Heading 2",
+                         "physical_page":  29,
+                         "adjusted_page":  29
+                     },
+                     {
+                         "text":  "C58 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  30,
+                         "adjusted_page":  30
+                     },
+                     {
+                         "text":  "C59 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  30,
+                         "adjusted_page":  30
+                     },
+                     {
+                         "text":  "C60 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  30,
+                         "adjusted_page":  30
+                     },
+                     {
+                         "text":  "C61 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  30,
+                         "adjusted_page":  30
+                     },
+                     {
+                         "text":  "C62 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  30,
+                         "adjusted_page":  30
+                     },
+                     {
+                         "text":  "C63 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  31,
+                         "adjusted_page":  31
+                     },
+                     {
+                         "text":  "C64 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  31,
+                         "adjusted_page":  31
+                     },
+                     {
+                         "text":  "C65 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  31,
+                         "adjusted_page":  31
+                     },
+                     {
+                         "text":  "C66 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  31,
+                         "adjusted_page":  31
+                     },
+                     {
+                         "text":  "C67 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  32,
+                         "adjusted_page":  32
+                     },
+                     {
+                         "text":  "C68 来源说明/结果解释",
+                         "style":  "Heading 2",
+                         "physical_page":  32,
+                         "adjusted_page":  32
+                     },
+                     {
+                         "text":  "C69 结果解释/建议",
+                         "style":  "Heading 2",
+                         "physical_page":  32,
+                         "adjusted_page":  32
+                     },
+                     {
+                         "text":  "C70 结果解释/建议",
+                         "style":  "Heading 2",
+                         "physical_page":  32,
+                         "adjusted_page":  32
+                     },
+                     {
+                         "text":  "C71 结果解释/建议",
+                         "style":  "Heading 2",
+                         "physical_page":  32,
+                         "adjusted_page":  32
+                     },
+                     {
+                         "text":  "C72 结果解释/建议",
+                         "style":  "Heading 2",
+                         "physical_page":  33,
+                         "adjusted_page":  33
+                     },
+                     {
+                         "text":  "C73 对齐说明",
+                         "style":  "Heading 2",
+                         "physical_page":  33,
+                         "adjusted_page":  33
+                     },
+                     {
+                         "text":  "C74 对齐说明",
+                         "style":  "Heading 2",
+                         "physical_page":  33,
+                         "adjusted_page":  33
+                     },
+                     {
+                         "text":  "C75 来源说明/敏感性",
+                         "style":  "Heading 2",
+                         "physical_page":  33,
+                         "adjusted_page":  33
+                     },
+                     {
+                         "text":  "C76 管理建议/对齐",
+                         "style":  "Heading 2",
+                         "physical_page":  34,
+                         "adjusted_page":  34
+                     },
+                     {
+                         "text":  "C77 管理建议/对齐",
+                         "style":  "Heading 2",
+                         "physical_page":  34,
+                         "adjusted_page":  34
+                     },
+                     {
+                         "text":  "C78 引用来源说明",
+                         "style":  "Heading 2",
+                         "physical_page":  34,
+                         "adjusted_page":  34
+                     },
+                     {
+                         "text":  "C79 引用来源说明",
+                         "style":  "Heading 2",
+                         "physical_page":  34,
+                         "adjusted_page":  34
+                     },
+                     {
+                         "text":  "C80 引用来源说明",
+                         "style":  "Heading 2",
+                         "physical_page":  34,
+                         "adjusted_page":  34
+                     },
+                     {
+                         "text":  "C81 引用来源说明",
+                         "style":  "Heading 2",
+                         "physical_page":  35,
+                         "adjusted_page":  35
+                     },
+                     {
+                         "text":  "C82 引用来源说明",
+                         "style":  "Heading 2",
+                         "physical_page":  35,
+                         "adjusted_page":  35
+                     },
+                     {
+                         "text":  "C83 引用来源说明",
+                         "style":  "Heading 2",
+                         "physical_page":  35,
+                         "adjusted_page":  35
+                     },
+                     {
+                         "text":  "10 独立复核与本轮新增问题",
+                         "style":  "Heading 1",
+                         "physical_page":  35,
+                         "adjusted_page":  35
+                     },
+                     {
+                         "text":  "11 对象去向与原始文件保持",
+                         "style":  "Heading 1",
+                         "physical_page":  38,
+                         "adjusted_page":  38
+                     },
+                     {
+                         "text":  "Appendix B；保留经过核实的信息；合并、补充或改写并统一编号；原表行见parent.json。",
+                         "style":  "Normal",
+                         "physical_page":  39,
+                         "adjusted_page":  39
+                     },
+                     {
+                         "text":  "12 后续完善计划",
+                         "style":  "Heading 1",
+                         "physical_page":  40,
+                         "adjusted_page":  40
+                     },
+                     {
+                         "text":  "1 封面和提交信息",
+                         "style":  "Heading 2",
+                         "physical_page":  40,
+                         "adjusted_page":  40
+                     },
+                     {
+                         "text":  "2 179000运力口径",
+                         "style":  "Heading 2",
+                         "physical_page":  41,
+                         "adjusted_page":  41
+                     },
+                     {
+                         "text":  "3 外部服务部署与长期更新",
+                         "style":  "Heading 2",
+                         "physical_page":  41,
+                         "adjusted_page":  41
+                     },
+                     {
+                         "text":  "4 需求和水系统有效性",
+                         "style":  "Heading 2",
+                         "physical_page":  41,
+                         "adjusted_page":  41
+                     },
+                     {
+                         "text":  "5 更细敏感性与稳定标识",
+                         "style":  "Heading 2",
+                         "physical_page":  41,
+                         "adjusted_page":  41
+                     },
+                     {
+                         "text":  "6 经济与环境外部证据",
+                         "style":  "Heading 2",
+                         "physical_page":  41,
+                         "adjusted_page":  41
+                     },
+                     {
+                         "text":  "7 课程最终审核和人工签核",
+                         "style":  "Heading 2",
+                         "physical_page":  42,
+                         "adjusted_page":  42
+                     },
+                     {
+                         "text":  "13 交付文件与证据索引",
+                         "style":  "Heading 1",
+                         "physical_page":  42,
+                         "adjusted_page":  42
+                     }
+                 ]
+}

@@ -1,0 +1,27 @@
+﻿original_location,original_expression,basis,new_location,new_expression,change_type,research_meaning_changed,verification
+P0–8,"Optimizing Agricultural Crop Allocation / December 15, 2025",原题p1–2；用户指定研究对象,封面,Lunar Colony Construction and First Year Water Supply / 29 November 2026,依据证据修正错误,研究对象纠正；原有效月球研究未变,题名/日期及模板扫描
+P50–61,Introduction / Problem Restatement / Data 与工作图混在长段,原题五问；教师Guideline,§1–2,业务问题→任务映射→输入身份→边界,调整结构或位置,否,章节映射与衔接检查
+表1 / P57–60,179000 t/year each harbour,原题歧义；ConstructionInputs原值,§2.1,Adopted per-harbour scenario; no official clarification claimed,仅改善表达,否；未改数值或假设,原题逐字边界与输入哈希
+P61 / 假设,Ready external services / excluded facility logistics,joint证明§5,§2.2、§6.1–6.2,Required readiness before first cargo; provider deployment remains outside ledger,调整结构或位置,否,保证前提与管理门槛对应
+表2 / P64,s是决策；N/S/H为辅助输出（含中文）,share_catalogue/_route_plan,§2.2、Appendix B,"Separate decisions, states and derived certificate quantities",仅改善表达,否,变量字典及域/单位
+P76–80 / Eq1–3,AT/AL；ML/β；g/χ,模型原生式、physics证明与NASA方程,§3.1 / Eq1–3,保留原生质量链，清理内部书签，统一12pt,仅改善表达,否,原数学树与语义逐项检查
+P85 / Eq4,β_j stage index; comment 后续改i,服务串接定理；货损j另有意义,§3.2 / Eq5,β_i; min_i R_i; sum_i T_i,依据证据修正错误,否；仅消除符号冲突,只改阶段索引节点
+P92 / Eq5,b_B(n) rolling count,construction证明§1,§3.2 / Eq4,保留任意平移/部分窗口的同一包络,调整结构或位置,否,源式与条件比对
+P94–98 / Eq6–8,"S(H), L(H), H=ceil((m+k)/v)",construction证明§3–4；源码,§3.3 / Eq6–8,保留充分上界；Eq8重排为原生分式/上取整；明示v/k量纲,仅改善表达,否,公式条件、整数复核与源式映射
+P88–99,4Q / cutoff / handoff,construction证明§5及命名常数,§3.3、Appendix A.1,4Q整批结算、5Q尾货、6Q排空、1天取整分别说明,基于已有结果补充分析,否,源码常数及证明逐项
+P102–109 / 5.4.1–4,"Plain-text D, inventory, modules, tanks",water证明及代码,§3.4 / Eq9–12,同义转为可编辑Word数学；区分Q_w、s_mod及周期P,仅改善表达,否,守恒与48/23/14设备独立核算
+P112–118 / 5.5.1–2,budget / finite environment filter,joint/cost证明与补充筛选代码,§3.5 / Eq13–15,补5项代理公式及已实现的同时deadline/cap约束,基于已有结果补充分析,否；整理已实现筛选,68640×2账本评分独立重算
+P123–142 / Tables4–5,Time comparisons; construction cost in prose,同批construction_summary,§4.1–4.2 / Tables2–3,六行同时列份额、工期和成本，固定份额单列,基于已有结果补充分析,否,六路线及整数天核算
+P141,849500 t/year × 50,固定运力与日历情景,§4.1、§6.1,保持42.475Mt容量松弛论证，未从大上界推不可能,仅改善表达,否,独立算术
+P145–158 / 表6,gross 421356; normal net loss; initial usable water,water原输出,§4.3 / Table4,保留6代表设计及毛/净/初始区别；补包装比例,仅改善表达,否,年度与各代表数据反查
+P156–158,48 modules; tanks; 120+1 power,water/joint已实现配置,§4.3,960t+370t+726t安装需求；与保守采购上界分开,基于已有结果补充分析,否,独立设备/功率算术
+P53 / Q3,additional delivery cost and timeline 未集中回答,同路线construction与complete policy,§4.3 / Table5、Figure2,142.05/126.00/403.45 USD billion；1445/1096/2889.9967天准备及交接差额,基于已有结果补充分析,否,未舍入差额与时序恒等式
+P161–164,67.643 / 85.384 / 67.904 USD T,同批2904候选,§4.4 / Table6、Figure3,保持代表值；补17.74068T/26.2269%和732.3096年/70.6657%,基于已有结果补充分析,否,同分母、原始精度
+P168–173,environment proxy; sensitivity summary,cost环境账本；同约束补充CSV,§4.5 / Table7,350年/2.81Gt同域251/528/0与0可行解释,基于已有结果补充分析,否,独立遍历同一候选集合
+P171 / 表7,250000t/4000kW等定性敏感性,19个已运行点和粗目录,§5.2 / Table9,列实际输入范围、重选规则、粗细目录、离散案例而非精确阈值,基于已有结果补充分析,否,sensitivity19cases与代码声明
+P72 / C33/C35,saved checks; same-batch raw absent,本轮9命令与27独立检查,§5.1、Appendix D,引用本轮完整批次，项目检查/外部脚本/子Agent/人工验收分别说明,依据证据修正错误,否,实际命令、退出码、输入/输出哈希
+P175–193,conditional actions and limitations,当前数字与保证边界,§6–7、Agency Letter,保留局限并收束完整结论及一页信，实施前门槛明确,调整结构或位置,否,摘要、正文、信件反向证据链
+P196–201,6 references; old JPL retrieval date,本轮一手访问,References,APA、支持范围、NTRS准确标识、当前JPL检索日,依据证据修正错误,否,元数据/主张分别核验；双向引用
+整份父稿,旧目录/6纯文本式/8图/84批注,对象清单、批注逐项处置,全文及中文附录,13表/5图/18显示数学式；84批注清理；图像数量变化有去向,调整结构或位置,否,OOXML与所有最终页面
+原题179000解释/外部设施闭合,未确认官方口径及长期工程参数,明确情景可支撑本轮文稿；如要消除需新研究,后续计划,保持现有情景；双口径新实验或设施闭合另行批准,涉及实质研究变化，等待确认,未实施任何变化,未来按具体方案重算/复验
+候选5 §2.2、§3.5、Appendix A.1–A.2,impulses of 900 and 450 s；h_rx open-day service；部分下划线符号,原物理定义；proofs/water_v8_reference.md §4；reference/water_v8.py receiver_bound,§2.2、§3.5、Appendix A.1–A.2,specific impulses；h_rx为最小正日历日跨度，m_rx[h_rx−b_Brx(h_rx)]≥B_q且接收余量严格为正；行内数学下标原生化,依据证据修正错误,否；精确表述既有定义和条件，不改模型或输出,直接对照既有证明、receiver_bound实现和最终数学渲染

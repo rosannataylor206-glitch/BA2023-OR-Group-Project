@@ -1,0 +1,1376 @@
+PAGE 1
+Lunar Colony Construction and First Year Water Supply
+Transport Capacity Water Security and Conditional Decisions
+Operations Research Group Project
+29 November 2026
+
+PAGE 2
+Lunar Colony Construction and Water Supply
+1
+Abstract
+We compare elevator-assisted, direct-rocket and mixed transport for a 100,000-person lunar
+colony requiring 100 million tonnes of general construction material. A deterministic model
+connects idealized mission mass ratios, disruption-limited service, integer delivery
+certificates and first-year water inventories. Finite enumeration then compares coherent
+construction and supply policies by undiscounted scenario budget, a sufficient habitation-
+time upper bound and an operating-emissions proxy.
+Under the adopted three-harbour capacity scenario, the smallest ideal construction bounds are
+320.12 years for rockets, 893.76 years for the elevator chain and 235.77 years for a selected
+mixed route. At a fixed 30% elevator share, declared faults increase the construction bound
+by 42.07 years, or 15.68%. The planning water demand is 1,154.4 tonnes/day. A certified 98%
+recycling design starts with 21,654.4 tonnes of usable water, compared with 422,356 tonnes
+for full-year pre-storage, while requiring treatment, power and reliable replenishment.
+Within the 2,904 default fault-supported candidates, the central minimum budget is USD
+67.643 trillion with a 1,036.30-year habitation bound; the shortest bound is 303.99 years at
+USD 85.384 trillion. A common 350-year deadline and 2.81 Gt emissions-proxy cap leave
+251, 528 and zero candidates under central, low-carbon and high-carbon grid coefficients.
+These results support conditional selection and expose the need to reassess capacity before
+committing to a deadline measured in decades. The capacity interpretation, external ready
+services and constant future technology remain explicit scenario conditions.
+
+PAGE 3
+Lunar Colony Construction and Water Supply
+2
+Contents
+Abstract ...................................................................................................................................... 1
+Contents ..................................................................................................................................... 2
+1 Introduction and decision problem ......................................................................................... 3
+2 Data assumptions and variables .............................................................................................. 3
+3 Mathematical model and solution ........................................................................................... 5
+4 Results and decision analysis ................................................................................................ 11
+5 Verification and sensitivity ................................................................................................... 19
+6 Management implications and limitations ............................................................................ 22
+7 Conclusion ............................................................................................................................ 24
+Agency Letter........................................................................................................................... 25
+References ................................................................................................................................ 26
+Appendix A Certificate details................................................................................................. 27
+Appendix B Variable and parameter dictionary ...................................................................... 30
+Appendix C Cost and emissions coefficients........................................................................... 34
+Appendix D Reproducibility and validation scope .................................................................. 37
+
+PAGE 4
+Lunar Colony Construction and Water Supply
+3
+1 Introduction and decision problem
+The Moon Colony Management Agency must deliver approximately 100 million metric
+tonnes of material for 100,000 residents, starting in 2050 after the elevator system is built
+(COMAP, 2026, pp. 1–2). Its business decision is how to allocate transport and supporting
+resources while reconciling budget, delivery commitments, first-year water security and
+environmental limits.
+Elevator-assisted route E lifts cargo to an apex and uses a reusable tug–lander chain; route R
+launches directly from ground sites. Their net throughput, propulsion mass and supporting
+assets differ. Water creates a coupled choice: pre-storage avoids operating resupply, whereas
+recycling reduces initial water but requires treatment, power, isolation and replenishment.
+Construction time alone cannot select the complete programme.
+Q1 compares three routes on cost and time. Q2 separates fixed-allocation fault effects from
+reselection. Q3 connects water use, reserves and extra preparation; Q4 screens budgets under
+emissions-proxy limits. Section 6 interprets these results for management, and the one-page
+Agency Letter answers Q5.
+2 Data assumptions and variables
+2.1 Input identities and preparation
+Inputs are problem quantities, published physical constants or declared design scenarios;
+evaluated policies are derived outputs. Construction and habitation bounds, budget, water
+reserves and emissions proxy are conditional responses to capacities and decisions. With no
+future operating observations, they are not statistically estimated dependent variables.
+Table 1. Principal inputs and their evidence status
+Input
+Adopted value
+Identity
+
+PAGE 5
+Lunar Colony Construction and Water Supply
+4
+Input
+Adopted value
+Identity
+General construction;
+population
+100 Mt; 100,000
+Problem quantities
+Elevator sources
+3 harbours
+Problem architecture
+Gross lift
+179,000 t/harbour/year
+Adopted per-harbour scenario
+Ground transport
+10 sites; 125 t/flight
+All listed sites; payload chosen
+within 100–150 t
+Ground opportunities
+250/site/year
+Balanced-calendar scenario
+E payload and dispatch
+500 t; every 2 days
+Service scenario
+Water demand and
+packing
+1,154.4 t/day; 0.828944
+Demand and usable-water scenarios
+Note. COMAP (2026) supplies task scale, harbour architecture and payload range. Other
+entries are study choices. Gross lift includes cargo, propellant and new dry hardware, so
+differs from useful construction cargo.
+The problem’s singular 179,000 t/year wording leaves per-harbour versus system-wide
+capacity unresolved. The existing per-harbour interpretation is retained as a scenario, without
+claiming official clarification or increasing its capacity. The 100 Mt target excludes water
+processors, tanks and incremental power hardware; these are separately delivered and
+charged.
+Preparation converts tonnes to kilograms where coefficients require it and uses 365 days per
+logistics year. Orbital velocity and gravity use km/s and km/s². Earth and Moon GM values
+are 398600.435507 and 4902.800118 km³/s²; the sidereal day is 86164.09054 s (Jet
+Propulsion Laboratory [JPL], n.d.). Neither the astronomical 365.25-day Julian year nor
+unsupported imputation or regression normalization is introduced into logistics outputs.
+
+PAGE 6
+Lunar Colony Construction and Water Supply
+5
+2.2 Boundaries and decision roles
+The physical interface assumes circular, coplanar two-body motion, impulses and a zero
+sphere-of-influence approximation. Tug and lander impulses of 900 and 450 s are scenarios.
+Houts et al. (2019) provide 900 s concept context, not vehicle certification. Actual orbital-
+plane and alignment restrictions (Peet, 2020) remain outside this simplified mission family.
+Rolling fault events may coincide or be correlated. Water covers 365 days of domestic and
+medical use; agriculture, industry and additional cooling are excluded. Treatment, recovery
+and isolation are engineering conditions. Apex storage and robotic lunar receivers must be
+contractually ready before first cargo, but their providers’ deployment mass and time remain
+outside the ledger.
+An integrated decision x comprises the construction E share s, the preparation E share, a
+water architecture and a homogeneous equipment-packing rule. These choices belong to a
+finite catalogue. Attempts, reserve stocks, installed modules, spares and completion
+certificates are derived quantities, not independent free decision variables. Water states are
+usable clean water Wₜ, recoverable clean-water equivalent Yₜ and outstanding replenishment
+commitments Pₜ. Appendix B gives the full symbol and parameter dictionary.
+3 Mathematical model and solution
+3.1 Mission mass interface
+A delivered tonne on E requires more than one tonne of gross lift. Let Δv denote the relevant
+velocity increment, I specific impulse and g₀ standard gravity; subscripts T and L identify tug
+and lander. The ideal rocket equation gives the outbound ratios in Equation (1) (NASA Glenn
+Research Center, n.d.). Return ratios B_T and B_L use the corresponding assumed symmetric
+manoeuvres.
+𝐴𝑇= exp(𝛥𝑣𝑇/(𝑔0𝐼𝑇)), 𝐴𝐿= exp(𝛥𝑣𝐿/(𝑔0𝐼𝐿))
+(1)
+
+PAGE 7
+Lunar Colony Construction and Water Supply
+6
+Let χ_T and χ_L be dry-structure mass per unit net cargo. Working backwards from the
+unloaded return structures gives the lander departure mass M_L and total apex departure
+multiplier β in Equation (2). All return propellant is carried outbound; no lunar refuelling
+credit is taken.
+𝑀𝐿= 𝐴𝐿(1 + 𝜒𝐿𝐵𝐿),  𝛽= 𝐴𝑇(𝑀𝐿+ 𝜒𝑇+ (𝜒𝑇+ 𝜒𝐿)(𝐵𝑇−1))
+(2)
+Returned dry structures are reused. The recurring new-lift coefficient g in Equation (3)
+therefore excludes that returned dry mass χ, while new hulls and replacements enter the
+separate deployment ledger. The loss λ applies to propellant over the whole stated storage
+interval; it is neither a daily evaporation rate nor a cargo-loss rate.
+𝑔= 1 + (𝛽−𝜒−1)/(1 −𝜆),  𝜒= 𝜒𝑇+ 𝜒𝐿
+(3)
+The selected free-release record has β = 5.198019 and χ = 0.4. With λ = 0, recurring lift is
+4.798019 t per tonne of net payload. The nominal outbound, independently bounded return-
+tail and composable cycle interfaces are 5, 15 and 20 days. These are service interfaces under
+the declared geometry and allowances. Selecting the lowest β among 21 nominal speed points
+establishes a finite comparison, not a global trajectory optimum.
+3.2 Transport services and rolling faults
+For period P = 365 days and an allowance B of closed dates, Equation (4) bounds events in
+every translated n-day interval, including a partial period. The same envelope is used for the
+corresponding cargo- and hull-loss counts with their own allowances. It specifies admissible
+disturbances, not failure probabilities.
+𝑏𝐵(𝑛) = 𝐵⌊𝑛/𝑃⌋+ min(𝐵, 𝑛 mod 𝑃)
+(4)
+Each physical source is a sequence of lifting, dispatch, transit and receiving services. A stage
+has a rate–latency service curve βᵢ; its output feeds the next stage. For such serial services, the
+guaranteed path rate is the smallest rate and path latency is the sum (Le Boudec & Thiran,
+
+PAGE 8
+Lunar Colony Construction and Water Supply
+7
+2001, Section 1.4.3). Equation (5) records this interface; service βᵢ is distinct from the scalar
+mission multiplier β.
+𝛽𝑖(𝑡) = 𝑅𝑖(𝑡−𝑇𝑖)+, 𝑅path = min
+𝑖𝑅𝑖, 𝑇path = ∑𝑇𝑖
+𝑖
+(5)
+For an open-day fluid capacity c, the conservative rate is c(1 − B/P), with latency B/(1 − B/P)
+plus one embedding day. A Q-tonne dispatch opportunity every Δ days gives rate Q(1/Δ −
+B/P). Ground sites instead use the stipulated balanced calendar: every n-day interval contains
+at least floor(250n/365) nominal opportunities before fault deductions. Annual totals alone
+would not establish this interval property.
+The default fault scenario allows 30 lift-closure days per harbour, 60 E dispatch-closure days,
+60 ground-site closure days, seven common receiving-outage days, one lost cargo batch per
+physical source and one permanent E hull loss per harbour in a rolling year. Ideal mode
+removes these counted faults and propellant-retention loss while preserving physical
+capacities. Closed dates reduce service; destroyed cargo still consumes an attempt; a lost hull
+additionally requires predeployed replacement structure. Appendix A preserves the full-batch
+receiving and tail conditions.
+3.3 A sufficient integer construction certificate
+For E, rotation slots cover receiving, return and spare activation before reuse. A horizon H
+requires the spare count S(H) in Equation (6), where h is the per-period hull-loss allowance.
+Spares are present at the same harbour before construction cargo is released. They are not
+transferred freely between harbours.
+𝑆(𝐻) = ⌈ℎ𝐻/𝑃+ ℎ⌉, 𝑏ℎ(𝐻) ≤ℎ𝐻/𝑃+ ℎ≤𝑆(𝐻)
+(6)
+Integer losses and spare counts have upward jumps, so the exact delivered-mass expression
+cannot simply be assumed monotone in H. Let deployment be bounded above by a₀ + a₁H.
+For per-source rate r, payload Q, cargo-loss allowance j and path latency T_path, Equation (7)
+is an affine lower bound on useful delivered mass, measured in tonnes.
+
+PAGE 9
+Lunar Colony Construction and Water Supply
+8
+𝐿(𝐻) = 𝑟((1 −𝑎1)𝐻−𝑎0 −𝑇path −1) −4𝑄−𝑄(𝑗𝐻/𝑃+ 𝑗)
+(7)
+Writing this expression as vH − k gives v = r(1 − a₁) − Qj/P and k = r(a₀ + T_path + 1) + 4Q
++ Qj. The slope v has units t/day and k has units t. For a positive per-source target m and v >
+0, Equation (8) supplies a sufficient integer horizon. Zero allocations are handled separately.
+A nonpositive v means this certificate does not certify sustained delivery, rather than proving
+every schedule impossible.
+𝐻 = ⌈
+𝑚 + 𝑘
+𝑣⌉
+(8)
+The implementation reconstructs exact integer deployment, finite dispatch duration, complete
+attempts, rolling losses and spare coverage, then checks delivered mass against the target.
+Four payloads per physical source cover packetization boundaries. The two routes operate in
+parallel, so construction delivery uses max(H_E, H_R). Settlement, return and quarantine
+waits are added before later campaigns. The constants 4Q, 5Q and 6Q have separate
+meanings in Appendix A; construction delivery is not silently relabelled as habitation.
+3.4 Water service inventory and equipment
+Let G be daily domestic and medical service water and η the normal recovery fraction. Gross
+circulation is not imported replacement water: normal net depletion is Equation (9). Daily
+water states are settled in a fixed order, and promised water cannot be consumed while still in
+transit.
+𝐷 = (1 − 𝜂)𝐺
+(9)
+For reserve r, usable water Q_w per dispatched batch, cumulative dispatched batches Nₜ and
+cumulative realized losses Hₜ, conservation gives Equation (10). Hₜ includes unrecovered
+demand and settled losses; it differs from the construction horizon H. Recovery transfers
+mass from Yₜ to Wₜ. The operating safety condition is Wₜ ≥ 0 after every daily settlement, not
+merely a nonnegative sum of all three states.
+
+PAGE 10
+Lunar Colony Construction and Water Supply
+9
+𝑊𝑡 + 𝑌𝑡 + 𝑃𝑡 =  𝑟 − 𝐻𝑡 + 𝑄𝑤𝑁𝑡
+(10)
+Each independently protected zone z has demand G_z. If k_mod is recovered clean-water
+capacity per module, s_mod modules may be unavailable, and R_proc processing-outage
+days are allowed per period, Equation (11) sizes the integer plant. Here s_mod is unrelated to
+the construction share s. Dedicated fresh and raw tanks obey Equation (12), with
+compartment capacity C and a shared incident allowance J_tank; effective isolation is
+required.
+𝑛mod,z  = 𝑠mod + ⌈
+𝜂𝐺𝑧𝑃
+𝑘mod(𝑃 − 𝑅proc)⌉
+𝐾𝑧 = (𝑛mod,z − 𝑠mod)𝑘mod
+(11)
+𝐶(𝑁fresh,z − 𝐽tank) ≥ 𝑟𝑧 + 𝐺𝑧
+𝐶(𝑁raw,z − 𝐽tank) ≥ 𝐺𝑧(𝑅proc  +  1)
+(12)
+The replenishment controller dispatches a complete batch only on an eligible date when the
+observed inventory position reaches r − Q_w or below. Arrival delays, common receiving
+outages, lost batches and tank incidents enter the reserve certificate summarized in Appendix
+A. Packed transport payload p_w contains Q_w = 0.828944 p_w usable water; the factor
+103.618/125 is a team design assumption. Multi-zone designs retain separate inventories and
+equipment, and do not gain unproved pooling benefits.
+3.5 Integrated objectives and finite solution method
+A complete policy follows general construction, item-specific processors and tanks,
+incremental power equipment, initial usable water, any E operating stock and the first
+inhabited year. Equipment is delivered late and commissioned before use. Homogeneous item
+manifests ensure that aggregate delivered tonnage cannot substitute for a missing critical
+module. Full allocated attempts, replacements and potentially unlaunched tail items are
+charged conservatively; installed equipment counts therefore differ from procurement upper
+counts.
+
+PAGE 11
+Lunar Colony Construction and Water Supply
+10
+Let f_k(x) be a nonnegative, unit-explicit resource quantity and c_k its scenario coefficient.
+The undiscounted commitment budget is Equation (13). It includes launch services, lift
+energy and handling, propellant, hulls, equipment, power, capacity reservations and service-
+renewal exposures. Prices are constant within a scenario; the budget is neither a future
+quotation nor present value. Appendix C states the coefficients and item boundaries.
+𝐵(𝑥;  𝑐) = ∑𝑐𝑘𝑓𝑘(𝑥)
+𝑘
+(13)
+The operating-emissions proxy uses Earth lift electricity E_Earth, ground launches N_R, E
+propellant mass m_Eprop in kg, and lunar energy E_lunar. In Equation (14), e_E and e_L
+have units kg/kWh, e_R and u_R kg/launch, and e_P kg/kg. Manufacturing, non-CO₂
+chemistry, nuclear impacts and ecosystem effects are not fully represented. The problem’s
+clean-lift premise does not make upstream electricity or onward transport impact-free.
+𝐸proxy(𝑥) = 𝑒𝐸𝐸Earth(𝑥) + (𝑒𝑅 + 𝑢𝑅)𝑁𝑅(𝑥)
++ 𝑒𝑃𝑚Eprop(𝑥) + 𝑒𝐿𝐸lunar(𝑥)
+(14)
+For a habitation deadline D_hab and proxy cap ε, the selection in Equation (15) minimizes
+scenario budget over the certified finite catalogue C. Feasibility includes transport, water,
+equipment, power, storage and receiving conditions. A missing deadline or cap is simply left
+unrestricted. Non-dominated points reveal the budget–time and budget–proxy trade-offs
+without adding incompatible physical units into one score.
+min  𝐵(𝑥;  𝑐),     𝑥 ∈ 𝐶
+𝑇hab(𝑥) ≤ 𝐷hab,     𝐸proxy(𝑥) ≤ 𝜀
+(15)
+The model uses closed-form sufficient certificates and finite enumeration because the policy
+family, item rules and disruption supports are explicitly specified. A larger unrestricted
+scheduling or engineering optimum is not claimed. The solution sequence is: evaluate the
+mission interface; certify construction at each share; certify each water architecture; assemble
+and check the staged resource ledger; compute scenario scores; and filter or rank the
+admissible catalogue. Construction shares include 0, 0.05, …, 1 and a rounded balancing
+
+PAGE 12
+Lunar Colony Construction and Water Supply
+11
+share; preparation shares are 0, 0.5 and 1, with four packing rules. The default fault case
+contains 2,904 complete candidates.
+The two-variable share LP is a separate cross-check of the affine balancing point; it does not
+generate the main policies. ODE integration and quadrature similarly cross-check the
+idealized physics, rather than serving as the main optimization algorithm. Section 5 reports
+their actual numerical scope.
+4 Results and decision analysis
+4.1 Q1 Construction cost and time
+Table 2 answers both parts of Q1 for the default mission and fixed capacities. Each mode
+selects its own smallest construction-delivery bound within each route category; these are
+category comparisons, not a fixed-share fault experiment. Budgets use the same central
+coefficients and exclude the later complete water policy.
+Table 2. Category-selected general construction results
+Mode
+Route
+E share
+Bound
+(years)
+Budget
+(USD trillion)
+Ideal
+R
+0.00%
+320.12
+93.783
+Ideal
+E
+100.00%
+893.76
+55.713
+Ideal
+ER
+26.36%
+235.77
+83.770
+Fault
+R
+0.00%
+423.75
+94.336
+Fault
+E
+100.00%
+1,032.08
+67.501
+
+PAGE 13
+Lunar Colony Construction and Water Supply
+12
+Mode
+Route
+E share
+Bound
+(years)
+Budget
+(USD trillion)
+Fault
+ER
+29.06%
+300.72
+85.258
+Note. ER is mixed. Ideal/fault ER shares are 26.357498%/29.063479%. Times are sufficient
+upper bounds; budgets are central-scenario construction commitments. Source: common-
+batch construction_summary and matching construction-only records, Appendix D.
+Ideal mixed transport has the smallest category bound, 235.77 years, which is 84.35 years
+below R. Splitting cargo exploits parallel resources until the slower route becomes binding. E
+remains the lower central-budget ideal category at USD 55.713 trillion, compared with USD
+83.770 trillion for mixed transport, but has a much longer bound. The lift bottleneck is
+material: recurring propulsion and newly deployed structure share gross lift with useful
+construction cargo.
+A 50-year target can be tested separately without treating a large sufficient upper bound as an
+impossibility proof. Even crediting every tonne of gross lift as useful cargo, nominal annual
+capacity is 3 × 179,000 + 10 × 250 × 125 = 849,500 t. Fifty years deliver at most 42.475 Mt
+under that fixed calendar, below 100 Mt. This relaxation excludes that target within the
+adopted capacity scenario; it does not exclude a future expanded system.
+4.2 Q2 Fixed allocation and reselection under faults
+Figure 1 holds the mixed allocation at 30% E. This isolates the change in the sufficient
+construction bound while keeping route shares fixed. Table 3 preserves the unrounded day
+pairs used for differences; the figure rounds labels to whole years.
+
+PAGE 14
+Lunar Colony Construction and Water Supply
+13
+Figure 1. Fixed-share construction delivery bounds under ideal and declared fault support
+Note. The mixed points use 30% E in both modes, rather than the category-selected ER
+shares of Table 2. Source: common-batch construction_baselines.
+Table 3. Fault effects at the same construction share
+Allocation
+Ideal
+(days)
+Fault
+(days)
+Increase
+(years)
+Increase
+R
+116842
+154667
+103.63
+32.37%
+30% E
+97935
+113289
+42.07
+15.68%
+E
+326221
+376708
+138.32
+15.48%
+Note. Differences use integer days before division by 365; percentages use the ideal
+denominator. The increase concerns a sufficient bound, not expected delay.
+At 30% E, the bound rises by 42.07 years, or 15.68%. Allowing the mix to change gives a
+different question: the fault category uses 29.06% E and a 300.72-year bound. Its 64.95-year
+difference from the ideal mixed category includes both changed support and reselection. The
+one-factor analysis removes seven fault allowances separately. Removing ground-site
+closures leaves the fixed fault-selected allocation at 300.72 years because E binds, but
+
+PAGE 15
+Lunar Colony Construction and Water Supply
+14
+reselection gives 245.32 years with 23.69% E. The 55.41-year improvement is conditional
+and is not an additive contribution attributable to independent failure causes.
+4.3 Q3 First-year water and additional preparation
+The demand scenario assigns 962 t/day plus a 20% margin, giving G = 1,154.4 t/day and
+421,356 t of gross annual service. At 94% and 98% recovery, normal net losses are 25,281.36
+and 8,427.12 t/year. Outages, losses and reserves are additional to these normal losses. Table
+4 compares six of the 11 certified designs among 15 fault-supported water candidates; lack of
+a certificate does not establish physical impossibility.
+Table 4. Representative certified first-year water configurations
+Design
+Initial
+water (t)
+Modules
+Fresh/
+raw tanks
+R flights
+upper
+E fleet
+Stock only
+422,356.0
+0
+424/0
+0
+0
+94% R zones
+38,154.4
+48
+42/16
+370
+0
+98% R pair
+24,154.4
+48
+26/14
+204
+0
+98% R zones
+24,154.4
+50
+28/16
+210
+0
+98% E
+21,654.4
+48
+23/14
+0
+27
+98% E/R
+24,154.4
+50
+28/16
+105
+27
+Note. Zones have independent circuits; R pair uses two rockets/batch; E operates every two
+days. R counts are annual upper bounds and E fleets include spares. Source: common-batch
+fault water catalogue.
+The 98% E design reduces initial usable water to 21,654.4 t, 94.87% below the 422,356 t
+stock-only benchmark, which includes a 1,000 t compartment-loss allowance. It installs 48
+treatment modules, 23 fresh and 14 raw compartments. These represent 960 t of processors
+and 370 t of tanks, plus 4,800 kW of treatment power. At the declared 40 kW, 6 t power-unit
+
+PAGE 16
+Lunar Colony Construction and Water Supply
+15
+rating, 120 working units and one spare add 726 t. These are installed requirements;
+conservative procurement counts can be larger because all allocated full missions and their
+contents are charged.
+The initial inventory excludes packaging, whereas transport uses packed mass. Further, a
+small initial reserve is not the annual import total: operating replenishment and, for E, apex
+stock and propellant are separately prepared. Recycling trades reserve mass for processing,
+energy, isolation and service dependence; quantity certification does not establish water
+quality or long-term biological performance.
+Figure 2. Additional preparation after general-construction readiness
+Note. The stages include late equipment, initial usable water and any E operating stock.
+Values begin after the preceding construction settlement and handoff, rather than at the
+construction delivery cutoff. Source: matching common-batch phase histories.
+Table 5. Incremental resources needed to reach first-year water readiness
+Integrated choice
+Preparation
+(days)
+Extra budget
+(USD billion)
+Extra since material
+delivery (days)
+Minimum budget
+1,445
+142.05
+1,542.00
+Shortest bound
+1,096
+126.00
+1,193.00
+
+PAGE 17
+Lunar Colony Construction and Water Supply
+16
+Integrated choice
+Preparation
+(days)
+Extra budget
+(USD billion)
+Extra since material
+delivery (days)
+Stock only
+2,890.00
+403.45
+2,987.00
+Note. Differences use the same-mode, same-mission, same-share construction-only baseline
+before rounding. Extra budget includes equipment, water, operating commitments and
+exposures, beyond freight alone. The last column includes the preceding handoff wait.
+For the minimum-budget policy, preparation adds 1,445 days after construction readiness and
+USD 142.05 billion relative to its all-E construction baseline. The shortest-bound policy adds
+1,096 days and USD 126.00 billion relative to its mixed baseline. These increments answer
+Q3 without confusing construction completion, preparation and habitation. A cheaper initial
+water inventory alone cannot determine the least-budget integrated programme.
+4.4 Complete policies and the cost of a shorter bound
+Table 6 joins the construction decision to water service and preparation. General construction,
+initial prepositioning and operating resupply are separate route choices. All three
+representatives use the default fault support and central coefficients, and include the late
+hardware increment.
+Table 6. Representative integrated policies within the finite catalogue
+Policy
+Budget
+(USD trillion)
+Habitation
+bound (years)
+Constructio
+n
+E share
+Preparation;
+water route
+Minimum budget
+67.643
+1,036.30
+100%
+R; 98% E
+Shortest bound
+85.384
+303.99
+29.06%
+R; 98% R pair
+
+PAGE 18
+Lunar Colony Construction and Water Supply
+17
+Policy
+Budget
+(USD trillion)
+Habitation
+bound (years)
+Constructio
+n
+E share
+Preparation;
+water route
+Stock only
+67.904
+1,040.26
+100%
+E; no resupply
+Note. Habitation begins after all required preparation and is distinct from the general
+construction-delivery bound. Stock only means first-year resupply independence, not
+independence from storage reliability. Source: matching complete policy records, Appendix
+D.
+Figure 3. Central budget and habitation-bound trade-off for default fault-supported candidates
+Note. Frontier segments guide the eye across discrete policies; they do not certify
+intermediate choices. Q5 is answered by the separate letter.
+Moving from the minimum-budget representative to the shortest bound adds USD 17.741
+trillion (26.23%) and reduces the bound by 732.31 years (70.67%). The comparison uses
+unrounded budgets and days before display rounding. Management must decide whether that
+trade-off meets its objectives; neither endpoint is preferred without a deadline and a budget.
+The centuries-scale outputs also expose the consequences of retaining fixed capacity and
+technology over the full programme.
+
+PAGE 19
+Lunar Colony Construction and Water Supply
+18
+4.5 Q4 Environmental screening and adjustment
+The central proxy is 7.651 Gt for the minimum-budget representative and 3.058 Gt for the
+shortest-bound representative. The evaluated minimum is about 1.176 Gt; this is a minimum
+of the listed operating proxy, rather than a lifecycle optimum. Figure 4 shows why an agency
+can reduce this metric by filtering the catalogue with an ε cap while retaining explicit budget
+consequences.
+Figure 4. Central budget and operating-emissions proxy frontier
+Note. The proxy covers the specified electricity, ground-launch and upstream activity terms
+of Equation (14). It does not establish total environmental impact, and frontier segments do
+not add continuous feasible policies.
+To compare an actual adjustment consistently, the supplemental screens keep the same 2,904
+physical policies, a 350-year habitation deadline and a 2.81 Gt proxy cap, and change only
+the Earth-grid coefficient. The central coefficient is 0.3674098197 kg/kWh; low and high
+settings are 0.02 and 0.8 kg/kWh. These are scenario coefficients, not estimated future grids.
+Table 7. Common-deadline and common-cap environmental comparison
+Grid scenario
+Eligible
+candidates
+Minimum budget
+(USD trillion)
+Bound
+(years)
+Proxy
+(Gt)
+
+PAGE 20
+Lunar Colony Construction and Water Supply
+19
+Grid scenario
+Eligible
+candidates
+Minimum budget
+(USD trillion)
+Bound
+(years)
+Proxy
+(Gt)
+Central
+251
+86.87
+321.99
+2.797
+Low carbon
+528
+85.11
+314.61
+2.102
+High carbon
+0
+—
+—
+—
+Note. Every row uses 350 years and 2.81 Gt. A dash indicates no candidate satisfying both
+limits; it is not zero cost or zero emissions. Source: common-batch supplemental joint screens.
+Low-carbon lift electricity expands the joint feasible set from 251 to 528 candidates and
+reduces the minimum budget from USD 86.87 to 85.11 trillion. The high-carbon grid leaves
+no qualifying candidate. Hence grid procurement can change feasibility, not just marginal
+cost. A suitable model adjustment is to keep the proxy cap explicit and evaluate defensible
+electricity coefficients before route commitment; a broader environmental decision
+additionally requires missing lifecycle and non-CO₂ inventories. The zero-feasible result is
+retained rather than replaced by an unconstrained winner.
+5 Verification and sensitivity
+5.1 Numerical and structural checks
+All report results and plotted outputs come from one complete execution of the existing
+numerical and export procedures, with unchanged source files and defaults. Separate
+standard-library calculations check 27 report-specific identities and comparisons, including
+complete-catalogue budgets and proxy dot products, water equipment, same-constraint
+screens and staged timing. Table 8 separates such calculation checks from engineering
+validity.
+
+PAGE 21
+Lunar Colony Construction and Water Supply
+20
+Table 8. Verification evidence and its scope
+Evidence
+Observed result
+What it establishes
+Physics
+27 mass chains; 54 ODE
+legs
+Consistency within the declared idealized
+mission family
+Construction
+41 certificates; 625 small
+queue cases
+Checked integer, event and service
+relations
+Water
+192 generated annual paths
+Implementation checks under specified
+fault supports
+Share LP
+Ideal and fault cases
+consistent
+The stated affine subproblem cross-check
+only
+Report
+arithmetic
+27/27 separate checks
+Listed units, ratios, ledgers and
+comparisons
+Export
+comparison
+6 tables agree numerically
+The saved and repeated tabular metrics
+match
+Note. The project-supplied checking routines are distinct from separate report arithmetic and
+from the final manuscript review. Their success does not certify real lunar infrastructure,
+future prices, all possible calendars or unrestricted optimality.
+Maximum mass-chain reconstruction error is 7.77e-16; maximum ODE endpoint-position
+discrepancy is 1.61e-06 km. The separate complete-catalogue check recomputes 68,640
+budget and 68,640 proxy scores across 13,728 policies and five coefficient cases. CSV
+comparisons use absolute tolerance 10⁻⁶ and relative tolerance 10⁻⁹ for numerical cells. Policy
+hashes are run-specific keys and are not used to join different batches. Appendix D supplies
+the reproducibility fingerprint and check definitions.
+
+PAGE 22
+Lunar Colony Construction and Water Supply
+21
+5.2 Tested engineering sensitivities
+The engineering study contains 19 declared input points on a common coarse decision family:
+shares 0, 0.25, 0.5, 0.75 and 1 plus the point-specific balancing share, two preparation shares
+and two packing rules. It differs from the main, finer four-packing catalogue, so its minima
+are compared to its own baseline. Each point reselects a policy; it is not a fixed-policy
+derivative or a confidence interval.
+Table 9. Ranges actually evaluated in the one-factor engineering study
+Factor
+Tested values including
+baseline
+Observed scope
+Water demand
+962 × {1.0, 1.2, 1.4} t/day
+Demand margin; reselected
+policies
+R opportunities
+150, 250, 365/site/year
+Construction and operating
+calendars
+Gross lift
+0.5, 1.0, 1.5 × baseline
+Explicit capacity counterfactuals
+Fault counts; storage
+loss
+0, 1, 1.5 ×; 0, 0.05, 0.20
+Ceiling-rounded counts; separate
+retention loss
+Processor dry mass
+5, 20, 50 t/module
+Common item-packing
+alternatives
+Plant power limit
+4,000, 5,000, 8,000 kW
+Integrated feasibility filtering
+Apex storage limit
+250,000; 1,000,000; 2,000,000 t
+Integrated feasibility filtering
+Note. Default power and storage are required design outputs without an imposed cap; listed
+caps are explicit stress tests. The zero-count-fault point retains separate jitter and retention
+settings and is not the main ideal baseline. Source: sensitivity cases and declared input points.
+
+PAGE 23
+Lunar Colony Construction and Water Supply
+22
+At a 250,000 t apex-storage limit, the central minimum switches from all-E to all-R
+construction in this coarse family. At a 4,000 kW water-plant limit, the selected design
+becomes full-year pre-storage. These are changes in the feasible architecture, rather than
+small continuous cost penalties. The tested values locate examples of switching; they do not
+identify an exact universal threshold between grid points. The seven one-factor fault
+removals in Section 4.2 hold or reselect shares explicitly, whereas the grid comparison in
+Section 4.5 changes coefficients on the same physical catalogue.
+6 Management implications and limitations
+6.1 Conditions for an agency decision
+The first management gate is capacity acceptability. If a 50-year programme is required, the
+nominal-capacity relaxation rejects the current baseline before route procurement. The
+agency should commission a separately specified expansion or reduced-material study,
+including deployment resources and revised service constraints. No expansion benefit is
+assumed inside the present results.
+If the long bounds are acceptable and central budget dominates, the all-E construction, R
+preparation and 98% E operating-water representative is the current least-budget benchmark.
+If a habitation bound no greater than 350 years is essential, the 303.99-year representative
+demonstrates a qualifying time certificate at higher cost; an emissions cap must then be
+applied simultaneously, as Table 7 does. First-year resupply independence instead requires
+the stock-only reserve and protected storage. These choices answer different priorities and
+cannot be collapsed into one unconditional best policy.
+Before irreversible procurement, the agency must verify the adopted lift-capacity
+interpretation, the balanced opportunity calendars, ready-service ratings and the stated fault
+supports. Recycling procurement additionally requires demonstrated treatment output, net
+power after a unit loss, compartment isolation and replenishment capability. Contracts should
+
+PAGE 24
+Lunar Colony Construction and Water Supply
+23
+specify these measurable service conditions; if a condition fails, the corresponding catalogue
+certificate must be recalculated rather than retained as a guarantee. Route flexibility is
+valuable while price and service assumptions remain unresolved, as the switching results
+demonstrate.
+6.2 Strengths and material limitations
+The framework preserves physical item identities, full-attempt accounting and staged
+readiness, so water or aggregate cargo cannot stand in for an undelivered processor. It
+compares routes on a shared ledger and uses bounded disturbances without assuming
+independence. The separate fixed-share and reselection comparisons also distinguish service
+degradation from an adaptive decision response. These are documented strengths of the
+specified model, rather than evidence of external engineering validation.
+Three limitations control implementation. First, simplified trajectories and scenario
+propulsion do not certify three-dimensional transfer windows, finite-thrust performance,
+structural feasibility or nuclear safety. Second, externally ready storage and receivers and
+long-term upkeep are prerequisites whose deployment and renewal logistics remain outside
+the cargo closure. The century-scale results cannot demonstrate that a particular hull survives
+that span. Third, no measured future demand, price or failure distribution calibrates the
+scenarios. Water quantity is protected only within the stated supports; quality, cross-
+compartment contamination and unbounded disruptions require separate evidence.
+The finite catalogue omits other schedules, trajectories, recovery rates and architectures. Its
+lowest budget and shortest sufficient bound are conditional catalogue results. Engineering
+sensitivities cover specified one-factor points, not arbitrary interactions, and the per-harbour
+capacity ambiguity has not been officially resolved. Cost coefficients exclude financing,
+learning, inflation and technological change; emissions omit substantial lifecycle and non-
+
+PAGE 25
+Lunar Colony Construction and Water Supply
+24
+CO₂ effects. These limitations affect implementation and ranking, while leaving the reported
+within-scenario arithmetic reproducible.
+7 Conclusion
+Parallel mixed transport gives the smallest evaluated ideal construction bound, 235.77 years,
+versus 320.12 for R and 893.76 for E. At fixed 30% E, faults increase the bound by 15.68%.
+A 98% recycling design starts with 21,654.4 t of usable water but requires treatment, power,
+protected storage and replenishment.
+Complete-policy endpoints cost USD 67.643 trillion at 1,036.30 years and USD 85.384
+trillion at 303.99 years. Adding a 350-year deadline and 2.81 Gt proxy cap leaves no high-
+carbon-grid candidate. Management should specify its constraints, verify service
+prerequisites and select the least-budget qualifying policy. For a decades-scale deadline,
+capacity redesign precedes route selection. The following letter states this conditional course
+of action.
+
+PAGE 26
+Lunar Colony Construction and Water Supply
+25
+Agency Letter
+29 November 2026
+To the Moon Colony Management Agency
+Dear Agency Representatives,
+Confirm capacity before committing to a route. Under the adopted three-harbour scenario,
+even a generous nominal-capacity calculation moves just 42.475 million tonnes in 50 years,
+below the required 100 million. A decades-scale deadline therefore requires a separately
+costed capacity-expansion or reduced-material study.
+For the fixed-capacity programme, the shortest evaluated complete habitation bound is
+303.99 years at USD 85.384 trillion, using mixed construction. The central minimum-budget
+alternative costs USD 67.643 trillion but has a 1,036.30-year bound. These catalogue results
+are conditional bounds and budgets, not predicted dates or quotations.
+Evaluate 98% recycling after verifying treatment, power, compartment isolation and
+replenishment. The E operating-water design starts with 21,654.4 tonnes; full-year pre-
+storage needs 422,356 tonnes and avoids scheduled operating resupply. Include their
+equipment, preparation and operating commitments in procurement.
+Apply deadline and environment limits together. A 350-year deadline and 2.81 Gt operating-
+emissions-proxy cap leave 251, 528 and zero candidates under central, low-carbon and high-
+carbon grids. Clarify lift capacity and verify contracted storage and receiving readiness, then
+choose the least-budget qualifying policy. A broader inventory is required for lifecycle or
+regulatory environmental conclusions.
+Yours faithfully,
+The Project Team
+
+PAGE 27
+Lunar Colony Construction and Water Supply
+26
+References
+COMAP. (2026). 2026 MCM problem B: Creating a Moon colony using a space elevator
+system.
+https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/problems
+/2026_MCM_Problem_B.pdf
+Houts, M., Joyner, R., Abrams, J., Witter, J., & Venneri, P. (2019, October 21). Versatile
+nuclear thermal propulsion (NTP) [Conference presentation]. International
+Astronautical Congress, Washington, DC, United States. NASA Technical Reports
+Server. https://ntrs.nasa.gov/citations/20190032556
+Jet Propulsion Laboratory. (n.d.). Astrodynamic parameters. Solar System Dynamics.
+Retrieved November 29, 2026, from https://ssd.jpl.nasa.gov/astro_par.html
+Le Boudec, J.-Y., & Thiran, P. (2001). Network calculus: A theory of deterministic queuing
+systems for the Internet. Springer. https://doi.org/10.1007/3-540-45318-0
+NASA Glenn Research Center. (n.d.). Ideal rocket equation.
+https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/
+Peet, M. M. (2020). The orbital mechanics of space elevator launch systems (Version 2)
+[Preprint]. arXiv. https://doi.org/10.48550/arXiv.2008.05244
+
+PAGE 28
+Lunar Colony Construction and Water Supply
+27
+Appendix A Certificate details
+A.1 Deployment packetization and phase handoff
+All sources within a route are balanced. For per-harbour base slots F₀, guaranteed prior intact
+hulls A, dry hull mass z = χQ and effective lift rate L, new hulls are max(0, F₀ − A) + S(H).
+For h > 0 the spare envelope is S(H) ≤ hH/P + h + 1, and the deployment envelope is T_lift +
+T_climber + [max(0, F₀ − A) + hH/P + h + 1]z/L + 1. Thus its H coefficient is a₁ = hz/(PL);
+the remaining terms give a₀. With h = 0 the spare term is removed. If no deployment is
+needed, its envelope is zero.
+For d = floor(H − deployment − T_path), settled attempt mass is at least rd − 4Q. Full
+attempts N = ceil(rd/Q) satisfy 0 ≤ NQ − rd < Q, yielding NQ − (rd − 4Q) < 5Q.
+Consequently the cutoff leaves at most five complete payload equivalents unsettled per
+source. These team-derived reserves correspond to
+SETTLEMENT_ROUNDING_BATCHES = 4 and UNSETTLED_TAIL_BATCHES = 5.
+UPSTREAM_DRAIN_BATCHES = 6 covers that tail plus one in-transit batch.
+INTEGER_DAY_ROUNDING = 1 is the time-rounding allowance, rather than another
+payload.
+The E wait is max(T_lift + T_climber + 6Q_E/r_E, M_E + T_return + a), and the R wait is
+M_R. Here M is the separately checked receiving-completion deadline, T_return the
+independently bounded return tail, and a spare activation time. No actual rocket is launched
+after the campaign cutoff H. Residual stock is quarantined and retained in later warehouse
+occupancy; unused spares receive no unproved service credit. Full allocated jobs remain
+charged even when held unlaunched.
+Cargo destruction is coupled to a virtual full receiving job at its arrival deadline. Removing
+that job cannot worsen the successful FIFO schedule; delivered mass then deducts its lost
+payload separately. Each arrival uses full-flight receiving and touchdown ratings.
+
+PAGE 29
+Lunar Colony Construction and Water Supply
+28
+Warehouses are sized independently per harbour, with no instantaneous inter-harbour pooling.
+The resulting certificate is conditional on the ready-service contracts of Section 2.2.
+A.2 Water reserve and receiving certificate
+Let R₀ be common collection/processing outage days, R_c collection-only days and R_p
+processing-only days. Set R_cap = R₀ + R_c and R_proc = R₀ + R_p. Without raw-water loss,
+the reflected processing queue is Yₜ = max(0, Yₜ₋₁ + ηGcₜ − Kₜ), with collection fraction cₜ in
+[0,1]. The two suffix envelopes below bound collection loss plus terminal backlog; their
+minimum remains an upper bound. These formulas describe a zone; demand is divided before
+independent zones are certified.
+𝐸1(𝑛) =  𝜂𝐺(𝑏Rcap(𝑛) + 𝑅proc)
+𝐸2(𝑛) =  𝜂𝐺 𝑚𝑎𝑥(𝑅proc, 𝑏R₀(𝑛) + 𝑏Rc(𝑛) + 𝑏Rp(𝑛))
+𝐸(𝑛) =  𝑚𝑖𝑛(𝐸1(𝑛), 𝐸2(𝑛))
+(16)
+For usable batch Q_w, transport closure B, cargo-loss J and a shared isolated-tank event
+allowance J_tank, define A(n) and opportunity service S_w(n). The sufficient reserve is
+Equation (18), with receiving deadline M and a positive long-run transport margin. The
+existing implementation evaluates the finite scan justified by periodic decline, adds 0.25G
+and rounds the reserve upwards in 500 t steps; initial usable water additionally includes one
+working day G.
+𝐴(𝑛) = (1 − 𝜂)𝐺𝑛 +  𝐸(𝑛) + 𝑄𝑤𝑏𝐽(𝑛) +  𝐶𝑏Jtank(𝑛)
+𝑆𝑤(𝑛) = 𝑄𝑤 𝑚𝑎𝑥(0, ⌊
+𝑛
+𝛥⌋ − 𝑏𝐵(𝑛))
+(17)
+𝑟cert  = 𝑄𝑤 + sup
+𝑛 ≥ 𝑀
+[𝐴(𝑛) − 𝑆𝑤(𝑛 − 𝑀)]
+(18)
+A raw-compartment loss reduces Y by at most ηC, while a fresh-compartment loss reduces W
+by at most C. The shared event envelope therefore covers both without counting them as
+independent extra calendars. A negative jump in Y cannot worsen its backlog bound. These
+
+PAGE 30
+Lunar Colony Construction and Water Supply
+29
+statements require effective isolation and repair within the specified period; they do not
+establish contamination control or water quality.
+For raw arrival interval [l, u], one batch per Δ days and m_rx complete receiving slots per
+open day, the arrival envelope is ceil((n + u − l)/Δ). A FIFO backlog bound is the supremum
+of this envelope minus m_rx[(n − 1) − b_Brx(n − 1)]. If h_rx open-day service clears that
+bound, M = u + h_rx − 1. E rotation uses ceil((M + T_return + a)/Δ) base hulls plus finite-
+horizon spares, with the actual constituent-flight slots reserved.
+A joint R batch needing n_site simultaneous sites safely uses closure allowance 115 +
+60n_site and cargo-loss allowance n_site. Independent zones use single-site certificates
+instead. The 115 nominal closed dates correspond to 250 opportunities in 365 days; site
+outages may be arbitrarily correlated. For H_op = 365 days, H_ext = (1 − η)GH_op + ηG
+b_Rcap(H_op) + Q_w b_J(H_op) + C b_Jtank(H_op), and floor(H_ext/Q_w) bounds
+dispatched batches. Initial E apex stock includes those complete packed batches and recurring
+propellant, while dry deployment is separate.
+
+PAGE 31
+Lunar Colony Construction and Water Supply
+30
+Appendix B Variable and parameter dictionary
+Table 10. Variable roles and units
+Symbol
+Meaning and unit
+Role and scope
+M; P
+100,000,000 t; 365 days
+General construction target; rolling and
+logistics period
+s; preparation
+share
+Fractions in [0,1]
+Separate construction and preparation
+decisions
+x; C
+Policy; finite candidate set
+Construction, water, preparation and
+packing choices
+η; G; D
+Recovery; gross and net t/day
+Water design; demand; derived net
+depletion
+Q_E; Q_R; Q_w
+500 t; 125 t; usable t/batch
+Nominal transport payloads differ from
+usable water
+β; χ; g
+Dimensionless mass ratios
+Departure wet, reusable dry and
+recurring new lift
+βᵢ; Rᵢ; Tᵢ
+Service curve; t/day; days
+Stage service; distinct from scalar
+mission β
+H; m; v; k
+days; t; t/day; t
+Per-source certificate horizon,
+allocation and affine terms
+j; h; B
+Events per rolling period
+Cargo loss, E hull loss and closed dates
+N; S(H); F₀
+Integer counts
+Allocated attempts, predeployed spares
+and base slots
+
+PAGE 32
+Lunar Colony Construction and Water Supply
+31
+Symbol
+Meaning and unit
+Role and scope
+Wₜ; Yₜ; Pₜ
+Tonnes
+Clean stock, recoverable equivalent and
+outstanding commitments
+r; Hₜ; Nₜ
+t; t; dispatched batches
+Reserve, cumulative settled losses and
+cumulative dispatches
+K; k_mod;
+n_mod
+t/day; t/day; modules
+Usable processing capacity and installed
+module count
+C; N_fresh;
+N_raw
+t; compartments; compartments
+Separate storage capacity and counts
+R_cap; R_proc
+Days per period
+Collection-loss and processing-outage
+supports
+B(x;c); T_hab;
+E_proxy
+USD; days; kg proxy
+Budget, habitation bound and operating
+proxy
+D_hab; ε
+days; kg proxy
+Agency deadline and environmental
+screening cap
+Note. Symbols local to a displayed formula are defined in its preceding text. Derived module,
+attempt and reserve counts are not free optimization variables. Water Hₜ and Pₜ are not
+construction H and rolling period P.
+Table 11. Additional design and service inputs
+Design input
+Value
+Identity
+Tug / lander dry-to-cargo ratios
+0.2 / 0.2
+Conceptual mission scenario
+
+PAGE 33
+Lunar Colony Construction and Water Supply
+32
+Design input
+Value
+Identity
+Specific impulses
+900 / 450 s
+Performance scenarios; Houts
+et al. (2019) gives 900 s
+concept context
+E hull activation; climber transit
+2; 30 days
+Declared service allowances
+Direct delivery; fault jitter
+30; 19 days
+Declared transport allowances
+Total propellant storage loss
+0 ideal; 0.05 fault
+Whole-storage-interval
+scenario
+Module recovered output; dry
+mass
+25 t/day; 20 t
+Equipment scenario
+Module rated power
+100 kW
+Equipment scenario
+Compartment capacity; dry mass
+1,000 t; 10 t
+Isolated storage scenario
+Common / extra capture / extra
+process outage
+7 / 3 / 3 days
+Rolling fault scenario
+Module unavailability; tank
+incident
+1; 1 per period
+Fault-mode scenario
+Power unit; dry mass
+40 kW; 6 t
+Continuous-net-power design
+scenario
+Packing usable-water ratio
+103.618/125 =
+0.828944
+Team scenario, not problem-
+given water content
+
+PAGE 34
+Lunar Colony Construction and Water Supply
+33
+Design input
+Value
+Identity
+Warehouse package size
+50,000 t per harbour
+Capacity design increment;
+ready service assumed
+Note. These ratings do not represent certified future products. Actual installed quantities and
+procurement upper counts are kept distinct.
+
+PAGE 35
+Lunar Colony Construction and Water Supply
+34
+Appendix C Cost and emissions coefficients
+All coefficients below are declared constant-technology scenarios. They give reproducible
+comparisons of the listed resource ledger, rather than forecasts or calibrated confidence
+bounds. Costs are in USD; a tonne is converted to 1,000 kg before a per-kg coefficient is
+applied. The pre-existing elevator’s construction capital is outside this incremental
+comparison, while continued upkeep is charged. Warehouse and receiving prices reserve
+ready services and do not close their providers’ deployment mass and time.
+Table 12. Cost coefficients and fixed-plan coefficient-box endpoints
+Ledger coefficient
+Unit
+Central
+Lower
+Upper
+Earth electricity
+USD/kWh
+0.0813
+0.04
+0.2
+Non-energy lift handling
+USD/kg
+100
+20
+500
+E propellant procurement
+USD/kg
+10
+2
+100
+R complete flight services
+USD/attempt
+117,000,00
+0
+58,500,000
+585,000,00
+0
+E hull manufacture
+USD/hull
+500,000,00
+0
+100,000,00
+0
+2,000,000,
+000
+E flight overhaul
+USD/attempt
+2,000,000
+200,000
+20,000,000
+Water module manufacture
+USD/module
+20,000,000 2,000,000
+200,000,00
+0
+Tank manufacture
+USD/compartment
+1,000,000
+100,000
+10,000,000
+Lunar operating electricity
+USD/kWh
+1
+0.2
+10
+Lunar power capacity
+USD/kW
+20,000
+2,000
+200,000
+Apex storage capacity
+USD/t
+10,000
+1,000
+100,000
+
+PAGE 36
+Lunar Colony Construction and Water Supply
+35
+Ledger coefficient
+Unit
+Central
+Lower
+Upper
+Receiving slot capacity
+USD/slot
+200,000,00
+0
+20,000,000
+2,000,000,
+000
+Harbour upkeep
+USD/harbour-year
+1,000,000,
+000
+100,000,00
+0
+10,000,000
+,000
+R site upkeep
+USD/site-year
+50,000,000 5,000,000
+500,000,00
+0
+E hull upkeep
+USD/hull-year
+2,000,000
+200,000
+20,000,000
+Storage upkeep
+USD/t-year
+100
+10
+1,000
+Receiving slot upkeep
+USD/slot-year
+2,000,000
+200,000
+20,000,000
+Note. Flight services include flight-specific vehicle and propellant costs but exclude
+separately charged standing-facility upkeep. Lunar electricity excludes the separately charged
+installed power-capacity fee. Procurement, overhaul and renewal quantities use their own
+declared exposure bases.
+Table 13. Operating-emissions proxy coefficients
+Proxy coefficient
+Unit
+Central
+Lower
+Upper
+Earth-grid electricity
+kg/kWh
+0.36741
+0.02
+0.8
+R direct-launch proxy
+kg/attempt
+1.1613e+06
+580,650
+3.4839e+06
+R upstream proxy
+kg/attempt
+300,000
+100,000
+5e+06
+E propellant-production
+proxy
+kg/kg
+10
+0.1
+30
+
+PAGE 37
+Lunar Colony Construction and Water Supply
+36
+Proxy coefficient
+Unit
+Central
+Lower
+Upper
+Lunar energy upstream
+proxy
+kg/kWh
+0.1
+0.001
+10
+Note. The central Earth-grid value is 0.3674098197 kg/kWh before display rounding. Low-
+and high-carbon scenarios replace this coefficient only, with 0.02 and 0.8. Other coefficients
+remain at their central values.
+The rocket-favoured coefficient case uses USD 58.5 million per R flight, USD 500/kg non-
+energy lift handling, USD 2 billion per E hull and USD 100/kg E propellant. The elevator-
+favoured case uses USD 585 million, USD 20/kg, USD 100 million and USD 2/kg
+respectively. These explicitly named alternatives revalue the same resource records. A
+lower/upper coefficient box gives algebraic extrema for a fixed nonnegative vector; it does
+not bound unlisted real costs or carry a probability coverage level.
+
+PAGE 38
+Lunar Colony Construction and Water Supply
+37
+Appendix D Reproducibility and validation scope
+The common numerical batch is identified by completion time 2026-11-
+29T21:08:47.090059+08:00. It uses Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and
+Matplotlib 3.10.8. The default conceptual mission and fault case are used for main selections.
+All five numerical stages, the separate share check, exports, figures and supplemental screens
+belong to this batch. The literal date label embedded in older schema metadata is not used as
+its execution date.
+The supplied reproduction entry is run_v9.py. It executes physics, water, joint-policy,
+sensitivity and supplied checking stages in order. Separate entries share_lp_check_v9.py,
+programming_handoff.py and plot_handoff.py produce the share check, result table and
+figures. fault_attribution_v9.py produces the fixed/reselected fault comparisons;
+joint_screening_v9.py produces the common-deadline/cap screens, including the
+low_carbon_grid and high_carbon_grid cases. Each procedure writes outputs beside its
+copied source, so reproduction requires a separate working copy.
+Primary outputs are joint_v9.json and its lossless phase registry, water_v9.json,
+physics_v9.json, sensitivity_v9.json and run_record.json. The result export has 117 records;
+supplemental tables have 16 fault records, 63 default joint screens, two custom screens and
+one record in each grid variant. Hashes identify the exact batch rather than a globally stable
+policy identifier.
+Primary joint-output SHA-256:
+1623a6a2955e85feb824dc3e2a293788391bc94b0f21842c96fc05bcea0694c2.
+Construction-source SHA-256:
+410e75baf3b707c1bdc9ee987ea481193aa261e8a3855d8f68e56f3b1327dd3e.
+Water-source SHA-256:
+f8d99cdff9ae55e77e508190b069502929907e6e570e6ed0929f167e6bae22a2.
+
+PAGE 39
+Lunar Colony Construction and Water Supply
+38
+The supplied verification reconstructs 41 construction certificates, 20 ideal-to-fault
+comparisons and 625 small FIFO calendar cases. Water checks include 192 generated 365-
+day paths; additional supplied small-calendar routines test loss/backlog and receiver bounds.
+Their model-internal independence of arithmetic is distinct from authorship independence or
+empirical validation. The report-specific standard-library check independently recomputes
+water balances, equipment sizing, timing, fixed-share differences, 68,640 budget scores and
+68,640 proxy scores; its 27 checks pass. Maximum relative dot-product tolerances are 10⁻¹²,
+with separate unit conversions applied before comparison.
+The separate share LP minimizes z subject to z ≥ a_E s + b_E, z ≥ a_R(1 − s) + b_R and 0 ≤ s
+≤ 1. Parameters are the same affine time certificates before final integer rounding. Ideal and
+fault solutions agree with their analytic balancing shares under the declared numerical
+tolerance. This confirms that two-line subproblem only; actual complete-policy selection still
+uses the integer certificates and finite enumeration.
+Figure 5. Declared disruption inputs for Q2
+Note. This is an input illustration of rolling-period allowances, not estimated failure
+probabilities or an output validation. Full fault and cargo-loss meanings remain in Sections
+3.2–3.3.
+
+PAGE 40
+Lunar Colony Construction and Water Supply
+39
+Six reproduced export tables agree numerically with the supplied handoff tables, with no
+changed numeric cells in this execution. The comparison permits 10⁻⁶ absolute or 10⁻⁹
+relative numerical error to accommodate floating-point output, but makes no byte-level or
+cross-platform identity guarantee for all JSON records. The formulas, fixed-policy
+comparisons, same-constraint screen and catalogue restrictions define the scope of the
+reported agreement.

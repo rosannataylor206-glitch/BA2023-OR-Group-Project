@@ -1,0 +1,12 @@
+{
+  "report": "MCM_B_v9_建模修订与独立验证说明.docx",
+  "actual_pages": 20,
+  "native_equations": 20,
+  "all_pages_visually_inspected": true,
+  "changed_pages_rechecked": [
+    9,
+    11
+  ],
+  "render_and_formula_table_chart_review_passed": true,
+  "report_sha256": "d7cabb14f22e3914a36d043a0a4280a13ebe5a85c57902e79f742dfcae543b1a"
+}

@@ -1,0 +1,311 @@
+{
+  "pdf_sha256": "c5db27c1c26389791459d7ea02059c48b39e89244e931bf051ce0f0ea1b9fc47",
+  "page_count": 38,
+  "encrypted": false,
+  "pages": [
+    {
+      "page": 1,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 167,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 2,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1738,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 3,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 2048,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 4,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1643,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 5,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1489,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 6,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1905,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 7,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1759,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 8,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1934,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 9,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1769,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 10,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1908,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 11,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1995,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 12,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1499,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 13,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1669,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 14,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1138,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 15,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1656,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 16,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1260,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 17,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1776,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 18,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1304,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 19,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1163,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 20,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1552,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 21,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1547,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 22,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1654,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 23,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 2003,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 24,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 2040,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 25,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 505,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 26,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1588,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 27,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1170,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 28,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1899,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 29,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1746,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 30,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1680,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 31,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1074,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 32,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1140,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 33,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1256,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 34,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1229,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 35,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1412,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 36,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1784,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 37,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 1308,
+      "outside_text_candidates": []
+    },
+    {
+      "page": 38,
+      "width_pt": 595.3200073242188,
+      "height_pt": 841.9199829101562,
+      "text_chars": 700,
+      "outside_text_candidates": []
+    }
+  ],
+  "fonts": [
+    {
+      "name": "BCDEEE+TimesNewRomanPSMT",
+      "format": "ttf",
+      "embedded_bytes": 123152
+    },
+    {
+      "name": "BCDFEE+TimesNewRomanPS-BoldMT",
+      "format": "ttf",
+      "embedded_bytes": 90024
+    },
+    {
+      "name": "BCDGEE+TimesNewRomanPS-ItalicMT",
+      "format": "ttf",
+      "embedded_bytes": 80592
+    },
+    {
+      "name": "BCDHEE+Cambria",
+      "format": "ttf",
+      "embedded_bytes": 81056
+    },
+    {
+      "name": "BCDIEE+TimesNewRomanPSMT",
+      "format": "ttf",
+      "embedded_bytes": 123152
+    },
+    {
+      "name": "BCDJEE+CambriaMath",
+      "format": "ttf",
+      "embedded_bytes": 146012
+    },
+    {
+      "name": "BCDKEE+CambriaMath",
+      "format": "ttf",
+      "embedded_bytes": 146012
+    }
+  ],
+  "scope": "PDF parse/text/geometry/font diagnostics only; empty text and box candidates require human interpretation; no submission-ready verdict"
+}

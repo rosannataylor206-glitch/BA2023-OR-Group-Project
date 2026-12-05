@@ -1,0 +1,366 @@
+P000 [] Group Project ：
+P001 [] Optimizing Agricultural Crop Allocation: 
+P002 [] A Stochastic and Equilibrium Approach to Profit 
+P003 [] Maximization 
+P004 [] Course: Operations Research (1001) 
+P005 [] Tutor: Dr. Peimin CHEN 
+P006 [] Group 1 
+P007 [] Group Member: 
+P008 [] December 15, 2025
+P009 [182] Contents
+P010 [183] 1Introduction4
+P011 [183] 2Problem Restatement5
+P012 [184] 2.1Question15
+P013 [184] 2.2Question25
+P014 [184] 2.3Question35
+P015 [184] 2.4Question46
+P016 [184] 2.5Question5 .6
+P017 [183] 3Data Description6
+P018 [183] 4Problem Structuring8
+P019 [184] 4.1Fundamental Assumptions and System Boundaries9
+P020 [184] 4.2Symbol Definitions and Model Components11
+P021 [183] 5Data Processing and Transformation14
+P022 [183] 6Optimization Model Formulation15
+P023 [184] 6.1Physical Mission and Mass Interface15
+P024 [184] 6.2Construction Logistics Model16
+P025 [184] 6.3Fault-Supported Construction Extension18
+P026 [183] 7Construction Transportation and Solution19
+P027 [184] 7.1Ideal-Condition Results19
+P028 [184] 7.2Fault-Supported Results20
+P029 [184] 7.3Route Comparison and Interpretation22
+P030 [183] 5Optimization Model Formulation23
+P031 [184] 5.4Water Supply and Recovery Model23
+P032 [184] 5.5Joint Cost-Time-Environment Policy Model24
+P033 [183] 7Water Supply and Solution25
+P034 [184] 7.1Water Demand and Recycling25
+P035 [184] 7.2Candidate Supply Policies25
+P036 [184] 7.3Initial Water and Infrastructure Requirement27
+P037 [183] 8Integrated Decision Results28
+P038 [184] 8.1Representative Policies and Cost-Time Trade-off28
+P039 [184] 8.2Environment and Sensitivity29
+P040 [184] 8.3Action Recommendations under Time, Budget, Water-Security, and Environmental Constraints31
+P041 [183] 9Discussion33
+P042 [184] 9.1Main Findings33
+P043 [184] 9.2Limitations34
+P044 [185] 9.2.1Physical34
+P045 [185] 9.2.2Infrastructure and Reliability35
+P046 [185] 9.2.3Economic35
+P047 [185] 9.2.4Environmental35
+P048 [183] References37
+P049 [3] 1 Introduction
+P050 [34] This study addresses the challenge of optimizing the construction and supply program of a permanent lunar base under a specified transport-capacity baseline. The Moon Colony Management Agency plans to transport approximately 100 million metric tons of construction materials to build a colony for 100,000 people, with construction beginning in 2050 after the space-elevator system becomes available (COMAP, 2026). Our model also includes critical equipment (water-treatment modules, tanks, and power modules) and prepositioned water, combined with recycling and resupply, to support one year of crewed operations. Constraints in this study include launch-calendar interruptions and cargo losses, water recycling requirements, emissions budgets, and habitation deadlines.We use discrete constrained optimization over a finite strategy catalogue to plan construction and first-year water supply. First, transport resource allocation determines route shares and conservative delivery-time bounds. Next, inventory control establishes sufficient water reserves and resupply requirements for alternative recycling architectures. We then calculate each strategy’s conservative budget and emissions proxy. Finally, enumeration and the ε-constraint method identify minimum-budget strategies under specified habitation deadlines and emissions caps, while Pareto-frontier analysis reveals the trade-offs among budget, guaranteed habitation time, and emissions.Intro理解图:见下 后续正文会删2 Problem Restatement
+P051 [] 2.1 Question1Compare the cost and delivery time of transporting 100 million metric tons of construction materials using elevator-assisted transport, direct rockets, and a combination of both.
+P052 [] 2.2 Question2Assess how transport disruptions and failures affect the proposed solutions.
+P053 [] 2.3 Question3Determine the water requirements for 100,000 residents during the first year of habitation and the additional delivery cost and time.
+P054 [] 2.4 Question4Evaluate the Earth’s environmental impacts under different transport scenarios and adjust the model to reduce them.
+P055 [] 2.5 Question5Prepare a one-page letter recommending a construction and supply strategy to the MCM Agency.
+P056 [173] 3 Data Description
+P057 [173] The inputs combine problem-given quantities, published physical constants, and engineering scenarios. The model outputs records of optional strategies and their calculated time bounds, budgets, and emissions proxies. There is no supplied dataset of future operating observations, so generated fault calendars are used for mathematical and program verification rather than to estimate real failure probabilities. Table 1 lists the principal inputs used in construction, water supply and policy evaluation.
+P058 [] Table 1. Main model inputs and their use
+TABLE 0
+Quantity | Value and unit | Role in the model | Used in | Basis
+Construction material demand | 100,000,000 t | Defines the required general-material delivery. | 6.2 | Problem-given (COMAP, 2026).
+Colony population | 100,000 people | Sets the population served by water planning. | 6.4; 8.1 | Problem-given (COMAP, 2026).
+Construction start year | 2050 | Defines the reference start of construction. | 1 | Problem-given (COMAP, 2026).
+Galactic Harbours | 3 | Sets the number of parallel elevator sources. | 6.2 | Problem-given (COMAP, 2026).
+Gross lift per harbour | 179,000 t/year | Limits total lifted cargo, propellant and new hardware. | 6.2; 6.4 | Problem input adopted per harbour in the baseline (COMAP, 2026).
+Selected launch sites | 10 sites | Sets the number of ground-launch sources. | 6.2 | All ten problem-listed sites selected for the baseline (COMAP, 2026).
+Direct-rocket payload | 125 t/launch | Converts allocated cargo into full transport batches. | 6.2; 6.4 | Selected within the problem range of 100–150 t (COMAP, 2026).
+Nominal launch opportunities | 250/site/year | Defines baseline ground-launch availability. | 6.2; 6.4 | Study calendar scenario.
+Elevator-assisted payload | 500 t/mission | Defines the construction shipment batch size. | 6.2 | Engineering service scenario.
+Elevator-assisted dispatch interval | 2 days/harbour | Limits construction dispatch frequency. | 6.2 | Engineering service scenario.
+Logistics calendar | 365 days/year | Converts logistics days to reporting years. | 5–9 | Reporting and modelling convention.
+Tug; lander specific impulse | 900 s; 450 s | Determines propulsion mass requirements. | 6.1 | Declared performance scenarios; tug concept background: Houts et al. (2019).
+Disruption and loss budgets | Scenario-dependent | Bounds service interruptions, cargo losses and hull losses. | 6.3; 6.4 | Declared fault-support scenarios.
+Gross service-water demand | 1,154.4 t/day | Sets daily domestic and medical water demand. | 6.4; 8.1 | Planning assumption: 962 t/day plus a 20% design margin.
+Water-service horizon | 365 days | Defines the first-year supply period. | 6.4; 8.1 | One-year task requirement; 365-day modelling convention.
+Water-supply designs | Full pre-stocking; 94% or 98% recycling | Determines normal water losses and replenishment needs. | 6.4; 8.2 | Declared candidate designs.
+Water-treatment module | 25 t/day; 20 t dry mass; 100 kW | Sets recovered-water throughput, transport mass and power demand. | 6.4; 8.3 | Engineering equipment scenario.
+Storage compartment | 1,000 t capacity; 10 t dry mass | Sizes water storage and its transport load. | 6.4; 8.3 | Engineering equipment scenario.
+Cost coefficients | Scenario-dependent; units vary by cost item | Convert resource requirements into scenario budgets. | 6.5; 9.1 | Study coefficient scenarios; historical benchmarks where available.
+Emissions coefficients | Scenario-dependent; units vary by proxy item | Convert resource use into the operating-emissions proxy. | 6.5; 9.2 | Study proxy-coefficient scenarios; historical benchmarks where available.
+P059 [173] Note： a. Gross lift includes cargo, propellant, and the dry mass of newly deployed spacecraft. It therefore differs from net construction cargo. b. The 250 nominal launch opportunities per site per year constitute a modelling scenario, not observed operating data.
+P060 [173] Table 1 summarises the main inputs, their roles, and the sections in which they are used. Detailed variable definitions are provided in Section 4.2 and the relevant model sections.
+P061 [34] Additional inputs include physical constants and propulsion assumptions. The Earth and Moon gravitational parameters used by the physical calculation are 398600.435507 and 4902.800118 km³/s², respectively; the adopted sidereal day is 86164.09054 seconds. These entries agree with the JPL astrodynamic parameter table (Jet Propulsion Laboratory [JPL], n.d.). The official abstract for a NASA concept presentation describes an initial nuclear-thermal propulsion concept with a maximum specific impulse of 900 seconds (Houts et al., 2019). This provides context for the tug scenario rather than validation of the project vehicle. Model results are organised by question, scenario, and strategy, with each metric labelled by its value, unit, and source for comparison and traceability. Checks for missing entries and duplicate records verify export integrity, while the underlying assumptions require separate justification.4 Problem StructuringThe system is organised into five interconnected analytical modules. Physical transport establishes the mass and timing requirements of each route. Construction logistics uses these requirements to assess route allocations and derive delivery-time bounds. Failure support specifies the disruption and loss budgets applied to construction and water supply. One-year water operation determines the equipment, reserves and resupply required for the first year of habitation. Finally, joint policy evaluation combines the resulting resource requirements and time bounds to compare candidate strategies by budget, habitation time and emissions proxy.|Figure 1. Analytical modules and information flow.The arrows represent information dependencies. Under the prescribed delivery sequence, general construction is followed by equipment and water preparation before habitation begins, with disruption budgets applied throughout the relevant stages.4.1 Fundamental Assumptions and System BoundariesThe optimization framework is built upon the following core assumptions and system boundaries:   1. Physical Assumptions  The physical model assumes circular, coplanar Earth–Moon motion, geocentric two-body         dynamics, instantaneous impulses and a zero-sphere-of-influence approximation. These  assumptions define the conditions under which mass requirements and transport times are  calculated.  2. Logistics and Service Assumptions The baseline fixes harbour numbers, lift capacities and nominal launch calendars. Missions follow specified payload limits, dispatch intervals and receiving conditions. Warehouse and lunar receiving services are assumed available before the first cargo arrives, with capacities determined by the model. Facility deployment mass and time are excluded from the transport ledger.  3. Failure Assumptions The model sets maximum downtime days and loss counts within any consecutive 365 days. Different failures may occur simultaneously or be correlated. We compare delivery times and resource requirements with and without failures under the same nominal transport capacity. These limits are used to assess failure impacts and do not represent actual failure probabilities. 4. Water AssumptionsWater planning covers domestic and medical demand during the first 365 days of habitation, excluding agricultural, industrial and additional cooling needs. The model compares full prepositioning with a combination of initial reserves, recycling and operational resupply. Recycling scenarios use specified treatment capacities and recovery rates, with limits on treatment downtime, resupply interruptions and cargo losses to determine sufficient reserves. For storage, effective compartment isolation and no cross-compartment contamination are assumed, limiting each storage-failure loss to the affected compartment. Water-quantity guarantees depend on these conditions being satisfied. 5. Cost and Environment assumptionsThe model uses a common resource ledger and specified unit prices and emissions coefficients to calculate conservative budgets and emissions proxies for each strategy. Unit prices remain fixed within each scenario, costs are undiscounted, and allocated replacement shipments and reserve resources are included. Budgets, emissions proxies and time bounds are used jointly to compare candidate strategies. Results apply to the declared scenarios and listed items; the emissions proxy does not represent complete lifecycle environmental impacts.
+P062 [173] 4.1部分理解图:见下后续正文会删
+P063 [4] 4.2 Symbol Definitions and Model Components
+P064 [] Table 2. Notation used in this part(均已经我认证 实际存在or对于后续内容有意义）
+TABLE 1
+Role | Symbol / field | Meaning and unit
+Indices | E, R；i | E: Elevator-assisted transportR: Direct ground-to-orbit rocket i:  service-stage index
+Decision | s (elevator_share) | Construction cargo share assigned to E, selected from a finite catalogue within [0,1]. The R share is (1-s). Dimensionless.
+Parameters | M; Q; P | Total construction cargo demand (t). Payload per mission for the corresponding route (t). Rolling-budget period (days).
+Mass interface(运送一吨净货，飞行器及推进剂带来的质量要求是多少？) | β; χ; λ | Apex departure wet mass/net cargo. Returning dry mass/net cargo. Upper bound on propellant loss over the entire storage period. Recurring lift mass/net cargo, excluding initial dry-fleet deployment. All dimensionless.
+Service parameters(在规定运输和故障条件下，各环节能保证多快、需要预留多少时间？) | R_j, T_j; r, T_path | Stage service-curve rate (t/day) and latency (days). Regulated per-source rate (t/day) and cumulative path latency (days).
+Fault parameters（模型要求方案应对多少停运和损失？） | B; j; h | Upper bounds on closure days, cargo-loss events and permanent E hull-loss events, respectively, per specified source or stage and rolling period.
+Auxiliary outputs（选定路线份额和输入后，程序进一步算出了什么？） | m | Allocated cargo target per physical source, calculated from the route allocation (t).
+Auxiliary outputs（选定路线份额和输入后，程序进一步算出了什么？） | H | Sufficient delivery horizon for the allocated per-source cargo target (days).
+Auxiliary outputs（选定路线份额和输入后，程序进一步算出了什么？） |  N; S(H) | Allocated full mission attempts per source (count). Prepositioned spare hulls per E harbour for horizon (count).
+P065 [34] Note. The stage index i is distinct from the cargo-loss allowance j. The service curve βi（t） is distinct from the mass multiplier β. The allocated cargo target m is measured in tonnes, whereas the delivery horizon H is measured in days. Allocated attempts N may include missions that are not ultimately dispatched.
+P066 [34] The construction share is selected from a finite candidate set. Shipment attempts and spare-hull requirements are then calculated using the certificate procedure. Construction-time comparisons identify the smallest certified delivery-time bound within this set, without claiming optimality over all possible schedules.
+P067 [3] 5 Data Processing and Transformation
+P068 [173] The calculation uses metric tons and days for logistics and km/s for orbital velocities. Specific impulse is in seconds, so standard gravity is expressed in km/s² in the rocket mass-ratio calculation. Annual logistics quantities use 365 days, whereas the physical rotation constant uses the sidereal day. These are different conventions for different purposes; the JPL Julian year of 365.25 days is not substituted into the supplied logistics outputs (JPL, n.d.).
+P069 [173] The physical module evaluates a finite release-speed catalogue and passes its selected mass ratios and independently bounded time components to construction. The construction module rounds shipment and fleet quantities to complete units and evaluates ideal and fault modes. The exporter then selects named metrics and writes their values, units and source fields. No missing-value imputation, statistical normalization or estimation of a failure distribution is claimed.
+P070 [173] For numerical traceability, this report uses the accessible modelling-package JSON as the primary saved construction output. For the declared default mission, the six ideal/fault route delivery values, elevator shares and central construction budgets agree with the programming CSV. Policy identifiers differ across packages; mode, route and share identify the corresponding summary entries for this numerical comparison, rather than establishing identity from their hashes. The programming package does not include its rerun-specific joint JSON, so this agreement does not reconstruct that export’s complete run and phase history.
+P071 [173] Differences and percentage changes are calculated from unrounded values. A percentage increase uses the corresponding ideal value as the denominator, and day-to-year conversion divides by 365. The displayed tables round years and percentages to two decimals. Their calculations preserve the original inputs and distinguish fixed-share comparisons from separately selected catalogue results.
+P072 [173] The supplied verification output reports 41 independently reconstructed construction certificates, 20 ideal-to-fault monotonic comparisons and 625 small physical queue-calendar cases. These are saved technical checks of specified arithmetic and service supports, not empirical validation of lunar operations. The handoff’s formal human-confirmation field remains pending; this report does not convert technical PASS into a completed human confirmation.
+P073 [3] 6 Optimization Model Formulation
+P074 [4] 6.1 Physical Mission and Mass Interface
+P075 [173] The E route requires a mission-level mass account because one ton of delivered material occupies more than one ton of gross lift. The model separates an orbital tug from a chemical lander and carries the return propellant from the apex. Using the ideal rocket-equation relationship between impulse and mass ratio (NASA Glenn Research Center, n.d.), the source defines separate tug and lander ratios in Equation (1).
+P076 [] AT=expΔvT/g0IT, AL=expΔvL/g0IL  (1)
+P077 [173] In Equation (1), Δv_T and Δv_L are the tug and lander velocity increments in km/s, I_T and I_L are their specific impulses in seconds, and g_0 is standard gravity in km/s². A_T and A_L are outbound mass ratios; B_T and B_L are the corresponding return ratios under the assumed symmetric velocity increments and specific impulses. The dry-to-cargo ratios are χ_T and χ_L. Backward accounting from the unloaded return structures gives Equation (2), where M_L is the lander wet mass at lunar-orbit separation per unit of net cargo and β is the wet departure mass per unit of net cargo.
+P078 [] ML=AL1+χLBL, β=ATML+χT+χT+χLBT−1  (2)
+P079 [173] Returned dry structures are reused rather than lifted for every delivery. Equation (3) therefore defines the recurring new-lift coefficient g and total returning dry ratio χ. The loss fraction λ applies to propellant over its stated storage interval, not to cargo, structure, or a daily evaporation rate compounded over centuries. New dry hardware and replacement hulls are charged separately.
+P080 [] g=1+β−χ−1/1−λ, χ=χT+χL  (3)
+P081 [173] The selected nominal free-release record gives β = 5.198019, χ = 0.400000 and touchdown mass/net cargo = 1.316544. With no additional storage loss, recurring lift is 4.798019 t per delivered ton. The separately bounded outbound, return-tail and composable cycle interfaces are 5, 15 and 20 days. The return tail is bounded directly; subtracting two independently rounded time bounds would not provide a valid replacement.
+P082 [173] This interface explains why nominal gross lift cannot be read as net material throughput. The selected free-release endpoint has the lowest β among the 21 nominal speed points, but this is a finite-family comparison. It neither establishes a globally optimal trajectory nor certifies the stated propulsion, structure and operational allowances.
+P083 [4] 6.2 Construction Logistics Model
+P084 [173] For a selected construction share, the general demand is divided between E and R and balanced across the physical sources within each route. Both routes start in parallel. Each source is a sequence of regulated lifting, dispatch, transit and receiving services. Equation (4) represents its rate-latency interface: the path rate is the minimum stage rate and the path delay is the sum of stage delays. The concatenation principle is standard deterministic network calculus (Le Boudec & Thiran, 2001, Section 1.4.3); its transport parameters and packet deductions are specific to this project.
+P085 [] βjt=Rjt−Tj+, Rpath=minjRj, Tpath=j​Tj  (4)（后续会改成i）
+P086 [] Table 3. Construction constraints and operational meaning
+TABLE 2
+Constraint | Implementation and meaning
+Capacity and dispatch | Each harbour respects gross lift and two-day dispatch spacing; each ground site uses a balanced 250-flight/year scenario with at least floor(250n/365) nominal opportunities in every n-day interval before fault deductions.
+Material accounting | Full attempts, successful delivered cargo and bounded destroyed cargo are recorded separately.
+Fleet reuse | A rotation slot cannot be reused before receiving, return and any activation allowance.
+Storage and receiving | Separate apex storage and full-flight touchdown/receiving ratings are checked; no free stock transfer between harbours.
+Cutoff and handoff | Dispatch ceases at the campaign cutoff; residual stock is quarantined, and the next campaign waits for its own readiness condition.
+P087 [] Source: construction_v9.py and construction_v9.md, Sections 1–5.
+P088 [173] Shipment and spare quantities are integers. The certificate deducts four payloads per physical source for packetization boundaries and charges complete allocated attempts, including bounded destroyed or held residual cargo. Storage is sized separately at each harbour. Full-flight touchdown and receiving requirements are checked against reserved capacity; a mean-flow test alone would not check a simultaneous arrival burst.
+P089 [173] The procedure is implemented in Python as finite policy evaluation. For each operating mode, the share catalogue contains the 21 five-percentage-point grid values and a rounded balancing share from the route certificate lines. The saved construction-only baselines are compared within that set. There is no reported unrestricted MILP optimum, solver optimality gap or statistical significance test for these results.
+P090 [4] 6.3 Fault-Supported Construction Extension
+P091 [173] The fault support bounds events over every translated n-day interval, including partial windows; P = 365 days is the rolling-budget period. Default allowances are 30 lift-closure days per harbour, 60 E dispatch-closure days, 60 ground-site closure days, seven receiving-outage days, one cargo-loss batch per E harbour and per R site, and one permanently lost E hull per harbour. Equation (5) gives the rolling closed-date envelope. These allowances are engineering scenarios and allow dependence between events.
+P092 [] bBn=B⌊n/P⌋+minB,n mod P  (5)
+P093 [173] A closed date removes service opportunity; cargo destruction instead removes delivered mass while still consuming an attempt. Permanent hull loss also requires replacement structure and predeployed spares. Equation (6) bounds the finite-horizon spare requirement. Base rotation slots include receiving, return and activation time; a lost hull is not replaced instantaneously without mass or storage cost.
+P094 [] SH=⌈hH/P+h⌉, bhH≤hH/P+h≤SH  (6)
+P095 [173] Integer loss and spare counts have upward steps, so a naive monotone search over the exact expression would be unsafe. The source first constructs the affine delivered-mass lower bound in Equation (7). Here r is the regulated per-source rate, Q is full payload, j is the cargo-loss allowance, and a_0 and a_1 describe the deployment-time envelope.
+P096 [] LH=r1−a1H−a0−Tpath−1−4Q−QjH/P+j  (7)
+P097 [173] Writing that affine expression as vH − k, v is the net guaranteed slope in t/day and k is the mass offset in t. For positive v, Equation (8) gives a sufficient integer horizon for the source’s allocated cargo m in t. A nonpositive v means that this affine construction does not certify sustained delivery; it does not prove every possible schedule infeasible. The implementation reconstructs integer deployment, source duration, full attempts, cargo losses and spare coverage and checks the resulting guarantee against the target. This is a sufficient certificate for the stated policy, not the shortest completion time over all schedules.
+P098 [] H = ceil((m + k) / v)  (8)
+P099 [173] Construction delivery uses the larger of the two parallel route-completion bounds. Readiness for a later campaign additionally includes the documented settlement and return wait. Actual departures stop at the cutoff, residual cargo remains quarantined and no unearned stock credit enters water preparation. These rules prevent a delivery bound from being silently relabelled as habitation time.
+P100 [4] 6.4 Water Supply and Recovery Model
+P101 [178] To model the 365-day domestic and medical water service, we use the transport and fault calendars defined in Sections 5.2–5.3. Let G be gross daily service-water demand (t/day) and η the effective recycling rate. Unlike gross use, the normal net depletion D (t/day) excludes water recovered within the system:
+P102 [179] D = (1 − η)G.                                                                    (5.4.1)
+P103 [178] On day t, Wₜ denotes usable clean water, Yₜ the recoverable clean-water equivalent of wastewater, and Pₜ unsettled replenishment commitments (all in tonnes). For initial reserve r, usable water per dispatched batch Q, cumulative dispatches Nₜ, and cumulative realized losses Hₜ, the water-accounting identity is:
+P104 [179] Wₜ + Yₜ + Pₜ = r − Hₜ + QNₜ.                                        (5.4.2)
+P105 [178] Recovery moves water from Yₜ to Wₜ without creating it; Pₜ cannot be consumed before arrival. The safety requirement therefore concerns nonnegative usable Wₜ at every daily settlement, not merely the aggregate inventory position.
+P106 [178] In each independently protected zone z, integer processing capacity includes s unavailable/spare modules and Rproc permitted processing-outage days per P₀-day window. With module capacity kmod (t/day), the v9 sizing rule is:
+P107 [179] nmod,z = s + ⌈ηG_zP₀ / [kmod(P₀ − Rproc)]⌉;     K_z = (nmod,z − s)kmod.      (5.4.3)
+P108 [178] Separate fresh- and raw-water tanks are then reserved against Jtank isolated compartment-loss events. For compartment capacity C (t), their certified design capacities obey:
+P109 [179] C(Nfresh,z − Jtank) ≥ r_z + G_z;    C(Nraw,z − Jtank) ≥ G_z(Rproc + 1).  (5.4.4)
+P110 [178] A complete replenishment batch is ordered only on an eligible dispatch date after the observed inventory position falls to r − Q or below. Route-dependent delays, site outages, batch losses and receiver closures enter the declared fault-support set. The resulting processing, tank and water-reserve requirements feed the joint policy in Section 5.5; quantitative policy comparisons follow in Section 7.
+P111 [4] 6.5 Joint Cost-Time-Environment Policy Model
+P112 [178] A complete policy x must connect ordinary construction, late delivery of water-system and power equipment, initial usable-water prepositioning, operational transport resources, and the 365-day service period. Construction E/R allocation, prepositioning route, and operational water route are selected separately; the water hardware is incremental to the original 100 million tonnes of construction material.
+P113 [178] Each candidate yields a nonnegative resource-feature vector f(x), including launch attempts, gross elevator lift, propellant, manufactured hardware, energy, fleet resources and reserved external services. Under a stated constant-technology unit-cost scenario c, its undiscounted conservative commitment budget is:
+P114 [179] B(x; c) = Σⱼ cⱼ fⱼ(x).                                                       (5.5.1)
+P115 [178] We evaluate each candidate’s sufficient habitation-time upper bound T_hab(x) alongside B(x; c). Central and alternative price scenarios alter coefficients, rather than retroactively changing the physical policy. The cost–time frontier retains only policies not jointly dominated in both metrics by another saved candidate.
+P116 [178] For environmental screening, Eproxy(x) combines stated operational proxies for terrestrial electricity, ground rocket activity, transfer-propellant production and lunar energy. Given proxy budget ε (kg CO₂-equivalent proxy), the finite-catalogue selection is:
+P117 [179] minₓ∈𝒞 B(x; c)     subject to     Eproxy(x) ≤ ε.                           (5.5.2)
+P118 [178] Thus Section 8 compares coherent policies on budget, sufficient completion time and selected emissions proxies. The results apply to the declared candidate catalogue and fault supports; they are neither unrestricted global optima nor a complete life-cycle environmental assessment.
+P119 [173] 
+P120 [3] 7 Construction Transportation and Solution
+P121 [173] Delivery time is measured from the start of the general-material campaign to the saved construction-completion certificate for the required material. It excludes the additional readiness and habitation stages described in Section 3. All results below retain the declared three-harbour and ten-site capacity scenario and use a 365-day reporting year.
+P122 [4] 7.1 Ideal-Condition Results
+P123 [] Table 4. Sufficient construction delivery upper bounds by route category
+TABLE 3
+Strategy | Ideal (years) | Fault (years) | Change (years) | Change (%)
+Rocket only (R) | 320.12 | 423.75 | 103.63 | 32.37%
+Elevator-assisted only (E) | 893.76 | 1032.08 | 138.32 | 15.48%
+Combined (E + R) | 235.77 | 300.72 | 64.95 | 27.55%
+P124 [173] Note. Each mode uses its selected catalogue result. ER elevator shares are 26.357498% (ideal) and 29.063479% (fault); its change is not the fault effect at a fixed share. Percent change uses the unrounded ideal bound.
+P125 [] Source: joint_v9.json, construction_summary for the default mission. Changes use unrounded day counts.
+P126 [173] Under ideal operation, the combined category has the smallest reported construction delivery upper bound in Table 4, at 235.77 years. Its bound is 84.35 years below the rocket-only result. The selected elevator share is approximately 26.36%; the remainder uses ground rockets.
+P127 [173] The route structure provides a model-based explanation for the benefit of splitting cargo: E and R serve their allocated material concurrently, and the larger route horizon determines completion. Moving cargo between them can reduce that maximum until another route binds. Conversely, the E gross lift includes recurring propulsion mass and deployment requirements. These mechanisms support the interpretation within the certificate construction; the time ranking alone would not identify them.
+P128 [4] 7.2 Fault-Supported Results
+P129 [173] Under the declared fault support, the category-selected bounds in Table 4 rise to 423.75, 1032.08 and 300.72 years for R, E and ER. The ER result uses approximately 29.06% elevator cargo, rather than the ideal-mode share. Its 64.95-year difference therefore combines changed operating support with a changed selected allocation; it cannot be attributed entirely to faults on one fixed mix.
+P130 [] Table 5. Ideal-to-fault comparison at fixed construction shares
+TABLE 4
+Allocation | Ideal (years) | Fault (years) | Change (years) | Change (%)
+R: 0% E | 320.12 | 423.75 | 103.63 | 32.37%
+Mixed: 30% E | 268.32 | 310.38 | 42.07 | 15.68%
+E: 100% E | 893.76 | 1032.08 | 138.32 | 15.48%
+P131 [173] Note. Raw day pairs are 116842/154667 (R), 97935/113289 (30% E), and 326221/376708 (E). Divide by 365. Holding the share fixed does not establish identical day-by-day schedules.
+P132 [] Source: joint_v9.json, construction_baselines for the default mission and E shares 0, 0.30 and 1. Changes use unrounded day counts.
+P133 [173] At a fixed 30% E allocation, the bound increases from 268.32 to 310.38 years, a difference of 42.07 years or 15.68%. Table 5 provides the consistent-share comparison represented in Figure 1. This increase in a sufficient bound is not an estimate of average or realised delay. The original figure rounds labels to whole years; the table retains two decimals.
+P134 [] 
+P135 [] Figure 1. Original fixed-share construction delivery comparison. The mixed route uses 30% elevator cargo in both modes; it is not the category-selected ER series in Table 4.
+P136 [] Source: original programming-handoff figure, result_q1_construction_bounds.png.
+P137 [173] The supplemental one-factor runs also separate a fixed allocation from a reselected one. Removing ground-site closures leaves the 300.72-year bound unchanged at the fault-selected share because E then binds. Allowing the mix to be reselected gives a 245.32-year bound, approximately 55.41 years below that baseline, with a 23.69% E share. This is a model counterfactual under the remaining assumptions, not an additive estimate of the contribution of each failure type.
+P138 [4] 7.3 Route Comparison and Interpretation
+P139 [173] The combined category has the smallest saved delivery bound under both operating modes, but a time-only criterion does not select a complete colony policy. For example, under the central ideal construction-cost coefficients, E has a budget of USD 55.71 trillion, whereas the combined category has USD 83.77 trillion. These are scenario construction budgets, not actual future quotations, and exclude the full later habitation policy.
+P140 [173] Among the saved v9 construction candidates for the default mission and stated capacities, an agency prioritising the smallest delivery bound should take the combined candidate forward for engineering assessment. A budget-led comparison under the central ideal construction-cost coefficients should also retain E, accepting its longer delivery bound. These conditional priorities do not establish implementability with unverified infrastructure or record a team adoption decision. Final policy selection must include the separately assessed water, budget and environmental conditions.
+P141 [173] A separate nominal-capacity relaxation clarifies the scale of a 50-year target. Even treating every ton of the three harbours’ gross lift as useful cargo and adding ten sites at 250 launches of 125 t per year gives only 849,500 t/year. Fifty 365-day years then provide 42,475,000 t, below the 100 million-ton requirement. This conditional capacity calculation, rather than the mere existence of large sufficient upper bounds, excludes a 50-year delivery target under that fixed annual-capacity scenario.
+P142 [173] If the agency requires delivery within decades, a capacity-expansion or reduced-material scenario should be evaluated separately, with deployment resources and revised service constraints explicitly included. Increasing capacity implicitly inside the present baseline would invalidate the comparison. The current outputs support conditional planning and stress assessment; they do not forecast centuries of hardware life or prove the best achievable construction schedule.
+P143 [3] 8 Water Supply and Solution
+P144 [4] 8.1 Water Demand and Recycling
+P145 [178] The 100,000-person colony is assigned G = 1,154.4 t/day of domestic and medical service water, calculated from the earlier 962 t/day baseline with a 20% design margin. This is a planning assumption, not a measured NASA requirement for a lunar settlement. The 365-day gross service volume is 421,356 t, but repeated recycling means that gross circulation is not the same as imported replacement water.
+P146 [178] Using Equation (5.4.1), the 94% and 98% recovery settings yield normal losses of 69.264 and 23.088 t/day, respectively (25,281.36 and 8,427.12 t/year). These are baseline unrecovered amounts only. The certified reserve and replenishment plan additionally allow for processing outages, cargo losses and isolated tank incidents under the specified fault budgets.
+P147 [4] 8.2 Candidate Supply Policies
+P148 [178] The saved v9 water catalogue evaluates 15 named policies under the same fault-supported 365-day baseline; 11 pass the specified sufficient service certificate. Table 7.1 reports six representative certified policies, varying recovery efficiency, operating route and whether service zones share or separate inventories. The reported R counts are annual flight upper bounds, whereas E fleet counts are prepositioned transfer sets including the stated spare.
+P149 [180] Table 8.1. Comparison of certified fault-supported water policies.
+TABLE 5
+Policy | Initial water (t) | Modules | Fresh / raw | Annual R upper | E fleet
+One-year stock | 422,356.0 | 0 | 424 / 0 | 0 | 0
+94% · R, two zones | 38,154.4 | 48 | 42 / 16 | 370 | 0
+98% · R, paired batch | 24,154.4 | 48 | 26 / 14 | 204 | 0
+98% · R, two zones | 24,154.4 | 50 | 28 / 16 | 210 | 0
+98% · E, every 2 days | 21,654.4 | 48 | 23 / 14 | 0 | 27
+98% · E/R split zones | 24,154.4 | 50 | 28 / 16 | 105 | 27
+P150 [180] Source: water_v9.json, fault catalogue; 365-day quantities and upper bounds.
+P151 [181] 
+P152 [180] Figure 8.1. Initial usable clean water; logarithmic scale, common fault support.
+P153 [178] As shown in Table 8.1 and Figure 8.1, the 98% recovery / two-day elevator option requires 21,654.4 t of initial usable water, 94.9% below the 422,356 t stock-all benchmark, which includes a 1,000 t tank-loss allowance. In contrast, the 98% two-rocket batch option requires 24,154.4 t initially and up to 204 R flights during the operating year. The E/R split protects two zones separately and uses both routes; it does not assume that their inventories can be freely pooled.
+P154 [178] These differences expose a water-versus-infrastructure trade-off, not a universal policy ranking. Candidates that lack a sufficient certificate are excluded from this certified comparison, but this does not establish that every alternative operational policy is physically infeasible. Integrated budget and time comparisons are deferred to Section 8.
+P155 [4] 8.3 Initial Water and Infrastructure Requirement
+P156 [178] All required hardware must arrive and be commissioned before the 365-day inhabited period. In the 98% elevator-every-two-days policy, 48 treatment modules require 4,800 kW of rated plant power; 23 fresh-water and 14 raw-water compartments provide dedicated storage. With design masses of 20 t per treatment module and 10 t per tank, these items account for 960 t and 370 t of dry hardware, respectively. The joint construction ledger additionally allocates power-generation modules, rather than treating the plant’s electricity as free.
+P157 [178] The assumed power unit provides 40 kW at 6 t per module; the fault-mode ledger therefore budgets 120 working units plus one spare for the 4,800 kW case. Water modules, storage tanks, power units and initial packaged water are delivered in late, item-specific campaigns, followed by any operating E-route staging. The model assumes that contracted apex storage and lunar robotic receiving services are ready before their first cargo; their providers’ construction logistics remain outside the physical closure.
+P158 [178] Consequently, higher recycling substantially reduces the clean water that must be prepositioned but adds treatment hardware, dedicated tanks, power demand and recurring operational resupply. The 365-day guarantee concerns modeled water quantity under declared supports, not certified water quality or long-term equipment durability.
+P159 [3] 9 Integrated Decision Results
+P160 [4] 9.1 Representative Policies and Cost-Time Trade-off
+P161 [] Table 8.1 identifies three representative fault-supported policies from the saved catalogue. The route choices are reported separately for general construction, initial prepositioning, and operating water because these are distinct decisions.
+TABLE 6
+Policy | Construction route | Initial preposition | Operating water | Budget (USD T) | Habitation upper bound (y)
+Central minimum budget | 100% E | 100% R | 98% recycling; E every 2 days | 67.643 | 1,036.30
+Shortest saved habitation bound | 29.06% E / 70.94% R | 100% R | 98% recycling; R, 2 flights/day | 85.384 | 303.99
+Minimum-budget full-year pre-storage | 100% E | 100% E | No operating resupply | 67.904 | 1,040.26
+P162 [] 
+P163 [] Source: policy_summary_v9.csv, fault-supported candidates. Budgets use the central coefficient scenario; years are days/365.
+P164 [] Figure 9.1 places these policies on the saved cost-time frontier. Moving from the central minimum-budget policy to the shortest saved habitation bound increases the modeled budget by about USD 17.741 trillion, or 26.2%, while reducing the habitation upper bound by about 732.31 years, or 70.7%. The result is a decision trade-off, not evidence that either endpoint is universally preferable.
+P165 [] 
+P166 [] Figure 9.1. Cost-time frontier for saved fault-supported integrated policies. The frontier is evaluated only over the retained v9 candidate catalogue.
+P167 [4] 9.2 Environment and Sensitivity
+P168 [] The central-price ranking is not invariant to the assumed coefficients. Saved price-coefficient scenarios and one-factor engineering sensitivities produce policy switching, so the lowest central budget should be interpreted conditionally rather than as a forecast. This is particularly important when a parameter changes which route or water architecture remains feasible.
+P169 [] The environmental analysis uses the model's operating-emissions proxy rather than a complete life-cycle assessment. Under the central proxy coefficients, the minimum-budget policy has approximately 7.651 × 10¹² kg of CO₂-proxy activity, while the shortest-bound policy has approximately 3.058 × 10¹² kg. The minimum-proxy saved policy is about 1.176 × 10¹² kg with a central budget of USD 94.441 trillion. These rankings belong to the declared proxy ledger and should not be read as a real-world statement that one transport technology is intrinsically cleaner.
+P170 [] 
+P171 [] Figure 9.2. Cost versus central operating-emissions proxy. Tightening an ε cap moves the selected policy along the finite cost-proxy frontier and can increase the budget.
+TABLE 7
+Sensitivity input | Observed selection effect in tested range | Decision meaning
+Apex warehouse capacity | At 250,000 t, the central minimum-cost choice switches from all-E construction to all-R construction. | Warehouse capacity can eliminate the nominally cheapest route rather than merely change its cost.
+Water-system power limit | At 4,000 kW, recycling/resupply candidates are displaced and the minimum-cost choice becomes full-year pre-storage. | A small starting water inventory is conditional on sufficient treatment power.
+Rocket opportunity calendar | The selected integrated policy changes within the tested calendar range. | Rocket availability affects both construction balance and operating resupply feasibility.
+Fault budget | Policy selection changes under tested disruption/loss supports. | Reliability assumptions are structural inputs, not a minor percentage penalty.
+Propellant storage loss | The selected route/policy changes within the tested loss range. | E-route mass and cost accounting is sensitive to the assumed storage-loss support.
+P172 [] 
+P173 [] Source: saved v9 sensitivity results summarized in the Day 4 analysis. Only explicitly tested ranges are claimed; no monotone global response is asserted.
+P174 [4] 9.3 Action Recommendations under Time, Budget, Water-Security, and Environmental Constraints
+P175 [] The model does not support one unconditional 'best' strategy. Management should first specify the binding constraint—deadline, budget, first-year water independence, or emissions-proxy cap—and then select the corresponding feasible policy. Table 8.3 translates the preceding results into conditional actions.
+TABLE 8
+Management condition | Recommended action | Evidence and condition
+Budget dominates; no tight habitation deadline | Use the central minimum-budget saved policy: all-E construction, R prepositioning, 98% recycling with E operating resupply. | USD 67.643 T and 1,036.30 y upper bound. Valid only if the long bound and the assumed E infrastructure/fault support are acceptable.
+Habitation upper bound dominates | Use the shortest saved integrated policy as the current benchmark: about 29.1% E construction with the remainder R, R prepositioning, and R operating water. | 303.99 y upper bound at USD 85.384 T. This is the shortest bound in the saved catalogue, not a global minimum over all schedules.
+First-year resupply independence is required | Use the minimum-budget full-year pre-storage policy. | USD 67.904 T and 1,040.26 y; requires about 422,356 t initial usable water and the associated storage support.
+A strict emissions-proxy cap is imposed | Apply the ε-constraint rule and choose the least-cost saved policy that satisfies the cap. | Use the proxy only for within-model comparison; do not label it a complete life-cycle environmental optimum.
+A practical target is measured in decades (e.g., 50 y) | Do not choose among the present baseline routes yet. Expand effective capacity, reduce the 100 Mt requirement, or redesign the transport architecture, then rerun the joint model. | The fixed nominal capacity cannot deliver 100 Mt within 50 y even under a simplified capacity relaxation.
+Key capacities, fault supports, or price coefficients remain unresolved | Preserve both E and R options through early design and defer irreversible route commitment until these parameters are narrowed. | Sensitivity runs show genuine policy switching rather than only small numerical changes.
+P176 [] 
+P177 [] For the present baseline, the most defensible program is therefore staged. First, validate whether the agency accepts a centuries-scale upper bound; if not, capacity expansion becomes a prerequisite rather than a route-selection detail. Second, retain both E and R capabilities while the most influential capacities, fault supports, and price coefficients are uncertain. Third, treat 98% recycling as an attractive mass-reduction option only after treatment power, module availability, tank isolation, and replenishment reliability are independently supported. This recommendation is intentionally conditional: it is traceable to the cost-time frontier, water comparison, environmental proxy frontier, and sensitivity results above.
+P178 [3] 10 Discussion
+P179 [4] 10.1 Main Findings
+P180 [34] Construction. Under the declared three-harbour and ten-site capacity scenario, the combined E+R category has the smallest saved fault-supported construction delivery upper bound, 300.72 years, compared with 423.75 years for R only and 1032.08 years for E only. This ranking is a comparison of sufficient certificates in the saved catalogue; it is not an all-schedule earliest-time proof.
+P181 [34] Failures. Holding the construction allocation fixed at 30% E provides the cleanest failure comparison: the sufficient upper bound increases from 268.32 years in the ideal case to 310.38 years under the declared fault support, a rise of 42.07 years or 15.68%. Because route shares are held fixed, this comparison avoids attributing a simultaneous re-optimization of the mix to the failure process itself. The result measures a change in a conservative bound, not an expected or realized delay.
+P182 [34] Water supply. For 100,000 residents, the planning demand is 1,154.4 t/day and the 98% recovery setting reduces normal unrecovered loss to 23.088 t/day. Among the representative certified policies in Section 7, the 98% E-every-two-days architecture requires 21,654.4 t of initial usable water, 48 treatment modules, 23 fresh-water tanks, and 14 raw-water tanks. The stock-all benchmark instead prepositions 422,356 t and requires no scheduled operating resupply in year 1. The model therefore exposes a direct trade-off between imported reserve mass and treatment/power/transport infrastructure.
+P183 [34] Joint trade-off. The lowest central-scenario budget in the saved fault-supported catalogue is USD 67.643 trillion with a 1036.30-year habitation upper bound, whereas the shortest saved complete-policy bound is 303.99 years at USD 85.384 trillion. The one-year pre-storage policy costs USD 67.904 trillion and has a 1040.26-year upper bound. These results answer different management priorities, so no one policy is best without specifying the binding schedule, budget, water-security, and environmental constraints.
+P184 [4] 10.2 Limitations
+P185 [5] 10.2.1 Physical
+P186 [] The transport physics uses a declared circular, coplanar, impulsive, zero-sphere-of-influence mission family with scenario-specific propulsion and structural screens. It does not certify a real 3-D trajectory, finite-thrust vehicle design, hardware structural feasibility, or century-scale component life. The water certificate verifies modelled quantity under the declared supports; it does not certify water quality, biological performance, or long-term treatment reliability.
+P187 [5] 10.2.2 Infrastructure and Reliability
+P188 [] The completion bounds depend on fixed harbour lift, launch-opportunity, dispatch, storage, receiving, fleet, and fault-budget assumptions. Contracted apex storage and lunar robotic receiving services are treated as ready when first required, while the providers' own construction logistics are outside the closure. The fault calendars are engineering support scenarios rather than empirically estimated failure probabilities. In addition, the saved policy catalogue is finite, so its best candidate is not an unrestricted global optimum or a proof of the shortest feasible schedule.
+P189 [5] 10.2.3 Economic
+P190 [] Budgets are undiscounted conservative commitments computed from stated constant-technology unit-cost coefficients. They are scenario comparisons, not quotations or forecasts of actual future prices. The model does not claim to estimate future learning curves, financing conditions, inflation, or procurement dynamics; changing these assumptions can alter policy rankings. For this reason, recommendations should be re-evaluated when defensible cost coefficients become available.
+P191 [5] 10.2.4 Environmental
+P192 [34] Eproxy aggregates the stated operational proxies for terrestrial electricity, ground rocket activity, transfer-propellant production, and lunar energy. It is useful for consistent screening within the saved catalogue, but it is not a complete life-cycle assessment and should not be interpreted as total environmental impact. A final engineering decision would require verified inventories and broader system boundaries before an emissions cap is translated into a regulatory or sustainability claim.
+P193 [34] Taken together, these limitations define how the results should be used: as a reproducible conditional decision framework for comparing the declared scenarios, not as certification that the future technologies, prices, service providers, or century-scale operating histories will occur as assumed.
+P194 [] 
+P195 [3] References
+P196 [] COMAP. (2026). 2026 MCM problem B: Creating a Moon colony using a space elevator system. https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/2026_MCM_Problem_B.pdf
+P197 [] Houts, M., Joyner, R., Abrams, J., Witter, J., & Venneri, P. (2019, October 21). Versatile nuclear thermal propulsion (NTP) [Conference presentation]. International Astronautical Congress, Washington, DC, United States. NASA Technical Reports Server. https://ntrs.nasa.gov/citations/20190032556
+P198 [] Jet Propulsion Laboratory. (n.d.). Astrodynamic parameters. Solar System Dynamics. Retrieved November 12, 2026, from https://ssd.jpl.nasa.gov/astro_par.html
+P199 [] Le Boudec, J.-Y., & Thiran, P. (2001). Network calculus: A theory of deterministic queuing systems for the Internet. Springer. https://doi.org/10.1007/3-540-45318-0
+P200 [] NASA Glenn Research Center. (n.d.). Ideal rocket equation. https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/
+P201 [] Peet, M. M. (2020). The orbital mechanics of space elevator launch systems (Version 2) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2008.05244
+
+COMMENTS
+C0 @ [50]: 修改：文中有提及“specified transport-capacity baseline”
+C1 @ [57]: 注04｜材料｜§2 输入身份要点：题给、公开常数、工程情景和计算输出是不同材料。（已经进行标注和分离）依据：表1； 建模/MCM_B_v9/MCM_B_v9/README_v9.txt处理：保留已经修改语言表达 
+C2 @ [57]: 建模组/MCM_B_v9/MCM_B_v9/results/policy_summary_v9.csv
+C3 @ [58]: 注05｜材料｜§2 表1 参数表要点：179000吨采用v9的每港解释；250次/年是情景。依据： 建模/MCM_B_v9/MCM_B_v9/construction_v9.py | 代码第15–42行。处理：已经进行人工检验，数据属实并且source已进行修改
+C4 @ [59]: 依据：建模\MCM_B_v9\MCM_B_v9\proofs\construction_v9.md原文“The dry fleet is lifted once before construction; each attempt lifts cargo andpropellant. Lambda bounds fractional propellant loss between loading and use;it is not a daily loss compounded across the construction centuries.All full source attempts are charged even if their cargo is destroyed ortheir final rounding is surplus. Ground attempts are charged as full rockets.”
+C5 @ [59]: 依据：建模\MCM_B_v9\MCM_B_v9\proofs\construction_v9.md“A floor bound for every interval is part ofthis balanced-calendar scenario, not a measured launch calendar.”
+C6 @ [61]: 依据：建模\MCM_B_v9\MCM_B_v9\evidence\physics_v8_sources.json均已查验
+C7 @ [61]: 依据：建模\MCM_B_v9\MCM_B_v9\reference\physics_v8.py
+C8 @ [61]: 注07｜材料｜§2 常数与900秒要点：常数对应JPL表；900秒对应NASA摘要的初始概念。依据：JPL参数表；Houts等2019年官方摘要首段。处理：保留；该概念不认证本项目载具性能。
+C9 @ [61]: 依据：建模\MCM_B_v9\MCM_B_v9\evidence\physics_v8_sources.json
+C10 @ [61]: 依据：编程\月球基地_编程组交付包(1)\月球基地_编程组交付包\results\论文组结果表.csv目的：体现result表的组织方式和完整检查（其中包括：结果如何追溯、导出是否完整、检查的范围）
+C11 @ [61]: 依据：建模\MCM_B_v9_建模修订与独立验证说明.docx扩展从建模/joint+construction+water .py中找到
+C12 @ [61]: 依据：建模\MCM_B_v9\MCM_B_v9\proofs\physics_v9.md:5原文总结并翻译
+C13 @ [61]: 按照三个维度：1. 运力按什么基准运行？运输如何组织？配套设施怎样处理？
+C14 @ [61]: 依据：建模\MCM_B_v9\MCM_B_v9\proofs\construction_v9.md:3-8
+C15 @ [61]: 依据：建模\MCM_B_v9\MCM_B_v9\proofs\joint_v9.md:104-110
+C16 @ [61]: 可以把这部分理解为：先规定允许发生多大程度的故障，再计算在这些条件下，运输和供水还能保证到什么程度。
+C17 @ [61]: 建模\MCM_B_v9\MCM_B_v9\reference\water_v8.py:23-33
+C18 @ [61]: 建模\MCM_B_v9\MCM_B_v9\proofs\joint_v9.md:16
+C19 @ [61]: 建模\MCM_B_v9\MCM_B_v9\construction_v9.py:47-56
+C20 @ [61]: 建模\MCM_B_v9\MCM_B_v9\reference\water_v8.py:1-5也就是说，模型设定的是允许发生多少故障，而不是估计故障有多大概率发生。
+C21 @ [61]: 建模\MCM_B_v9\MCM_B_v9\proofs\joint_v9.md:97
+C22 @ [61]: 建模\MCM_B_v9\MCM_B_v9\proofs\water_v9.md:5-11
+C23 @ [61]: 建模\MCM_B_v9\MCM_B_v9\proofs\water_v9.md:21-22+33-46
+C24 @ [61]: 建模\MCM_B_v9\MCM_B_v9\proofs\water_v9.md:88:2-94:76
+C25 @ [61]: 先算每个方案需要哪些资源、各需要多少例如：发射多少次、用多少推进剂和电、需要多少船和设备。↓采用同一情景下的价格和排放系数例如：一次发射多少钱，每度电对应多少排放。↓逐项计算，再加总预算和排放代理量预算还计入模型分配的补发、备用等资源，因此采用保守口径。↓结合前面算出的时间上界比较方案看哪些方案预算更低、交付保障更快、排放代理量更小，以及它们之间如何取舍。
+C26 @ [61]: 建模\MCM_B_v9\MCM_B_v9\joint_v9.py:223-252建模\MCM_B_v9\MCM_B_v9\cost_environment_v9.py:133:2-148:1
+C27 @ [61]: 建模\MCM_B_v9\MCM_B_v9\cost_environment_v9.py:196-221
+C28 @ [61]: 建模\MCM_B_v9\MCM_B_v9\joint_v9.py:314-328
+C29 @ [64]: 注15｜材料｜§3.2 表2 变量角色要点：s是候选决策；N和备用数是证书程序算出的量。依据：建设代码_route_plan；联合代码share_catalogue。处理：保留分类；不能冒称这些量都是自由优化变量。
+C30 @ [66]: 这段正文可以直白地理解为：我们逐一评估有限目录中的建设运输比例，并按既定方法计算每个方案的任务次数、备用船需求和交付时间上界。随后，在相同条件下比较这些结果，选出目录中工期上界较小的方案。
+C31 @ [68]: 注18｜材料｜§4 单位与日历要点：物流按365天换年；天体物理的恒星日另有用途。依据：物理常数代码；JPL时间与GM表。处理：保留；不把365.25天代入已保存的物流结果。
+C32 @ [69]: 注19｜材料｜§4 数据生成链要点：物理目录→建设整数计算→指标导出。依据：物理代码第169–175行；联合代码；导出程序第200–228行。处理：保留；未执行的插补、标准化或概率估计不补写。
+C33 @ [70]: 注20｜待核实｜§4 跨包溯源要点：对应数值一致，不能证明两包是同次运行的完整记录。依据：原始结果与结果CSV；本轮复算36项对应指标。处理：编程组需补同次joint原输出；目前不跨包按ID连接。
+C34 @ [71]: 注21｜材料｜§4 派生计算要点：先用未舍入天数计算差和增幅，最后保留两位。依据：本轮复算；原始结果的整数天数。处理：差值除365；百分比除对应ideal值，不能混分母。
+C35 @ [72]: 注22｜材料｜§4 技术检查状态要点：41、20、625是保存检查的计数，不是本轮重跑模型。依据：技术结果construction项；技术状态人工确认字段。处理：如实保留pending；技术通过不替代人工确认。
+C36 @ [75]: 注23｜解释｜§5.1 质量接口要点：一吨净货还需要推进剂与返程物资，占用更多毛提升。依据：物理证明§2–3；NASA理想火箭方程。处理：保留；质量链成立仍依赖所写结构和动力假设。
+C37 @ [76]: 注24｜材料｜§5.1 式1 质量比要点：指数关系用于各级理想火箭质量比。依据：模型说明第1个原生公式；物理证明；NASA方程页。处理：保留公式；转录一致不等于发动机性能已验证。
+C38 @ [77]: 注25｜材料｜§5.1 符号与单位要点：Δv、I、g0有对应单位；M_L按一吨净货归一化。依据：物理证明质量链段；物理结果chosen_mission。处理：保留定义；不能把归一化比值读成整船总质量。
+C39 @ [78]: 注26｜材料｜§5.1 式2 返程质量链要点：从返程干结构往前算，出发湿重已带返程推进剂。依据：模型说明第2个原生公式；物理证明§2。处理：保留公式；不据此认证结构或推进工程可行性。
+C40 @ [79]: 注27｜解释｜§5.1 复用与损失要点：干结构复用；λ约束整个储存期的推进剂损失。依据：物理证明§3；建设证明§5。处理：保留；λ不是每日损失率，也不是货物损失率。
+C41 @ [80]: 注28｜材料｜§5.1 式3 新提升量要点：g计新货和补充推进剂；干船与替换船另计。依据：模型说明第3个原生公式；建设证明§5。处理：保留公式；不要把同一返回干船每次重新提升。
+C42 @ [81]: 注29｜材料｜§5.1 默认质量与时间要点：4.798019只用于无额外储存损失；5/15/20天是不同接口。依据：物理结果chosen_mission；β、χ及独立时间字段。处理：保留；不能用两个独立上界相减来算返程尾部。
+C43 @ [82]: 注30｜解释｜§5.1 21点比较要点：自由释放端点的β在21个名义候选中最小。依据：物理结果missions；筛选nominal_21_speed_grid。处理：保留范围；不是所有轨迹上的全局最优。
+C44 @ [84]: 注31｜解释｜§5.2 服务串接要点：各阶段串接后，取最小服务率并相加延迟。依据：建设证明§1；Network Calculus §1.4.3。处理：保留；标准定理不替代本组参数和整批扣减的证明。
+C45 @ [85]: 注32｜材料｜§5.2 式4 服务曲线要点：式中β_j(t)是服务曲线，不是质量倍率β。依据：模型说明第5个原生公式；建设证明§1。处理：保留公式；该服务关系依赖指定日历。
+C46 @ []: 注33｜材料｜§5.2 表3 均衡日历要点：250次年总量还不够；证书另需任意n日的机会下界。依据：建设证明第26–30行；建设代码服务参数段。处理：保留表内条件；机会下界为floor(250n/365)，再扣故障。
+C47 @ [88]: 注34｜解释｜§5.2 整批与接收要点：每来源扣4个载荷处理整批边界；按完整尝试计费。依据：建设证明§1、§2、§5；建设代码_route_plan。处理：保留；平均流量合格不代表整批到货容量合格。
+C48 @ [89]: 注35｜材料｜§5.2 有限目录要点：每模式评估21个份额网格点及取整后的平衡点。依据：联合代码share_catalogue，第304–311行。处理：保留；没有无限制MILP最优证书、gap或p值。
+C49 @ [91]: 注36｜材料｜§5.3 任意长度窗口要点：P=365是预算周期；包络也覆盖任意n日及部分周期。依据：建设证明§1；式(5)；建设代码budget调用。处理：保留；不能只检查完整年度窗口。
+C50 @ [92]: 注37｜材料｜§5.3 式5 关闭日期要点：式(5)约束任意平移窗口内的关闭日期数。依据：模型说明第4个原生公式；建设证明§1。处理：保留公式；这是事件数量包络，不是故障概率。
+C51 @ [93]: 注38｜解释｜§5.3 三类事件要点：停运减少机会；货损消耗尝试；船损还需预部署替换。依据：建设证明§2–3；建设代码_route_plan。处理：保留区别；不能把货损只当作少一个开放日。
+C52 @ [94]: 注39｜材料｜§5.3 式6 备用数量要点：S(H)覆盖有限派遣期内的船损，备用须先部署。依据：模型说明第6个原生公式；建设证明§3。处理：保留公式；不证明备用可存放并服役数百年。
+C53 @ [95]: 注40｜解释｜§5.3 为什么用仿射界要点：取整损失和备用数有跳跃，不能直接假定精确式单调。依据：建设证明§4；建设代码第169–240行。处理：保留；先构造安全质量下界，再核整数证书。
+C54 @ [96]: 注41｜材料｜§5.3 式7 质量下界要点：这是一处来源截至H的交付质量下界。依据：模型说明第7个原生公式；建设证明§4。处理：保留公式；不能把质量下界误称为全局工期下界。
+C55 @ [97]: 注42｜解释｜§5.3 斜率与充分期限要点：v单位t/day，k单位t；正斜率时可算充分期限。依据：建设证明§4；建设代码第188–240行。处理：v≤0只表示这个构造不给证书，不证明所有排程不可行。
+C56 @ [98]: 注43｜材料｜§5.3 式8 整数期限要点：m是每来源配额；v>0时按ceil求足够的整数天数。依据：建设证明§4的H公式；建设代码第212行附近。处理：保留公式；这是充分期限，不是最早完成时间。
+C57 @ [99]: 注44｜解释｜§5.3 截止与交接要点：交付取两路完成界的较大者；下一阶段还要等交接。依据：建设证明§5；联合代码build_policy。处理：保留；残留货物隔离，不给水阶段虚增库存。
+C58 @ [121]: 注45｜材料｜§6 结果的计时范围要点：所有表值从普通建设任务开始，计到材料交付证书。依据：原始结果generic_construction_delivery_upper_days。处理：保留；不含后续交接和完整入住准备。
+C59 @ [123]: 注46｜材料｜§6.1 表4 目录结果要点：表4按各模式自己选出的候选比较三路线。依据：原始结果construction_summary；默认物理任务。处理：保留数值；ER两模式份额不同，不能当固定份额比较。
+C60 @ [124]: 注47｜材料｜§6.1 表4 份额说明要点：理想ER用26.357498%，故障ER用29.063479%。依据：原始结果：mode=ideal/fault，route=ER。处理：保留；64.95年差还包含重新分配，不全是固定方案故障效应。
+C61 @ [126]: 注48｜解释｜§6.1 理想目录排序要点：ER的235.77年在表4理想候选中最小，比R低84.35年。依据：原始结果整数天数86056与116842；差值除365。处理：保留；只比较当前目录的充分界。
+C62 @ [127]: 注49｜解释｜§6.1 为什么分流可能有用要点：E/R并行，较慢路线控制完成界；分流可能降低这个最大值。依据：建设代码plan_construction；建设证明§5。处理：保留模型解释；时间排名本身不证明现实因果。
+C63 @ [129]: 注50｜解释｜§6.2 目录差值要点：ER的64.95年差包含故障支持变化与所选份额变化。依据：表4及原始结果；ER份额26.357498%与29.063479%。处理：保留；不全部归因于某个固定组合的故障。
+C64 @ [130]: 注51｜材料｜§6.2 表5 固定份额要点：表5固定E份额为0、30%、100%，再比较两种工况。依据：原始结果construction_baselines；默认任务、相同份额。处理：保留数值；图1的混合路线对应这里的30%。
+C65 @ [131]: 注52｜材料｜§6.2 表5 原始天数要点：精确差值先用原始整数天数算，再除365换成年。依据：表5注释列出三组天数；原始结果同份额记录。处理：保留；固定份额不等于同一份逐日排程。
+C66 @ [133]: 注53｜解释｜§6.2 固定30%的变化要点：固定30%时，充分上界增加42.07年、15.68%。依据：原始结果：默认任务、E份额0.30；天数97935→113289。处理：保留数字；这不是平均延误或实际延误的估计。
+C67 @ [135]: 注54｜材料｜§6.2 图1 固定30%要点：原图混合路线两边都用30%E；标签取整到年。依据：原图；画图程序construction_bounds；表5。处理：保留原图；不能拿它代表表4的目录ER。
+C68 @ [137]: 注55｜解释｜§6.2 取消地面关闭要点：固定份额仍由E约束；允许重选后才得到245.32年。依据：故障反事实CSV第8–9行；fixed与reselected两行。处理：保留；55.41年差不是各类故障可相加的独立贡献。
+C69 @ [139]: 注56｜材料｜§6.3 建设预算要点：55.71与83.77万亿美元是central ideal下的建设预算。依据：原始结果ideal E/ER候选：scenarios.central.cost_usd。处理：保留；不是未来报价，也不是完整入住成本。
+C70 @ [140]: 注57｜建议｜§6.3 按目标选备选要点：时间优先评估ER；central ideal建设预算优先保留E备选。依据：表4的交付界；上一段具名建设预算。处理：仅限默认任务和保存候选；实施与整组政策仍需工程依据。
+C71 @ [141]: 注58｜解释｜§6.3 50年容量判断要点：排除50年靠独立容量上限，不是靠已有大工期上界。依据：3×179000+10×250×125；年量×50=42475000吨。处理：仅限所写固定能力与年历；不推广到扩容情景。
+C72 @ [142]: 注59｜建议｜§6.3 十年级目标要点：若要求几十年完成，应另评扩容或减量，并计部署资源。依据：50年容量松弛；建设证明§6。处理：保留研究行动；不编造扩容工期、收益或团队采纳。
+C73 @ []: 注B-A04｜Construction share 对齐检查：Member A fault-supported ER category uses about 29.06% E and reports a construction delivery upper bound of 300.72 y. 本表的 303.99 y 是完整 habitation upper bound，因此应略长，不能把两者混写。
+C74 @ [164]: 注B-A03｜与 Member A §7.3 对齐：Member A 已指出 time-only criterion 不能选择完整 colony policy；因此这里把 construction、water、budget、environment 放到同一决策层，而不是把 combined construction route 直接写成最终最优。
+C75 @ []: 注B-A05｜这里保留 Day 4 已核对的 250,000 t 敏感性结果。与 Member A 的 warehouse / receiving capacity 约束逻辑一致：capacity change 可以直接排除原政策，而不仅是改变成本。
+C76 @ [175]: 注B-A06｜Member A §7.3 的最终句要求 final policy selection 再加入 water, budget and environmental conditions。本节正是把该 construction 结论转成完整管理建议。
+C77 @ []: 注B-A07｜50-year 条件直接对齐 Member A §7.3 的量级检查：849,500 t/year × 50 = 42,475,000 t < 100,000,000 t。因此若要求几十年内完成，必须显式扩容或减小建设需求，不能在现有 baseline 内强行宣布可行。
+C78 @ [196]: 注60｜材料｜References 题面要点：COMAP支持任务规模、路线及开始时间。依据：参考文献COMAP(2026)；PDF第1–2页。处理：保留；不为未来日历、设备或模型最优性背书。
+C79 @ [197]: 注61｜材料｜References 核热概念要点：900秒来自官方摘要的初始概念。依据：Houts等(2019)，NTRS 20190032556摘要首段。处理：保留引用；概念性能不是项目载具认证。
+C80 @ [198]: 注62｜材料｜References JPL常数要点：JPL用于GM、恒星日及时间单位。依据：JPL Astrodynamic parameters对应参数表。处理：保留；物流仍按模型约定365天换年。
+C81 @ [199]: 注63｜材料｜References 服务串接要点：该书支持串接时最小率与延迟和。依据：Le Boudec与Thiran(2001)，§1.4.3，定理1.4.6。处理：保留；不替本组日历、4Q扣减或成本提供验证。
+C82 @ [200]: 注64｜材料｜References 火箭方程要点：NASA页支持理想火箭质量比的指数关系。依据：NASA Glenn的Ideal rocket equation页面。处理：保留；不认证本组轨迹、结构和发动机性能。
+C83 @ [201]: 注65｜材料｜References 轨道限制要点：Peet指出轨道平面和对齐限制。依据：Peet(2020)v2，§6及§7.4。处理：保留边界引用；本组月球数值不归给该论文。

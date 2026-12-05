@@ -1,0 +1,6 @@
+{
+  "status --short --branch": "## feature/paper/huawei-report-20261128...origin/feature/paper/huawei-report-20261128\n?? \"3. BUS2003_Group Assignment Guideline (4).docx\"\n?? \"MCM_B_v9_\\345\\273\\272\\346\\250\\241/\"\n?? \"XZY\\344\\277\\256\\346\\224\\271report\\347\\211\\210/\"\n?? review/20261129_205900_report_plus/\n",
+  "rev-parse HEAD": "2b17ce5e593960814f080df8374f37b0f055dd62\n",
+  "branch --show-current": "feature/paper/huawei-report-20261128\n",
+  "log -5 --oneline": "2b17ce5 docs(paper): sync revised report and comparison documents\n3b18c1a Share portable Report Skills and approved research knowledge\nc77b577 Share five outstanding-paper study documents\nfd9b0b8 Record main merge verification and shared writing entry\nf4c4a94 Merge PR #27: current research materials and shared report navigation\n"
+}

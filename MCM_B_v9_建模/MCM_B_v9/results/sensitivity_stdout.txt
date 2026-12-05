@@ -1,0 +1,1 @@
+{"counts": {"declared_unique_input_points": 19, "unique_physical_catalogue_runs": 13, "saved_policy_instances": 4872, "saved_integrated_feasible_policy_instances": 4276, "unique_phase_certificates": 8532, "nested_limit_checks": 20}, "all_nested_checks_pass": true, "elapsed_seconds": 5.340700142998685}

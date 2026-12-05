@@ -1,0 +1,163 @@
+{
+  "docx_sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207",
+  "pdf_sha256": "c5db27c1c26389791459d7ea02059c48b39e89244e931bf051ce0f0ea1b9fc47",
+  "host_renderer": "C:\\Users\\HUAWEI\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1123.11515\\skills\\documents\\render_docx.py",
+  "host_renderer_sha256": "8b48b8f05f30cc6c7b5a7bd8e18e7ea93a61aec1ea601026a3358b2105f0903a",
+  "adapter": "Word16 PDF -> original render_docx.py rasterize -> bundled Poppler",
+  "dpi": 150,
+  "pages": 38,
+  "images": [
+    {
+      "path": "renders/candidate7/page-1.png",
+      "sha256": "c7ead6c7261c0a726c4f55d79439016f02476bfbab308e0e004c98ae489a482d"
+    },
+    {
+      "path": "renders/candidate7/page-2.png",
+      "sha256": "d2fd702a552cf4ad3776d3f5cc41ba6fa0e76edb0f3f680a86867b8f0a2ec412"
+    },
+    {
+      "path": "renders/candidate7/page-3.png",
+      "sha256": "36bf100a7a8f071b6257ce1fe00c2bb4b684ca51a945f2dd522749e2372be57a"
+    },
+    {
+      "path": "renders/candidate7/page-4.png",
+      "sha256": "59e77a837d29e73e3e47f01f62f5c1c61f25eb7516f31a4ab10f851c1e47dfed"
+    },
+    {
+      "path": "renders/candidate7/page-5.png",
+      "sha256": "caefd9a6d0bf78d364c31c43828e0ac63048d63cf85431775ba3aa989d93d803"
+    },
+    {
+      "path": "renders/candidate7/page-6.png",
+      "sha256": "cc39adde0f4c2f7c3508f341e6130467255c1e52a848cb066e7570c649f00830"
+    },
+    {
+      "path": "renders/candidate7/page-7.png",
+      "sha256": "675f55455f438226640f342b40eafb9e43c941e26819d0a106cc1d22cc54432d"
+    },
+    {
+      "path": "renders/candidate7/page-8.png",
+      "sha256": "c88842fd27217b0449eb379d78804342996792b3bb2391fbf0f139547dd23aed"
+    },
+    {
+      "path": "renders/candidate7/page-9.png",
+      "sha256": "fc1b148bcbd0f3ddc9734f8988073e5949b3a35b96d7d5af88886f9e48520b97"
+    },
+    {
+      "path": "renders/candidate7/page-10.png",
+      "sha256": "aebc52aa4e89bea51e4e6f507ec3334c585595c708de109c90b8482723b49ec2"
+    },
+    {
+      "path": "renders/candidate7/page-11.png",
+      "sha256": "845526d925cf650fe7347818c4678720841c292434a59566c83441678e5f6e1f"
+    },
+    {
+      "path": "renders/candidate7/page-12.png",
+      "sha256": "7d5a7b98780c8bea9c3536c8f026a9ba0e59616bb0e2751de4509434b1327cfa"
+    },
+    {
+      "path": "renders/candidate7/page-13.png",
+      "sha256": "7023f9a9b47f14fdf97868a4a09d41f0b85658fcdba371e0c2ca2715c12d47b0"
+    },
+    {
+      "path": "renders/candidate7/page-14.png",
+      "sha256": "2baf5d63cad7c94235a13b3b60c22c95a84549eed1bfb088e402c0fcbb407b9f"
+    },
+    {
+      "path": "renders/candidate7/page-15.png",
+      "sha256": "984ef9fe60fc068b3fe6de6e4ffcb44e08a5f8470132ad694df245d6da86202e"
+    },
+    {
+      "path": "renders/candidate7/page-16.png",
+      "sha256": "7ed5890e2498a887c08d8a581a62c9bdfee6a44a06a6fada83372f057d0176ae"
+    },
+    {
+      "path": "renders/candidate7/page-17.png",
+      "sha256": "14443b9f9a88e3f45458db58f2e8092dbadccb6ccb9e49a99bb132fdc5d35ece"
+    },
+    {
+      "path": "renders/candidate7/page-18.png",
+      "sha256": "0d46fdfdd524878d6b7aae9cd42dfb3dba627fdff8ca150427ce1976b5da8041"
+    },
+    {
+      "path": "renders/candidate7/page-19.png",
+      "sha256": "2d9f5178b03938d29c923140feef8b4524c6600f1abe6bfd8a9d65f59b3e8f7f"
+    },
+    {
+      "path": "renders/candidate7/page-20.png",
+      "sha256": "30b4138599b28e9a30e05cf8b73bfec5ab69a1e631338b12bc6f8858b9d626d6"
+    },
+    {
+      "path": "renders/candidate7/page-21.png",
+      "sha256": "d400f2c2b444c264e46f57e1523fbafea1409b762ae08b84433cdf4c8455beff"
+    },
+    {
+      "path": "renders/candidate7/page-22.png",
+      "sha256": "4461ee92c221550f84aa5ad846c83d0b3013ba4ce874d07c108df3530dfba085"
+    },
+    {
+      "path": "renders/candidate7/page-23.png",
+      "sha256": "76341df7263d915646d2ecf63b40b47986110e910f24a4171d2dbb7cb40fcfb0"
+    },
+    {
+      "path": "renders/candidate7/page-24.png",
+      "sha256": "4e422ebda2a3202d5c80822710fdf3f72a90abcab2adb578932687e8a11a8fbf"
+    },
+    {
+      "path": "renders/candidate7/page-25.png",
+      "sha256": "d9c41512ddd014bb713d2ec3c3e5901ec06f8d20daed6d791f1c4e0589b0bbee"
+    },
+    {
+      "path": "renders/candidate7/page-26.png",
+      "sha256": "59080a27be0a34a33168fd5fa058c5c4e306c3bdff7563f0935cf5a48bfc399e"
+    },
+    {
+      "path": "renders/candidate7/page-27.png",
+      "sha256": "7e0349db9ba4e42f03cd47ea7766d8145027d95c0240519b3c75f0fd1add5928"
+    },
+    {
+      "path": "renders/candidate7/page-28.png",
+      "sha256": "30ce72de28d0981e2273d2b8e25fdd7dd6ce3aae6072b72dfdad2c9b4f4144c9"
+    },
+    {
+      "path": "renders/candidate7/page-29.png",
+      "sha256": "2e2eed2613e0fb23a55fc7dcae2b9b8295a76ee6700411d2953abc113137926f"
+    },
+    {
+      "path": "renders/candidate7/page-30.png",
+      "sha256": "fe8f613001fd6603bc25cf0538cf1db1e5f90ce2f240f548e2becbcc1df5eb9b"
+    },
+    {
+      "path": "renders/candidate7/page-31.png",
+      "sha256": "99cdbdf0030d613699b5c78c215069d22e23c2dea25cb7fedee471cbb58b8010"
+    },
+    {
+      "path": "renders/candidate7/page-32.png",
+      "sha256": "94913dfe60d62a67131216db5fc2dc40c5d3c08776c56422c6e2cc33bd481ddd"
+    },
+    {
+      "path": "renders/candidate7/page-33.png",
+      "sha256": "c34fb02d92502dc6fa4a50a7e2b83b700e17629247b6bb41651f6c5eba2725c0"
+    },
+    {
+      "path": "renders/candidate7/page-34.png",
+      "sha256": "a634cd848e9f645a728f4736445f51b59aceac7ae5c14b45d93e071e37d9b914"
+    },
+    {
+      "path": "renders/candidate7/page-35.png",
+      "sha256": "70309d0bb801e4d91076c3222fce97501f4a54f4a3556e35662c8319366bcce6"
+    },
+    {
+      "path": "renders/candidate7/page-36.png",
+      "sha256": "c9207b8ed62b8554915ed9bed05188f7109da41efc514a7100d50e8e2565f047"
+    },
+    {
+      "path": "renders/candidate7/page-37.png",
+      "sha256": "555bb3dce36151876443edb69f1471f3f8054cceddc8f6121ac7101f15c2c1dc"
+    },
+    {
+      "path": "renders/candidate7/page-38.png",
+      "sha256": "b2ec53b28424c0933185842c330ce4aff0ec25280b947bbd5c241245e2625c40"
+    }
+  ]
+}

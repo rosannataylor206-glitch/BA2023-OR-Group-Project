@@ -1,0 +1,5 @@
+/renders/
+/scripts/
+/evidence/*
+!/evidence/revision_manifest.json
+!/evidence/public_validation_summary.json

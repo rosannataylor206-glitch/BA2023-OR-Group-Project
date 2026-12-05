@@ -1,0 +1,227 @@
+{
+  "核验对象": "Lunar_Colony_Report_pro.docx",
+  "报告_SHA256": "810bb05f185922c1bec3105c848f0adf2563369057fb4e22660d8af5d60df971",
+  "父稿_SHA256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207",
+  "修订依据": "用户在本会话批准D2—D5文稿修订，并明确要求同步本次修改至指定GitHub仓库。",
+  "验证范围": "文稿差异、结构及渲染版式；模型、程序、输入、既有计算结果未改，未新增数值实验。",
+  "页数": {
+    "全稿": 38,
+    "计入课程上限": 25,
+    "计入范围": "摘要、目录、正文和Letter；不含封面、参考文献、附录",
+    "Letter": 1
+  },
+  "结构核验": [
+    {
+      "check": "Only document text/TOC cache and modified metadata package parts changed",
+      "pass_": true,
+      "evidence": [
+        "word/document.xml",
+        "docProps/core.xml"
+      ]
+    },
+    {
+      "check": "Every unaffected paragraph is unchanged",
+      "pass_": true,
+      "evidence": {
+        "parent_paragraphs": 229,
+        "final_paragraphs": 230,
+        "unexpected_changes": [],
+        "extra_paragraphs": 1
+      }
+    },
+    {
+      "check": "All existing paragraph and run formatting preserved",
+      "pass_": true,
+      "evidence": {
+        "scope": "All original top-level paragraphs, including changed paragraphs"
+      }
+    },
+    {
+      "check": "Every native equation and inline math object unchanged",
+      "pass_": true,
+      "evidence": {
+        "parent": 116,
+        "final": 116
+      }
+    },
+    {
+      "check": "All fields and bookmarks preserved",
+      "pass_": true,
+      "evidence": {
+        "field_instructions": 78,
+        "bookmarks": 82
+      }
+    },
+    {
+      "check": "All result/parameter/coefficient tables other than authorized input cells unchanged",
+      "pass_": true,
+      "evidence": {
+        "tables": 13,
+        "Table9_identical": true
+      }
+    },
+    {
+      "check": "Input table edits confined to three authorized cells",
+      "pass_": true,
+      "evidence": {
+        "unexpected": [],
+        "authorized": [
+          [
+            3,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "check": "All figure image bytes unchanged",
+      "pass_": true,
+      "evidence": {
+        "media_parts": 5,
+        "drawing_count": 5
+      }
+    },
+    {
+      "check": "No comments or tracked revisions",
+      "pass_": true,
+      "evidence": {}
+    },
+    {
+      "check": "No obsolete unresolved-capacity claim",
+      "pass_": true,
+      "evidence": {}
+    },
+    {
+      "check": "D3-D5 authorized qualifications and protocol present",
+      "pass_": true,
+      "evidence": {}
+    },
+    {
+      "check": "No new stress-test results or real-engineering certification claimed",
+      "pass_": true,
+      "evidence": {}
+    },
+    {
+      "check": "Parent file byte-identical",
+      "pass_": true,
+      "evidence": {
+        "sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207"
+      }
+    }
+  ],
+  "PDF核验": [
+    {
+      "check": "Counted pages at most 25",
+      "pass_": true,
+      "evidence": {
+        "counted": 25,
+        "abstract": 2,
+        "references": 27
+      }
+    },
+    {
+      "check": "Letter exactly one page",
+      "pass_": true,
+      "evidence": {
+        "letter": 26,
+        "references": 27
+      }
+    },
+    {
+      "check": "All PDF pages A4",
+      "pass_": true,
+      "evidence": 38
+    },
+    {
+      "check": "No broken-reference or placeholder text",
+      "pass_": true,
+      "evidence": {}
+    },
+    {
+      "check": "Ordinary text remains Times New Roman 12",
+      "pass_": true,
+      "evidence": {
+        "exceptions": [],
+        "math": "Native math retains Cambria Math and normal subscript sizing."
+      }
+    },
+    {
+      "check": "No text outside PDF page or empty pages",
+      "pass_": true,
+      "evidence": {
+        "outside": [],
+        "blank": []
+      }
+    },
+    {
+      "check": "All field numbers and preserved principal results render",
+      "pass_": true,
+      "evidence": {}
+    }
+  ],
+  "版式核验": {
+    "状态": "PASS",
+    "变更页完整图像目视": [
+      2,
+      3,
+      5,
+      6,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      33,
+      34,
+      36,
+      38
+    ],
+    "与已检查父稿PNG逐字节相同页": [
+      1,
+      4,
+      7,
+      8,
+      9,
+      10,
+      14,
+      27,
+      30,
+      31,
+      32,
+      35,
+      37
+    ],
+    "方法": "变更页直接检查；其余页仅在PNG SHA256与已检查父稿精确相同时复用旧目视证据。",
+    "覆盖页数": 38
+  },
+  "既有计算批次": "2026-11-29T21:08:47.090059+08:00",
+  "独立审阅新稿": "NOT_RUN；旧Plus稿的独立审阅不自动覆盖新稿。",
+  "课程Rubrics评分": "NOT_RUN；未据此宣称Excellent或正式提交就绪。",
+  "仍保留的研究边界": [
+    "外部设施部署、长期更新物流及设备寿命未完成工程验证。",
+    "9.62 kg/人/日的原始分项来源未独立核实，设备性能属于设计情景。",
+    "未定位精确切换阈值，未穷尽设计参数交互；声明的联合故障支持与设计参数敏感性须区分。"
+  ],
+  "发布处理": "不包含本机绝对路径、凭据、课程/题面全文、临时稿、脚本、渲染PDF或PNG。",
+  "Projects同步": "当前连接不提供Projects接口；本轮以PROGRESS和Issues/PR为进度依据，不宣称看板已更新。"
+}

@@ -1,0 +1,240 @@
+[
+  {
+    "type": "父稿图像",
+    "source": "image1 / P50",
+    "sha256": "1555e1e477806a428ee13a74b5ee1554e158df374764952bba4f2c710421e875",
+    "action": "移除含中文的内部理解图；信息纳入§1–3的英文解释、任务映射与模型条件，不保留为科研结果图。",
+    "destination": "§1–3及Appendix A/B"
+  },
+  {
+    "type": "父稿图像",
+    "source": "image2 / P61",
+    "sha256": "b44e3c61914934b83c5057ae826099dd35056da68fecbe322f0ad25887c238e2",
+    "action": "移除含中文的内部理解图；信息纳入§1–3的英文解释、任务映射与模型条件，不保留为科研结果图。",
+    "destination": "§1–3及Appendix A/B"
+  },
+  {
+    "type": "父稿图像",
+    "source": "image3 / P61",
+    "sha256": "9d69fc0148ef9864f7593d645bd2534136ad2b2fe2f935e8d60076e93629af25",
+    "action": "原图为英文模块依赖示意；其质量/时间、故障、交接与资源接口完整转入§2–3和附录，移除大面积深色概念图以避免重复并控制篇幅，未删数值结果。",
+    "destination": "§1–3及Appendix A/B"
+  },
+  {
+    "type": "父稿图像",
+    "source": "image4 / P62",
+    "sha256": "18ba668276e5079298383a53d03133e977b9404e747487d54947282e99764a63",
+    "action": "移除含中文的内部理解图；信息纳入§1–3的英文解释、任务映射与模型条件，不保留为科研结果图。",
+    "destination": "§1–3及Appendix A/B"
+  },
+  {
+    "type": "父稿图像",
+    "source": "image5 / P134",
+    "sha256": "c2c2a6c37e0e3b87846a822adf9cc0f7b430a50e0bb140fa259b249af7667097",
+    "action": "同批重新生成固定30%建设比较，口径保持；表中保留精确天数。",
+    "destination": "Figure 1 / Table 3"
+  },
+  {
+    "type": "父稿图像",
+    "source": "image6 / P151",
+    "sha256": "8491d8f8fca3efd1d82085f03c7dcbc683ba3745021a96923c9e276e4223fbdf",
+    "action": "原初始水柱图信息完整保留为Table4；新增同批准备阶段图以回答额外时间。",
+    "destination": "Table 4 / Figure 2"
+  },
+  {
+    "type": "父稿图像",
+    "source": "image7 / P165",
+    "sha256": "b0ec72b2869c74c0b0c6068e85edf7593074fcdab88d14a49930e1cb29911fe9",
+    "action": "采用同批预算—入住界图。",
+    "destination": "Figure 3 / Table 6"
+  },
+  {
+    "type": "父稿图像",
+    "source": "image8 / P170",
+    "sha256": "954d3c37cb170374ef673bd573c4bd8ab19caa0ccd802f92517fd942cff1372d",
+    "action": "采用同批预算—环境代理图，并补同约束电网表。",
+    "destination": "Figure 4 / Table 7"
+  },
+  {
+    "type": "父稿表格",
+    "source": "原始表对象1",
+    "sha256": "父稿哈希绑定",
+    "action": "保留经过核实的信息；合并、补充或改写并统一编号；原表行见parent.json。",
+    "destination": "Table 1及Appendix B/C"
+  },
+  {
+    "type": "父稿表格",
+    "source": "原始表对象2",
+    "sha256": "父稿哈希绑定",
+    "action": "保留经过核实的信息；合并、补充或改写并统一编号；原表行见parent.json。",
+    "destination": "Appendix B"
+  },
+  {
+    "type": "父稿表格",
+    "source": "原始表对象3",
+    "sha256": "父稿哈希绑定",
+    "action": "保留经过核实的信息；合并、补充或改写并统一编号；原表行见parent.json。",
+    "destination": "§3.2–3.3及Appendix A"
+  },
+  {
+    "type": "父稿表格",
+    "source": "原始表对象4",
+    "sha256": "父稿哈希绑定",
+    "action": "保留经过核实的信息；合并、补充或改写并统一编号；原表行见parent.json。",
+    "destination": "Table 2"
+  },
+  {
+    "type": "父稿表格",
+    "source": "原始表对象5",
+    "sha256": "父稿哈希绑定",
+    "action": "保留经过核实的信息；合并、补充或改写并统一编号；原表行见parent.json。",
+    "destination": "Table 3"
+  },
+  {
+    "type": "父稿表格",
+    "source": "原始表对象6",
+    "sha256": "父稿哈希绑定",
+    "action": "保留经过核实的信息；合并、补充或改写并统一编号；原表行见parent.json。",
+    "destination": "Table 4"
+  },
+  {
+    "type": "父稿表格",
+    "source": "原始表对象7",
+    "sha256": "父稿哈希绑定",
+    "action": "保留经过核实的信息；合并、补充或改写并统一编号；原表行见parent.json。",
+    "destination": "Table 6"
+  },
+  {
+    "type": "父稿表格",
+    "source": "原始表对象8",
+    "sha256": "父稿哈希绑定",
+    "action": "保留经过核实的信息；合并、补充或改写并统一编号；原表行见parent.json。",
+    "destination": "Table 9"
+  },
+  {
+    "type": "父稿表格",
+    "source": "原始表对象9",
+    "sha256": "父稿哈希绑定",
+    "action": "保留经过核实的信息；合并、补充或改写并统一编号；原表行见parent.json。",
+    "destination": "§6.1及Agency Letter"
+  },
+  {
+    "type": "父稿原生公式",
+    "source": "原生式1",
+    "sha256": "父稿数学对象绑定",
+    "action": "保留数学含义；清理内部锚点并统一字号。",
+    "destination": "Equation 1"
+  },
+  {
+    "type": "父稿原生公式",
+    "source": "原生式2",
+    "sha256": "父稿数学对象绑定",
+    "action": "保留数学含义；清理内部锚点并统一字号。",
+    "destination": "Equation 2"
+  },
+  {
+    "type": "父稿原生公式",
+    "source": "原生式3",
+    "sha256": "父稿数学对象绑定",
+    "action": "保留数学含义；清理内部锚点并统一字号。",
+    "destination": "Equation 3"
+  },
+  {
+    "type": "父稿原生公式",
+    "source": "原生式4",
+    "sha256": "父稿数学对象绑定",
+    "action": "保留数学含义；清理内部锚点并统一字号。本式的阶段索引j改为i，避免与货损j冲突。",
+    "destination": "Equation 5"
+  },
+  {
+    "type": "父稿原生公式",
+    "source": "原生式5",
+    "sha256": "父稿数学对象绑定",
+    "action": "保留数学含义；清理内部锚点并统一字号。",
+    "destination": "Equation 4"
+  },
+  {
+    "type": "父稿原生公式",
+    "source": "原生式6",
+    "sha256": "父稿数学对象绑定",
+    "action": "保留数学含义；清理内部锚点并统一字号。",
+    "destination": "Equation 6"
+  },
+  {
+    "type": "父稿原生公式",
+    "source": "原生式7",
+    "sha256": "父稿数学对象绑定",
+    "action": "保留数学含义；清理内部锚点并统一字号。",
+    "destination": "Equation 7"
+  },
+  {
+    "type": "父稿原生公式",
+    "source": "原生式8",
+    "sha256": "父稿数学对象绑定",
+    "action": "保留数学含义；清理内部锚点并统一字号。本式重排为可编辑原生分式和上取整。",
+    "destination": "Equation 8"
+  },
+  {
+    "type": "父稿纯文本公式",
+    "source": "5.4.1",
+    "sha256": "父稿段落绑定",
+    "action": "同义转为可编辑OMML；变量/范围与对应正文定义统一。",
+    "destination": "Equation 9"
+  },
+  {
+    "type": "父稿纯文本公式",
+    "source": "5.4.2",
+    "sha256": "父稿段落绑定",
+    "action": "同义转为可编辑OMML；变量/范围与对应正文定义统一。",
+    "destination": "Equation 10"
+  },
+  {
+    "type": "父稿纯文本公式",
+    "source": "5.4.3",
+    "sha256": "父稿段落绑定",
+    "action": "同义转为可编辑OMML；变量/范围与对应正文定义统一。",
+    "destination": "Equation 11"
+  },
+  {
+    "type": "父稿纯文本公式",
+    "source": "5.4.4",
+    "sha256": "父稿段落绑定",
+    "action": "同义转为可编辑OMML；变量/范围与对应正文定义统一。",
+    "destination": "Equation 12"
+  },
+  {
+    "type": "父稿纯文本公式",
+    "source": "5.5.1",
+    "sha256": "父稿段落绑定",
+    "action": "同义转为可编辑OMML；变量/范围与对应正文定义统一。",
+    "destination": "Equation 13"
+  },
+  {
+    "type": "父稿纯文本公式",
+    "source": "5.5.2",
+    "sha256": "父稿段落绑定",
+    "action": "同义转为可编辑OMML；变量/范围与对应正文定义统一。",
+    "destination": "Equation 15"
+  },
+  {
+    "type": "新增图像",
+    "source": "同批fault预算图",
+    "sha256": "见最终对象清单",
+    "action": "作为输入说明放复现附录，明确不是概率或结果验证。",
+    "destination": "Figure 5"
+  },
+  {
+    "type": "新增显示公式",
+    "source": "既有证明/实现",
+    "sha256": "指定证明与代码哈希绑定",
+    "action": "补环境5项代理、供水后缀包络、损失服务与充分储备，未增加新模型。",
+    "destination": "Equations 14,16–18"
+  },
+  {
+    "type": "行内数学与接收条件",
+    "source": "候选5 §3.5和Appendix A；既有receiver_bound证明",
+    "sha256": "既有证明与代码哈希绑定",
+    "action": "统一e系数、Q/r、n_site、H_op等真下标，精确给出日历日接收条件；没有新增显示式或研究变化。",
+    "destination": "§3.5、Appendix A.1–A.2"
+  }
+]

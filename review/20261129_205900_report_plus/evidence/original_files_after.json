@@ -1,0 +1,1786 @@
+{
+  "checked": 356,
+  "changes": [],
+  "manifest": [
+    {
+      "path": ".agents/report-knowledge/examples/publication_plots.py",
+      "bytes": 1455,
+      "sha256": "48bf8d5c83729ddf5d58f32023c097fa0a9b99b58df46489e808e6bdeec5dd91"
+    },
+    {
+      "path": ".agents/report-knowledge/migration_manifest.json",
+      "bytes": 18021,
+      "sha256": "d5363356e3f12a470491036ef878a7677832c80ba4c0e78603b013bd332ec056"
+    },
+    {
+      "path": ".agents/report-knowledge/OR_ADAPTATION.md",
+      "bytes": 4199,
+      "sha256": "aa5da36d745afde8342c5de39113fc35ba911983e3233da669890772f1c67edb"
+    },
+    {
+      "path": ".agents/report-knowledge/requirements-report-tools.txt",
+      "bytes": 107,
+      "sha256": "57a77fd178fd71ad702a658d94289abe5ecb0dc4430ae6f0889c81b359a79185"
+    },
+    {
+      "path": ".agents/report-knowledge/research/handbook/ABSTRACT_ANALYSIS.md",
+      "bytes": 22901,
+      "sha256": "d09c16cf18d57e847b3cdca1d201a2154ed01ab461611252046cb6e62c13f4c7"
+    },
+    {
+      "path": ".agents/report-knowledge/research/handbook/ABSTRACT_METRICS.json",
+      "bytes": 262955,
+      "sha256": "650d9dfe937dfa9ac63e44d44068aa071252392193900c3c67b87c0155352a0a"
+    },
+    {
+      "path": ".agents/report-knowledge/research/handbook/ABSTRACT_VISUAL_AUDIT.md",
+      "bytes": 3662,
+      "sha256": "2e84f820d675ac45c0f319e1eda783180470e5795726a30618162bf3618f5ca1"
+    },
+    {
+      "path": ".agents/report-knowledge/research/handbook/DATA_ANALYSIS_SELECTION.md",
+      "bytes": 2366,
+      "sha256": "40b0ae95287f2e917a9544c051999ce8c34411ca39d7740627614ef26ba5c04d"
+    },
+    {
+      "path": ".agents/report-knowledge/research/paper_reports/DATA_ANALYSIS_CASES.md",
+      "bytes": 7125,
+      "sha256": "581bc52f8c369a42c1481f8736931263a44a8de63e7df1558e3e6e2104256845"
+    },
+    {
+      "path": ".agents/report-knowledge/research/paper_reports/HANDBOOK_STRUCTURE_AND_MODELS.md",
+      "bytes": 21060,
+      "sha256": "ffdb66fbedea5672a13607d7194c07f25b8e601740aa008fb6d793b3f6cc9036"
+    },
+    {
+      "path": ".agents/report-knowledge/research/paper_reports/handbook_structure_evidence.json",
+      "bytes": 460720,
+      "sha256": "c3439647b15d0d315ad21d7471092f49fa518533acd2351f96ce211c21af6d72"
+    },
+    {
+      "path": ".agents/report-knowledge/research/paper_reports/HANDBOOK_VISUAL_AND_LOGIC.md",
+      "bytes": 14189,
+      "sha256": "3717f8b1fe30b4e6992f8e5102e92bf03d9758bdedd6bbd3ae33ceab6398b8a3"
+    },
+    {
+      "path": ".agents/report-knowledge/research/paper_reports/HB-2025-B.md",
+      "bytes": 2424,
+      "sha256": "e31d862a8a391ef37a300fb704008233bdce6da5294b3b73e35c3b6cec8dcdb7"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_cards/KKT_CONDITIONS.md",
+      "bytes": 5367,
+      "sha256": "12c7e9c0020854caa74648feaa9cd1422a9a4380513cb33066954cd68e3f47f3"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_cards/LEARNING_OBJECTIVE_AND_VALIDATION.md",
+      "bytes": 9210,
+      "sha256": "93f29b8cf0c61b50a581150387a00ae32e952a249196dc85a7fce9d495165d01"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_cards/OPTIMIZATION_MAP.md",
+      "bytes": 7896,
+      "sha256": "ae399ef736954da90a9927fb1373c6709d7fe2d7108ebc2fd5ea2faa945d60e1"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_cards/RIDGE_REGRESSION.md",
+      "bytes": 3876,
+      "sha256": "4b3ba23cc0e4c4d10d155640a676fefd9f733fada377e407ae0bf03de03f8339"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_topics/AI_PROBABILITY_AND_DECISIONS.md",
+      "bytes": 12483,
+      "sha256": "0048effa7c324799f220a63a0ba8b7fd5a2a8fce9dd6b43c90efe7b959fc13f0"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_topics/AI_SEARCH_AND_SEQUENTIAL.md",
+      "bytes": 14846,
+      "sha256": "d45e3dbc4634c3ebad489325a4e8acce58006614213fc09c26f1d3aec540a1ef"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_topics/DIMENSIONALITY_CLUSTERING_AND_EVALUATION.md",
+      "bytes": 5315,
+      "sha256": "f3f2b36785d3a1216480e8d5ba64a356b981787b35940801aa71ee3d9cb4d58c"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_topics/INDEX.md",
+      "bytes": 4966,
+      "sha256": "4d6bbc27fba5d4aababb1f4caef12cd2b5e786b138404ada9733aee40daf0e13"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_topics/NONLINEAR_MACHINE_LEARNING.md",
+      "bytes": 4888,
+      "sha256": "8b9384f4e3e29624a020dc1d493ce3ec279fa4325e98f91502b04d1ddcfa7253"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_topics/OPTIMIZATION_THEORY.md",
+      "bytes": 25786,
+      "sha256": "ab587bc479a4d1ce64c19f5e498d8a9d284ce12089bd836fb7a02422db65d481"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_topics/REGRESSION_AND_STATISTICAL_INFERENCE.md",
+      "bytes": 5293,
+      "sha256": "49be1ec22314a4a26c8f18b5a84cb6f61b782c953df3a70e319491dd59ee4913"
+    },
+    {
+      "path": ".agents/report-knowledge/research/textbook_topics/STATISTICAL_LEARNING_AND_GENERALIZATION.md",
+      "bytes": 6103,
+      "sha256": "c950b345740a1bdad22810ec2499eeba689be19bdcedcd2afccdae4558b7fd0d"
+    },
+    {
+      "path": ".agents/report-knowledge/RESEARCH_CRITIQUE_PROTOCOL.md",
+      "bytes": 1888,
+      "sha256": "616165ba0a7e68d51937af0efc2dec4ac8855379b19619219432f5feb815b033"
+    },
+    {
+      "path": ".agents/report-knowledge/SOURCE_GAPS.md",
+      "bytes": 2266,
+      "sha256": "cdd89f0a1a58d1b23ff9d3a45d79c6f737dd85b5910edf45d8dd42b6b051afe4"
+    },
+    {
+      "path": ".agents/report-knowledge/templates/NOTATION.md",
+      "bytes": 2011,
+      "sha256": "65288cc730ec8d6e6aafe5e019c78e200e67b2b3c46055928483869d97c8f194"
+    },
+    {
+      "path": ".agents/report-knowledge/templates/workflows/fusion.svg",
+      "bytes": 2859,
+      "sha256": "fe981063f3bc2a7ecf68deae731fd040d45d16e77b5a6548fe666a5ad7eb0d82"
+    },
+    {
+      "path": ".agents/report-knowledge/templates/workflows/parallel.svg",
+      "bytes": 3104,
+      "sha256": "ccf6c974962e500d2d456f77d41c3f64ebb258329a0b20421dd61b275c91ca73"
+    },
+    {
+      "path": ".agents/report-knowledge/templates/workflows/prediction-decision.svg",
+      "bytes": 2167,
+      "sha256": "75652898d7982f44ff10db2ee14400f91f7fedc00f0d13fceb73bedd6309d489"
+    },
+    {
+      "path": ".agents/report-knowledge/tests/learning-objective.test.mjs",
+      "bytes": 2625,
+      "sha256": "2290cfd313fec4c3fdf10610400d99125187eb83bec464e0359659b7af0d25e7"
+    },
+    {
+      "path": ".agents/report-knowledge/tools/abstract_audit.py",
+      "bytes": 5242,
+      "sha256": "af853469b6b220a5a515b235b88d46f81bd86942b2bbb6ea042e94d0223fc093"
+    },
+    {
+      "path": ".agents/report-knowledge/tools/paper_structure_audit.py",
+      "bytes": 10483,
+      "sha256": "99fd6143df20b40c1656cb0ed7f9e32f8ac0f2cd6188a30d2175cfdfe9451d73"
+    },
+    {
+      "path": ".agents/report-knowledge/tools/scan_handbook.py",
+      "bytes": 4703,
+      "sha256": "a9721a3a488279846538d856031bd7dcbc1664ac223a8e1e8c1fc423617a33e2"
+    },
+    {
+      "path": ".agents/REPORT_SKILLS.md",
+      "bytes": 10219,
+      "sha256": "ccefd78fdc421d9853d6f574ee6fb9d60e1751ef784b7313f7e7724ce09f5fec"
+    },
+    {
+      "path": ".agents/skills/apmcm-abstract/references/HANDBOOK_EVIDENCE.md",
+      "bytes": 2861,
+      "sha256": "4c82542d24d2bfbb55f71bdc9c60c554354c3fb697d45355dab39de20e5f9b1c"
+    },
+    {
+      "path": ".agents/skills/apmcm-abstract/SKILL.md",
+      "bytes": 3190,
+      "sha256": "0a1729e5d6e474aa152fc84187b83d9e9f5cd8bcec27ec01d9851a1483c15ea5"
+    },
+    {
+      "path": ".agents/skills/apmcm-academic-writing/SKILL.md",
+      "bytes": 1942,
+      "sha256": "767230e110a84fd33783586565178686e061f7246a3d8ab09e3dfdfc747679bc"
+    },
+    {
+      "path": ".agents/skills/apmcm-independent-review/SKILL.md",
+      "bytes": 1515,
+      "sha256": "dd36eda77d0d88cc85fde20b4904a02d86f325e9b19df6d6f73e415aba067a33"
+    },
+    {
+      "path": ".agents/skills/apmcm-model-selection/SKILL.md",
+      "bytes": 1173,
+      "sha256": "6ab92c0fda5e82ddb07348e46aeb1e876807cc1ffac505d7c12af4d81e3b8fe3"
+    },
+    {
+      "path": ".agents/skills/apmcm-model-validation/SKILL.md",
+      "bytes": 1430,
+      "sha256": "9fe81f6cc59976bdc250a17abbaec4801c4969547c1c06a940bdffe9346f91b4"
+    },
+    {
+      "path": ".agents/skills/apmcm-paper-review/SKILL.md",
+      "bytes": 1684,
+      "sha256": "8970a0a672ae474d68e136879ab828a6234ce3ce5391ddbbfa98e3078ea389e2"
+    },
+    {
+      "path": ".agents/skills/apmcm-research-philosophy/SKILL.md",
+      "bytes": 13852,
+      "sha256": "77d2017954ef8c17c8c1c8263682bf35c0669455a62acb60c0cc00d9081767cc"
+    },
+    {
+      "path": ".agents/skills/apmcm-visualization/SKILL.md",
+      "bytes": 1894,
+      "sha256": "9004f020f99c10c39f396fa9c5803725519b2a6a292ab1f257da701afd6e8f82"
+    },
+    {
+      "path": ".agents/skills/or-latex-typesetting/agents/openai.yaml",
+      "bytes": 113,
+      "sha256": "f7fce36df2de743610cc19c91fa8b9efbc63f2e5505fe0ef882722d5373c6b2d"
+    },
+    {
+      "path": ".agents/skills/or-latex-typesetting/assets/capability_fixture.tex",
+      "bytes": 9511,
+      "sha256": "5e697ff9024a3eba6ae450da18b04518da63d89dbaa8bc36be3d990146c6b4b2"
+    },
+    {
+      "path": ".agents/skills/or-latex-typesetting/assets/references.bib",
+      "bytes": 269,
+      "sha256": "b6c4a6f0aa7a4ccddbc0f4eda4d46562ac1d0bc6acc8812615094006ff5df184"
+    },
+    {
+      "path": ".agents/skills/or-latex-typesetting/references/typesetting.md",
+      "bytes": 2899,
+      "sha256": "d9fc75fc1b58767e94270ac4cf95fb9303382780017f1577d082a979f96acc52"
+    },
+    {
+      "path": ".agents/skills/or-latex-typesetting/scripts/latex_audit.py",
+      "bytes": 2249,
+      "sha256": "64006f975bc08cddfa9801f2456678191b0c6e93fbc79af1b98d71dd652a69ff"
+    },
+    {
+      "path": ".agents/skills/or-latex-typesetting/SKILL.md",
+      "bytes": 1383,
+      "sha256": "32d271c766c38b45b6f4a5ac61a8bf9230c5a7fc9812c92366d062115ac819e7"
+    },
+    {
+      "path": ".agents/skills/or-mathematical-exposition/agents/openai.yaml",
+      "bytes": 125,
+      "sha256": "aedd5273c4e09b7a50bdfe121e763ac2fffc5b85db33ae495b3da0b0b828ad57"
+    },
+    {
+      "path": ".agents/skills/or-mathematical-exposition/references/exposition.md",
+      "bytes": 1374,
+      "sha256": "a249c432c13d91a466f313a7455db8415f698f8b771d49573b5451e5d407d8eb"
+    },
+    {
+      "path": ".agents/skills/or-mathematical-exposition/SKILL.md",
+      "bytes": 1034,
+      "sha256": "99b87f21aef73ca6d705da0ab83ec501585ef4d50091746c925fa9ba5d846da8"
+    },
+    {
+      "path": ".agents/skills/or-report-final-qc/agents/openai.yaml",
+      "bytes": 109,
+      "sha256": "e1b482d43857caa251632ec3ec1558e8fc61cc9d3c224c0bd09133bb14530bbb"
+    },
+    {
+      "path": ".agents/skills/or-report-final-qc/references/release.md",
+      "bytes": 1072,
+      "sha256": "b68372d0dae5390fd449f922d446f059eae5ab27b1842b951c3243828c2ae8b5"
+    },
+    {
+      "path": ".agents/skills/or-report-final-qc/scripts/pdf_qc.py",
+      "bytes": 1524,
+      "sha256": "80b4861643f6ca606405898f373f6439eb6997955a128a7148dfb6de8b04cab7"
+    },
+    {
+      "path": ".agents/skills/or-report-final-qc/SKILL.md",
+      "bytes": 1095,
+      "sha256": "3b4efeded1f10ab3f465bb25a4bff181b533b06dc144089f48979fd5161e4a11"
+    },
+    {
+      "path": ".agents/skills/or-report-structure/agents/openai.yaml",
+      "bytes": 111,
+      "sha256": "29889eaa39e5f68aec5c47fbc20fae06fb15e51eb590d73389c51f805a7a081b"
+    },
+    {
+      "path": ".agents/skills/or-report-structure/assets/section_evidence.csv",
+      "bytes": 165,
+      "sha256": "e9093caf5d8ebe66a0f9e1d4fcff7d5f422ed3cb0a155fae1aeb649b29d3667a"
+    },
+    {
+      "path": ".agents/skills/or-report-structure/references/structure.md",
+      "bytes": 969,
+      "sha256": "9a3acf70ca6b43e7c58a4a275589aad7e36422a6995646172ad6bf4415d22b0b"
+    },
+    {
+      "path": ".agents/skills/or-report-structure/SKILL.md",
+      "bytes": 1020,
+      "sha256": "7a6db2b9a4c360373f92b9baa170449305973e87c8c9ba4f98058e990ecef11e"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/problem.yml",
+      "bytes": 1456,
+      "sha256": "c691fdb9b641cf875f4f7bfd36b44ea6842f5ca2e8c4a3f2392f8960fc159e5a"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/task.yml",
+      "bytes": 806,
+      "sha256": "c76648e9abe7cb7d5fd72dcf7e37c72be9a01cd96ca77226bd7bca1ef08c49aa"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "bytes": 668,
+      "sha256": "dae4592551bfa8a4f9d58345295af4c4e49fcdf8808552fd2995e54f59e4551b"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 2224,
+      "sha256": "57f253166d25d2c87da3d566cefc9c140892b643c0ddfd83d7408cbf674a13f0"
+    },
+    {
+      "path": "3. BUS2003_Group Assignment Guideline (4).docx",
+      "bytes": 23633,
+      "sha256": "9433d595fe7077dc1eed0569a45a1e2382e85f2ce1d29554e4c824686c7660a5"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 25419,
+      "sha256": "c6aef9931c1be35807c10e22bf85cab0f1ed0be91a24ea976fd0a55f0a6278db"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 3448,
+      "sha256": "06e4ee6603f57f8e86af68c80871d76830024e85a7fa5b1b5690b15416d78025"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 5259,
+      "sha256": "a1697935e2dc093af30660512ef2b7b8ebde2c1a320a01c624c82c97438dd9d4"
+    },
+    {
+      "path": "MCM_B_v9/build_report_v9.py",
+      "bytes": 49353,
+      "sha256": "ad374721e2953088d6218f69cc97b220ac38aef078b6c2fa86590ef168e68403"
+    },
+    {
+      "path": "MCM_B_v9/construction_v9.py",
+      "bytes": 25209,
+      "sha256": "410e75baf3b707c1bdc9ee987ea481193aa261e8a3855d8f68e56f3b1327dd3e"
+    },
+    {
+      "path": "MCM_B_v9/cost_environment_v9.py",
+      "bytes": 16614,
+      "sha256": "9004b4b28f0296e30af7ca6689ec58a39ff65b12d28780748b95ec65511b1e68"
+    },
+    {
+      "path": "MCM_B_v9/evidence/assumption_ledger_v7.json",
+      "bytes": 3602,
+      "sha256": "77abdbfcda5b331c5fa01d681ff899c90bdc939aec773a87347e084fe44d264f"
+    },
+    {
+      "path": "MCM_B_v9/evidence/cost_environment_v9_sources.json",
+      "bytes": 4727,
+      "sha256": "c27b6ccbea5bceaa2811b03dd482ff3c067077e5bebd69c86c9fe2fdd88444b7"
+    },
+    {
+      "path": "MCM_B_v9/evidence/fault_math_sources.json",
+      "bytes": 17889,
+      "sha256": "7caafe35dbfef94dfcac82fddc32cc15cadd47a0990742ec655f79356167650f"
+    },
+    {
+      "path": "MCM_B_v9/evidence/physics_sources.json",
+      "bytes": 19760,
+      "sha256": "8e6143c7934f1d84de50a410354e83b8e00bc55b11dc26220ee14a9107ff2333"
+    },
+    {
+      "path": "MCM_B_v9/evidence/physics_v8_sources.json",
+      "bytes": 6104,
+      "sha256": "06d3c4bd0219ab48fdca88066f8a8216db0f39b6d0823e2e9cb8de187792e06f"
+    },
+    {
+      "path": "MCM_B_v9/evidence/power_v9_sources.json",
+      "bytes": 1008,
+      "sha256": "7300a2a99e5bbcc3681974298c533c0dcbceb786188bc63d5a481edd2d122e14"
+    },
+    {
+      "path": "MCM_B_v9/evidence/system_cost_v8_sources.json",
+      "bytes": 1610,
+      "sha256": "ccfe3ea4c1920cf6ab8956b95b66192935de4aa7f7446fc8630abc91d57e4f31"
+    },
+    {
+      "path": "MCM_B_v9/evidence/water_sources.json",
+      "bytes": 15836,
+      "sha256": "eb72fefc70f8e9e85ecfa820a47e6e799514dd8cf1cb48ada42bf7ee3b9057b2"
+    },
+    {
+      "path": "MCM_B_v9/joint_v9.py",
+      "bytes": 30046,
+      "sha256": "3d21d64b393a9114155dafdd4400973e5f7ffc78ac40e00c26a4c19eb59f125b"
+    },
+    {
+      "path": "MCM_B_v9/MCM_B_v9_建模修订与独立验证说明.docx",
+      "bytes": 223157,
+      "sha256": "d7cabb14f22e3914a36d043a0a4280a13ebe5a85c57902e79f742dfcae543b1a"
+    },
+    {
+      "path": "MCM_B_v9/package_v9.py",
+      "bytes": 6091,
+      "sha256": "3257117c26dc75d7a7e3e361ee6a852a9eda1d4456285649d4f16b4078a26dd0"
+    },
+    {
+      "path": "MCM_B_v9/phase_audit_v9.py",
+      "bytes": 18258,
+      "sha256": "3cf3d299c310d54eb93b939f8a088c8b7326c73a2c17ef77d6837b645f3e1378"
+    },
+    {
+      "path": "MCM_B_v9/physics_v9.py",
+      "bytes": 18611,
+      "sha256": "470667e401a345caa0f34bac886a71293f807944b5ee1575f3bc6b9eaef390a8"
+    },
+    {
+      "path": "MCM_B_v9/proofs/audit_scope_v9.md",
+      "bytes": 5699,
+      "sha256": "44d27024441b7874d9b801498157c94fde1311ba854b07076a5cdfda1498b5fe"
+    },
+    {
+      "path": "MCM_B_v9/proofs/construction_v9.md",
+      "bytes": 9907,
+      "sha256": "010fd2a95443722a12c5f902713a0550a9151deb635e76eee701cfb206a7333c"
+    },
+    {
+      "path": "MCM_B_v9/proofs/cost_environment_v9.md",
+      "bytes": 6801,
+      "sha256": "77c376a13e5cd17074347d23e900201bb592b3acfb1929c137b527c6776d894b"
+    },
+    {
+      "path": "MCM_B_v9/proofs/joint_v9.md",
+      "bytes": 9826,
+      "sha256": "80b9126f925ca61f17f1a1586a8b48831bf6a78c2db0f31f0ab2630b54090a96"
+    },
+    {
+      "path": "MCM_B_v9/proofs/physics_v9.md",
+      "bytes": 9327,
+      "sha256": "9619fad8f2990d1d5ee4834282b9147271e50c597182b9b0fef82dc8d2b2e87d"
+    },
+    {
+      "path": "MCM_B_v9/proofs/sensitivity_v9.md",
+      "bytes": 4082,
+      "sha256": "a315016486ede12e5a1218b8f16e108acfe8d31a2e1f1658ffdb56bdb0ad8a83"
+    },
+    {
+      "path": "MCM_B_v9/proofs/water_v8_reference.md",
+      "bytes": 11277,
+      "sha256": "5d05daf46582f8ab4dce0c1c7f882e38dd8257f40afc7b6e1c17a460c74ea6ff"
+    },
+    {
+      "path": "MCM_B_v9/proofs/water_v9.md",
+      "bytes": 10886,
+      "sha256": "334db5e92f992ddd4fc4685bfe7fe74085dc8f8703b7dd0f7fef6ff6a2b1ab9b"
+    },
+    {
+      "path": "MCM_B_v9/README_v9.txt",
+      "bytes": 5722,
+      "sha256": "a0c15dff14f57993f15ab1e3d4eb4b8e6e1fe52e99dced9dc10398384637c742"
+    },
+    {
+      "path": "MCM_B_v9/reference/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "MCM_B_v9/reference/physics_v8.py",
+      "bytes": 23610,
+      "sha256": "255302ad87740b5111067682c203f576c657e2e92a734afa7a44b67dcd1bda22"
+    },
+    {
+      "path": "MCM_B_v9/reference/water_v8.py",
+      "bytes": 29436,
+      "sha256": "6f35029a00c039499c77389fd7ec57b0edb72ba0312e7c023ccfabd7812c54f6"
+    },
+    {
+      "path": "MCM_B_v9/registry_v9.py",
+      "bytes": 1782,
+      "sha256": "5148133225c40e5bb15996878872c3ccf46060ed38a8071e933747aae7142f7d"
+    },
+    {
+      "path": "MCM_B_v9/report_assets/construction_times_v9.png",
+      "bytes": 43943,
+      "sha256": "925ef8b327a2eab6402daa2b045fe38ce77bf3ee84e66ab472f605bfe385d1a4"
+    },
+    {
+      "path": "MCM_B_v9/report_assets/cost_time_v9.png",
+      "bytes": 72756,
+      "sha256": "ce3dc4767af48ec89db48c56bdd113e4318865a7422cf6a4108794e208e15853"
+    },
+    {
+      "path": "MCM_B_v9/report_assets/environment_v9.png",
+      "bytes": 66952,
+      "sha256": "e707844dedd252c27b1cf325075e0d3d50a6f5ab60d3218ff49313282bacb00f"
+    },
+    {
+      "path": "MCM_B_v9/requirements.txt",
+      "bytes": 42,
+      "sha256": "33b47fd69757a483f386efd17afbd8daef346ebfd18c32116c7ecd78fb440e56"
+    },
+    {
+      "path": "MCM_B_v9/results/independent_v9.json",
+      "bytes": 3660,
+      "sha256": "d7f6d97669947eefefc67448cd0451766cab529314871d0592e04d5c3f5da90d"
+    },
+    {
+      "path": "MCM_B_v9/results/physics_v9.json",
+      "bytes": 163619,
+      "sha256": "7901e28a137f04bb959e598464d79136f453d8fe711d265c24cbfc2de1798627"
+    },
+    {
+      "path": "MCM_B_v9/results/physics_v9_catalogue.csv",
+      "bytes": 4845,
+      "sha256": "14e24a1a082ee842414104a38dc23399d6891383443b3a407e112567d2b5e0b2"
+    },
+    {
+      "path": "MCM_B_v9/results/policy_summary_v9.csv",
+      "bytes": 2021980,
+      "sha256": "6b4d132ae2adc5ec863cb3a93b4f4d39ae4e90f1208fb68b80fd639c98fb574b"
+    },
+    {
+      "path": "MCM_B_v9/results/portability_verification.json",
+      "bytes": 833,
+      "sha256": "7a012cf71ba50897a7e3d9a819a9ee863ba4d62399f4714fb6b4f33204da0313"
+    },
+    {
+      "path": "MCM_B_v9/results/research_results_revision.zip",
+      "bytes": 9464910,
+      "sha256": "4742fbdd8de50df02859ef750f67dab9b681e3e19fde1162bc7868f5f3d371e3"
+    },
+    {
+      "path": "MCM_B_v9/results/run_record.json",
+      "bytes": 3407,
+      "sha256": "e15ac73c4a1f2c88b7f551f4ef6c446213e231bf8e3eacc6da2c9794a661ae89"
+    },
+    {
+      "path": "MCM_B_v9/results/sensitivity_v9.csv",
+      "bytes": 16921,
+      "sha256": "dde1b5783de2fea3e3a2f5068c274fe169448e75731420494fbf361cbafaaa84"
+    },
+    {
+      "path": "MCM_B_v9/results/water_v9.json",
+      "bytes": 480992,
+      "sha256": "fe368306c82e760da1a1e9f44fc7b0d75397485215f2f55e5510ccff18780639"
+    },
+    {
+      "path": "MCM_B_v9/run_v9.py",
+      "bytes": 3292,
+      "sha256": "38da8bdd6d051798e639a8a0ae6ed9f4cf4a06f2228dbf3acd7b4d3ed575cc93"
+    },
+    {
+      "path": "MCM_B_v9/sensitivity_v9.py",
+      "bytes": 13244,
+      "sha256": "869cc13d74bb7996b652f729f0709f22a88c01884626df159239ef7d50de6e9d"
+    },
+    {
+      "path": "MCM_B_v9/SHA256SUMS.json",
+      "bytes": 5579,
+      "sha256": "6558ffe0a531d57b7c419f67e8c27206ad7b918d4653c891e69d6d349f92faef"
+    },
+    {
+      "path": "MCM_B_v9/share_lp_check_v9.py",
+      "bytes": 7258,
+      "sha256": "f2947af63ba5986a3402b4ac3f3afb6d5b3e0feb8feba7d42dc171555241c91f"
+    },
+    {
+      "path": "MCM_B_v9/verify_v9.py",
+      "bytes": 38142,
+      "sha256": "0b7b3dc34b345300b5d52afafe779ecb43035cb68e056ff73c53a2e95f50d99f"
+    },
+    {
+      "path": "MCM_B_v9/water_v9.py",
+      "bytes": 30444,
+      "sha256": "f8d99cdff9ae55e77e508190b069502929907e6e570e6ed0929f167e6bae22a2"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/build_report_v9.py",
+      "bytes": 48876,
+      "sha256": "bfd242ff7c5233b04eb318dac0f1f1300d12603bf9daccc08a05a65e32feaaf4"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/construction_v9.py",
+      "bytes": 24784,
+      "sha256": "fcd1ace9db8d5bc0dd75fe8260a5ea8ef6df846f3214f5c8647012a98ed23008"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/cost_environment_v9.py",
+      "bytes": 16354,
+      "sha256": "c4ebf057863cc61e5ba35954143efb51d228c9f389c8f586456aa3a3d2659341"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/evidence/2026_MCM_Problem_B.pdf",
+      "bytes": 236380,
+      "sha256": "bbb6efb682e2d4a3cfb4a4170adfdd9184c294f549e03c7ed415dd819bb827ca"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/evidence/assumption_ledger_v7.json",
+      "bytes": 3512,
+      "sha256": "ee05ee82b30d7c0c206a110652b9c778b8ba5800c754d039ac79c9cdbb69a34c"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/evidence/cost_environment_v9_sources.json",
+      "bytes": 4655,
+      "sha256": "561c5a50ceea48672dcf8785ec57f5d1872567f1556f32c14d116e4b5e0689b9"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/evidence/fault_math_sources.json",
+      "bytes": 17527,
+      "sha256": "6aeed7958d94c793cc72c58b3c16ec87cc4cb000842168f415a7f53042a82d28"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/evidence/physics_sources.json",
+      "bytes": 19299,
+      "sha256": "59e8c2017649c4244a040df67f2df61607f28a91c5210c87e3e91022fcd91a49"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/evidence/physics_v8_sources.json",
+      "bytes": 6018,
+      "sha256": "90b64457c6f0a61d53a987343408d5551ed963a5a4cdc3bedcf98670fe92a5b6"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/evidence/power_v9_sources.json",
+      "bytes": 992,
+      "sha256": "24eea00575a85312acf369aca6c9c2fac18bd1f04fe079c5e1c7b6c066da9e70"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/evidence/system_cost_v8_sources.json",
+      "bytes": 1585,
+      "sha256": "44f729aa40cdc8606f99ae4aeafc09edf56adf4c8e840cf181b071e717db23a1"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/evidence/water_sources.json",
+      "bytes": 15438,
+      "sha256": "87daff1bf4250df2130f584aca491cd0f07379dfd944f080e44255b1b2ad26b7"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/joint_v9.py",
+      "bytes": 29603,
+      "sha256": "00c7c12ca3608ed1487d0c958fdc487dde89fe903eac2515ec558cf54d56f789"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/MCM_B_v9_建模修订与独立验证说明.docx",
+      "bytes": 223157,
+      "sha256": "d7cabb14f22e3914a36d043a0a4280a13ebe5a85c57902e79f742dfcae543b1a"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/package_v9.py",
+      "bytes": 5948,
+      "sha256": "ac5a26ce8f376f08e52510cfc2dda639a47c04dd384e01d8d8d0203fa723e88e"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/phase_audit_v9.py",
+      "bytes": 17982,
+      "sha256": "54297a401f5dba2b1dbbd4cbbbb728b2c9a457c1ea73c3a599b9da5f35d54ac7"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/physics_v9.py",
+      "bytes": 18325,
+      "sha256": "e15bd74477baaaa1d5d5524fe1b43dc17518c0bfc2499f32c6ad1847e90c62f2"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/proofs/audit_scope_v9.md",
+      "bytes": 5607,
+      "sha256": "34d6845dc902e69bd7b7fbd61af02bcc1ba3e4f444f5f763073cb9e0c3c0248e"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/proofs/construction_v9.md",
+      "bytes": 9720,
+      "sha256": "4f48480acd17831951acb1c8de3d1daadcb3979b76acc6febc2ad487949de5b7"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/proofs/cost_environment_v9.md",
+      "bytes": 6703,
+      "sha256": "fdacf30a3b8b96c605c6426b117c71e4c92ae00e69c591babca26e2c3bdcedce"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/proofs/joint_v9.md",
+      "bytes": 9681,
+      "sha256": "1823d2c195757b903c316d1fea7dc9dded964e0aeeae8e66d9e6f2375eb01096"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/proofs/physics_v9.md",
+      "bytes": 9172,
+      "sha256": "7e7633fa0329592f51f84da1c57e26c485e15f3650fd93228841380880cda354"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/proofs/sensitivity_v9.md",
+      "bytes": 4053,
+      "sha256": "5b6a4fd817b90cc4faa88e20a9507771bf61a57c286468f677dbff27eb36192c"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/proofs/water_v8_reference.md",
+      "bytes": 11071,
+      "sha256": "d7f05d2ce710c12c0a62b77e6d689b0dca4f1deca9e7e7721e9f01743aa3f1c1"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/proofs/water_v9.md",
+      "bytes": 10751,
+      "sha256": "80dcca63793cb39be67aa9a07b3b2060a14b5ff9b45736dee1e981770168788f"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/README_v9.txt",
+      "bytes": 5649,
+      "sha256": "34bcea7f9d89046bf50e7c0650e04af94432610b88114d454235735b8b5099f8"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/reference/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/reference/physics_v8.py",
+      "bytes": 23213,
+      "sha256": "29a12fb250ac78b366947b5f76c1c0289c24fe0cd8d2dbf4133c0f43159ac14d"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/reference/water_v8.py",
+      "bytes": 28965,
+      "sha256": "397270fad79105e69cf0a4080324b14990b4b3fdb0f641ab63a9a52cf916018c"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/registry_v9.py",
+      "bytes": 1742,
+      "sha256": "874e8a112aa2c64f5fcb7443eb42291b06da4485442a33b94e581bc0b952642b"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/report_assets/construction_times_v9.png",
+      "bytes": 43943,
+      "sha256": "925ef8b327a2eab6402daa2b045fe38ce77bf3ee84e66ab472f605bfe385d1a4"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/report_assets/cost_time_v9.png",
+      "bytes": 72756,
+      "sha256": "ce3dc4767af48ec89db48c56bdd113e4318865a7422cf6a4108794e208e15853"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/report_assets/environment_v9.png",
+      "bytes": 66952,
+      "sha256": "e707844dedd252c27b1cf325075e0d3d50a6f5ab60d3218ff49313282bacb00f"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/requirements.txt",
+      "bytes": 39,
+      "sha256": "7accabe827ac0ba6d43f84edf435fe47371f054e5be69c562963b12f4170d26d"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/document_qa_v9.json",
+      "bytes": 346,
+      "sha256": "c86ecbaec3a3cc7e8f4ea10f3927740d35aed4542afaf731d4b258bd14ca2022"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/independent_audit_stdout.txt",
+      "bytes": 3264,
+      "sha256": "037ff9c55f8c82c6a6ac24ea468284a3989650b485deae1489bdf530086b50ee"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/independent_v9.json",
+      "bytes": 3660,
+      "sha256": "d7f6d97669947eefefc67448cd0451766cab529314871d0592e04d5c3f5da90d"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/joint_stdout.txt",
+      "bytes": 1696,
+      "sha256": "7288c2c2815c1c85c89a639acb05ce2e88f935026d0b0d3e4584af23dc215e65"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/joint_v9.json",
+      "bytes": 67332577,
+      "sha256": "1623a6a2955e85feb824dc3e2a293788391bc94b0f21842c96fc05bcea0694c2"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/phases_v9.json",
+      "bytes": 45532268,
+      "sha256": "eda270d2650f3e653089850ca17dc3c33f2dd7f430554c37a4c8415963bb586e"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/physics_v9.json",
+      "bytes": 163619,
+      "sha256": "7901e28a137f04bb959e598464d79136f453d8fe711d265c24cbfc2de1798627"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/physics_v9_catalogue.csv",
+      "bytes": 4845,
+      "sha256": "14e24a1a082ee842414104a38dc23399d6891383443b3a407e112567d2b5e0b2"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/policy_summary_v9.csv",
+      "bytes": 2021980,
+      "sha256": "6b4d132ae2adc5ec863cb3a93b4f4d39ae4e90f1208fb68b80fd639c98fb574b"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/policy_summary_v9.xlsx",
+      "bytes": 1041233,
+      "sha256": "7a62a1380e3abf442dca38c50e971ef7a237f8787a9bdff1f62c27b080bf4c4f"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/portability_verification.json",
+      "bytes": 810,
+      "sha256": "9bc020e7901a8ca7730ca4a97540b21e8e89fdb754cb27091e83868d41a89a9d"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/run_record.json",
+      "bytes": 3407,
+      "sha256": "e15ac73c4a1f2c88b7f551f4ef6c446213e231bf8e3eacc6da2c9794a661ae89"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/run_stdout.txt",
+      "bytes": 6372,
+      "sha256": "cb4f2e78fcae1ae6ca1bb928025e1cdf2a174d9220c9ac82a3073d21b8e95992"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/sensitivity_phases_v9.json",
+      "bytes": 12767498,
+      "sha256": "1c634c83ceec2a8cf09e743f418fcb18cda8027515d41ab358cf1f0286340ead"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/sensitivity_stdout.txt",
+      "bytes": 303,
+      "sha256": "b08d2ff0ebb678026865d235b7e7071721d15decc8c64bbd5e78c3c7cb3a9d3a"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/sensitivity_v9.csv",
+      "bytes": 16921,
+      "sha256": "dde1b5783de2fea3e3a2f5068c274fe169448e75731420494fbf361cbafaaa84"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/sensitivity_v9.json",
+      "bytes": 28258364,
+      "sha256": "ce05fb9ae4d5a180abe6ab1e116d1594b384db04f5efcfcbea897f93c7588bd4"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/results/water_v9.json",
+      "bytes": 480992,
+      "sha256": "fe368306c82e760da1a1e9f44fc7b0d75397485215f2f55e5510ccff18780639"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/run_v9.py",
+      "bytes": 3211,
+      "sha256": "d58b2f51d6108fdf04393c445760aee62d40f069e23191f4f9e1881200dbe298"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/sensitivity_v9.py",
+      "bytes": 13040,
+      "sha256": "790dd514b05f5c195cdcc91a40a942cc16daafdf45d00380325d77421fd1038a"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/SHA256SUMS.json",
+      "bytes": 5579,
+      "sha256": "6558ffe0a531d57b7c419f67e8c27206ad7b918d4653c891e69d6d349f92faef"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/share_lp_check_v9.py",
+      "bytes": 7098,
+      "sha256": "28921f411b8ef05c0896414d147c4a02ede920b1ee011230ae4b55ca53d6c846"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/verify_v9.py",
+      "bytes": 37541,
+      "sha256": "4652c12163e283c29fc797de46224d4f55af1a69714c78e052c385c4f3f440e9"
+    },
+    {
+      "path": "MCM_B_v9_建模/MCM_B_v9/water_v9.py",
+      "bytes": 29947,
+      "sha256": "74a4691eb41c75a8350de259e15caee3a69f077da49d80ece043f2698a247e0d"
+    },
+    {
+      "path": "MCM_B_v9_编程组/ai_ledger/ledger.json",
+      "bytes": 8618,
+      "sha256": "50729d8a626383917a9b5d411c7efbbcd3613dfa1431c5c59d264a70ef527873"
+    },
+    {
+      "path": "MCM_B_v9_编程组/build_report_v9.py",
+      "bytes": 49353,
+      "sha256": "ad374721e2953088d6218f69cc97b220ac38aef078b6c2fa86590ef168e68403"
+    },
+    {
+      "path": "MCM_B_v9_编程组/construction_v9.py",
+      "bytes": 23159,
+      "sha256": "f27ee01041c4f35b3f16a90af18e180b856af850a375d85bab99c272d312d79a"
+    },
+    {
+      "path": "MCM_B_v9_编程组/cost_environment_v9.py",
+      "bytes": 16614,
+      "sha256": "9004b4b28f0296e30af7ca6689ec58a39ff65b12d28780748b95ec65511b1e68"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence/assumption_ledger_v7.json",
+      "bytes": 3602,
+      "sha256": "77abdbfcda5b331c5fa01d681ff899c90bdc939aec773a87347e084fe44d264f"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence/cost_environment_v9_sources.json",
+      "bytes": 4727,
+      "sha256": "c27b6ccbea5bceaa2811b03dd482ff3c067077e5bebd69c86c9fe2fdd88444b7"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence/fault_math_sources.json",
+      "bytes": 17889,
+      "sha256": "7caafe35dbfef94dfcac82fddc32cc15cadd47a0990742ec655f79356167650f"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence/physics_sources.json",
+      "bytes": 19760,
+      "sha256": "8e6143c7934f1d84de50a410354e83b8e00bc55b11dc26220ee14a9107ff2333"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence/physics_v8_sources.json",
+      "bytes": 6104,
+      "sha256": "06d3c4bd0219ab48fdca88066f8a8216db0f39b6d0823e2e9cb8de187792e06f"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence/power_v9_sources.json",
+      "bytes": 1008,
+      "sha256": "7300a2a99e5bbcc3681974298c533c0dcbceb786188bc63d5a481edd2d122e14"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence/system_cost_v8_sources.json",
+      "bytes": 1610,
+      "sha256": "ccfe3ea4c1920cf6ab8956b95b66192935de4aa7f7446fc8630abc91d57e4f31"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence/water_sources.json",
+      "bytes": 15836,
+      "sha256": "eb72fefc70f8e9e85ecfa820a47e6e799514dd8cf1cb48ada42bf7ee3b9057b2"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence_chain/evidence.json",
+      "bytes": 58583,
+      "sha256": "0c3e59a85f7b67102213f7316050e65b0d2bde23c3fb6ec78c677b36bef275ff"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence_chain/P2_技术复核.json",
+      "bytes": 1290,
+      "sha256": "9da662943eec939eac478048dbef67e9bed8fff079324e027bd968b2374264ce"
+    },
+    {
+      "path": "MCM_B_v9_编程组/evidence_chain/P2_补充分析复核.json",
+      "bytes": 899,
+      "sha256": "554ae51773472492050a4b524ff0794406eacd02ae176dd610ac510f2bc3c348"
+    },
+    {
+      "path": "MCM_B_v9_编程组/fault_attribution_v9.py",
+      "bytes": 5566,
+      "sha256": "d48fcdeef5d0a97eb4cd85e8b70185787bbae09db142dafdb4c11b6c2d119aa8"
+    },
+    {
+      "path": "MCM_B_v9_编程组/figures/process_q3_water_preposition.png",
+      "bytes": 83267,
+      "sha256": "4df36143cbe72994484dd3916993693efdb576723fdceccac27b9eca3ca15875"
+    },
+    {
+      "path": "MCM_B_v9_编程组/figures/process_q3_water_preposition.svg",
+      "bytes": 13220,
+      "sha256": "2d7e84334c9a52a037d099b9f05edd51cecfc635b2f2f453cdaf20388f00329f"
+    },
+    {
+      "path": "MCM_B_v9_编程组/figures/raw_q2_declared_fault_budgets.png",
+      "bytes": 59609,
+      "sha256": "f31624834e2569d27ae8166e4a634127b9a6a5939a08e62b638bd61782985cb9"
+    },
+    {
+      "path": "MCM_B_v9_编程组/figures/raw_q2_declared_fault_budgets.svg",
+      "bytes": 9296,
+      "sha256": "9ebd8a8eb370e6fc46c2b36059a76b2116b20d9fa847042e102bbcd33a7d1f1f"
+    },
+    {
+      "path": "MCM_B_v9_编程组/figures/result_q1_construction_bounds.png",
+      "bytes": 70385,
+      "sha256": "c2c2a6c37e0e3b87846a822adf9cc0f7b430a50e0bb140fa259b249af7667097"
+    },
+    {
+      "path": "MCM_B_v9_编程组/figures/result_q1_construction_bounds.svg",
+      "bytes": 11612,
+      "sha256": "b7406a05f2fd002d31fed0d6e38f46d9f5e8d8bad4c0fcf723c8abc2761d770c"
+    },
+    {
+      "path": "MCM_B_v9_编程组/figures/result_q4_emissions_budget_frontier.png",
+      "bytes": 87647,
+      "sha256": "13b6fd53123444d82ff4a148ee1d4e0022ef1a11450450bccedbae4acb393bab"
+    },
+    {
+      "path": "MCM_B_v9_编程组/figures/result_q4_emissions_budget_frontier.svg",
+      "bytes": 332096,
+      "sha256": "8aff3baed5d441da62f243df4a87282408729f4367e966b1310701ca933c7e96"
+    },
+    {
+      "path": "MCM_B_v9_编程组/figures/result_q5_habitation_budget_frontier.png",
+      "bytes": 95449,
+      "sha256": "2cbfcf201ca9e8f7999b5f2e1506d1d5b251eb212aaeb0682e840e62edab63b0"
+    },
+    {
+      "path": "MCM_B_v9_编程组/figures/result_q5_habitation_budget_frontier.svg",
+      "bytes": 332729,
+      "sha256": "70f3c744ec6750a836471cd1645660213d2b1f8d701c24021b4c69d5fd808edd"
+    },
+    {
+      "path": "MCM_B_v9_编程组/joint_screening_v9.py",
+      "bytes": 5724,
+      "sha256": "326d77a82bdffd89c10308dcd039cf1f21d959b0d9701d4746445e42c5c5dfbc"
+    },
+    {
+      "path": "MCM_B_v9_编程组/joint_v9.py",
+      "bytes": 28490,
+      "sha256": "bcf0d3a9507180751a2ef98f0c18cde61c9a06c76d5348883c13e9ec7261d617"
+    },
+    {
+      "path": "MCM_B_v9_编程组/MCM_B_v9_建模修订与独立验证说明.docx",
+      "bytes": 223157,
+      "sha256": "d7cabb14f22e3914a36d043a0a4280a13ebe5a85c57902e79f742dfcae543b1a"
+    },
+    {
+      "path": "MCM_B_v9_编程组/package_v9.py",
+      "bytes": 6091,
+      "sha256": "3257117c26dc75d7a7e3e361ee6a852a9eda1d4456285649d4f16b4078a26dd0"
+    },
+    {
+      "path": "MCM_B_v9_编程组/phase_audit_v9.py",
+      "bytes": 18258,
+      "sha256": "3cf3d299c310d54eb93b939f8a088c8b7326c73a2c17ef77d6837b645f3e1378"
+    },
+    {
+      "path": "MCM_B_v9_编程组/physics_v9.py",
+      "bytes": 18611,
+      "sha256": "470667e401a345caa0f34bac886a71293f807944b5ee1575f3bc6b9eaef390a8"
+    },
+    {
+      "path": "MCM_B_v9_编程组/plot_handoff.py",
+      "bytes": 7071,
+      "sha256": "a48347fe02ddf72ef85d1c5fea49c41dbb83aa71774f87ba91b192e93a648e7d"
+    },
+    {
+      "path": "MCM_B_v9_编程组/programming_handoff.py",
+      "bytes": 14748,
+      "sha256": "c4d5fe90389ccd89021843ab068fb7b79785407cc02bc73f1f917351f1f8c012"
+    },
+    {
+      "path": "MCM_B_v9_编程组/proofs/audit_scope_v9.md",
+      "bytes": 5699,
+      "sha256": "44d27024441b7874d9b801498157c94fde1311ba854b07076a5cdfda1498b5fe"
+    },
+    {
+      "path": "MCM_B_v9_编程组/proofs/construction_v9.md",
+      "bytes": 9451,
+      "sha256": "0200c39a5468c791f079eef3aafd28b174fb65a6899e6ae356e22cf8a6f26b69"
+    },
+    {
+      "path": "MCM_B_v9_编程组/proofs/cost_environment_v9.md",
+      "bytes": 6801,
+      "sha256": "77c376a13e5cd17074347d23e900201bb592b3acfb1929c137b527c6776d894b"
+    },
+    {
+      "path": "MCM_B_v9_编程组/proofs/joint_v9.md",
+      "bytes": 9826,
+      "sha256": "80b9126f925ca61f17f1a1586a8b48831bf6a78c2db0f31f0ab2630b54090a96"
+    },
+    {
+      "path": "MCM_B_v9_编程组/proofs/physics_v9.md",
+      "bytes": 9327,
+      "sha256": "9619fad8f2990d1d5ee4834282b9147271e50c597182b9b0fef82dc8d2b2e87d"
+    },
+    {
+      "path": "MCM_B_v9_编程组/proofs/sensitivity_v9.md",
+      "bytes": 4082,
+      "sha256": "a315016486ede12e5a1218b8f16e108acfe8d31a2e1f1658ffdb56bdb0ad8a83"
+    },
+    {
+      "path": "MCM_B_v9_编程组/proofs/water_v8_reference.md",
+      "bytes": 11277,
+      "sha256": "5d05daf46582f8ab4dce0c1c7f882e38dd8257f40afc7b6e1c17a460c74ea6ff"
+    },
+    {
+      "path": "MCM_B_v9_编程组/proofs/water_v9.md",
+      "bytes": 10886,
+      "sha256": "334db5e92f992ddd4fc4685bfe7fe74085dc8f8703b7dd0f7fef6ff6a2b1ab9b"
+    },
+    {
+      "path": "MCM_B_v9_编程组/README_v9.txt",
+      "bytes": 4786,
+      "sha256": "e4d302052ca668d2596bc9aaec6c10d2b4deeee3d139a0794ff877b816d2f3e1"
+    },
+    {
+      "path": "MCM_B_v9_编程组/reference/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "MCM_B_v9_编程组/reference/physics_v8.py",
+      "bytes": 23610,
+      "sha256": "255302ad87740b5111067682c203f576c657e2e92a734afa7a44b67dcd1bda22"
+    },
+    {
+      "path": "MCM_B_v9_编程组/reference/water_v8.py",
+      "bytes": 29436,
+      "sha256": "6f35029a00c039499c77389fd7ec57b0edb72ba0312e7c023ccfabd7812c54f6"
+    },
+    {
+      "path": "MCM_B_v9_编程组/registry_v9.py",
+      "bytes": 1782,
+      "sha256": "5148133225c40e5bb15996878872c3ccf46060ed38a8071e933747aae7142f7d"
+    },
+    {
+      "path": "MCM_B_v9_编程组/requirements.txt",
+      "bytes": 42,
+      "sha256": "33b47fd69757a483f386efd17afbd8daef346ebfd18c32116c7ecd78fb440e56"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/archive_comparison.json",
+      "bytes": 4610,
+      "sha256": "42ff8b74477adb9b494bd017fb182334e0bcee54102b9fd1c822f1253c0d4fe9"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/core_certificates_v9.zip",
+      "bytes": 7010274,
+      "sha256": "6187c0f6fbee98dbde5c81f7432a86c4e947d34f6cc8916fb0e4a8660580bff5"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/independent_v9.json",
+      "bytes": 3660,
+      "sha256": "d7f6d97669947eefefc67448cd0451766cab529314871d0592e04d5c3f5da90d"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/physics_v9.json",
+      "bytes": 163610,
+      "sha256": "cf8dea29853dac204b7cf030ddc3d95e9e3263ec6537d130842e23bd7e5f0e8d"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/physics_v9_catalogue.csv",
+      "bytes": 4845,
+      "sha256": "14e24a1a082ee842414104a38dc23399d6891383443b3a407e112567d2b5e0b2"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/policy_summary_v9.csv",
+      "bytes": 2021980,
+      "sha256": "6b4d132ae2adc5ec863cb3a93b4f4d39ae4e90f1208fb68b80fd639c98fb574b"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/programming_smoke.json",
+      "bytes": 1305,
+      "sha256": "348446d417d34e13a232353355b405d4ba30f78b508a6be5f671b18b569a84e1"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/programming_table_profile.json",
+      "bytes": 9938,
+      "sha256": "f8467e2f169b2043a7e8cea19bd07965301f35cc21c7367fcc50047016940025"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/run_record.json",
+      "bytes": 3175,
+      "sha256": "b344f5b0c63fa00e87e876427c4456e2d02684a63a20a322fe18f5559f65a508"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/sensitivity_phases_v9.json",
+      "bytes": 12767498,
+      "sha256": "1c634c83ceec2a8cf09e743f418fcb18cda8027515d41ab358cf1f0286340ead"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/sensitivity_v9.csv",
+      "bytes": 16921,
+      "sha256": "dde1b5783de2fea3e3a2f5068c274fe169448e75731420494fbf361cbafaaa84"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/sensitivity_v9.json",
+      "bytes": 27961424,
+      "sha256": "f105a60d9d461108b638daaa915e86b1120820d9306ba3588780ef131021b073"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/supplemental/q2_fault_attribution.csv",
+      "bytes": 4187,
+      "sha256": "a178aa9cba4904e9793df2f5af1acfbfb6065815443107dba06b7223806f50db"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/supplemental/q4_q5_joint_screening.csv",
+      "bytes": 13377,
+      "sha256": "4f4f1361f8c8f7911daaafb8ef545016fe6d72bf8731981d2db812ab257f0a7c"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/supplemental/q4_q5_joint_screening_custom.csv",
+      "bytes": 867,
+      "sha256": "f5e239f4635c2adc81afb4efa75f280dc4f3551e659d2e253676e35239c79a40"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/supplemental/verification.json",
+      "bytes": 496,
+      "sha256": "442cbb335102a836b2e97f77598d3a9fbf333719877b3689cbfb3108cfb0f7d1"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/supplemental/复现清单.json",
+      "bytes": 5111,
+      "sha256": "0fb8c337fc88a97e5bcea486cdc4ff788de8b6e0755f9fa95d6f0d657f95abba"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/water_v9.json",
+      "bytes": 475550,
+      "sha256": "ced30110971808472e83c0bc2aa9287de14f231522ad88715e53663a82bfa392"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/复现清单.json",
+      "bytes": 10735,
+      "sha256": "b6bddc54872e195bc6883bb106529aa4222023dca6b3d6dbf28e1a2bc7de77b2"
+    },
+    {
+      "path": "MCM_B_v9_编程组/results/论文组结果表.csv",
+      "bytes": 16610,
+      "sha256": "cc2964129a31bf9dfede9e5beba3202528ddc6bdbf25423e9aba28e5a7571778"
+    },
+    {
+      "path": "MCM_B_v9_编程组/run_v9.py",
+      "bytes": 3246,
+      "sha256": "2de0ede640174c9054ed71f4a998ce246458bbb1be110cf9db6f3bcd2bc5518c"
+    },
+    {
+      "path": "MCM_B_v9_编程组/sensitivity_v9.py",
+      "bytes": 13244,
+      "sha256": "869cc13d74bb7996b652f729f0709f22a88c01884626df159239ef7d50de6e9d"
+    },
+    {
+      "path": "MCM_B_v9_编程组/utils/plot_style.py",
+      "bytes": 17654,
+      "sha256": "e9fa501fe72ff89b913e1f777e0b5925a118b95b9d324288c59e906f27592b9a"
+    },
+    {
+      "path": "MCM_B_v9_编程组/utils/supplemental_io.py",
+      "bytes": 1576,
+      "sha256": "5f417350ca3d9e86cc7c8893ec1347194783ed256558920d42ab29b423d70433"
+    },
+    {
+      "path": "MCM_B_v9_编程组/verify_v9.py",
+      "bytes": 38142,
+      "sha256": "0b7b3dc34b345300b5d52afafe779ecb43035cb68e056ff73c53a2e95f50d99f"
+    },
+    {
+      "path": "MCM_B_v9_编程组/water_v9.py",
+      "bytes": 29119,
+      "sha256": "e16f90156135a5c3c71929c9085690efc87c1835126a94e2eb18d90473df1f4a"
+    },
+    {
+      "path": "MCM_B_v9_编程组/使用指南.md",
+      "bytes": 6431,
+      "sha256": "c89ebf4c80ed88b2834e2d064a51721284aa68c933f4ecb0b902c13b3c229e52"
+    },
+    {
+      "path": "MCM_B_v9_编程组/报告核心代码摘录.md",
+      "bytes": 6068,
+      "sha256": "53f5cbf2966f6c73b266a5b38f82e94b9ff6e1930b8e0752b116af388c3339f7"
+    },
+    {
+      "path": "MCM_B_v9_编程组/编程交接.md",
+      "bytes": 7870,
+      "sha256": "9b56d66836f7153cf8a67382aff471c49ad1103b14b04c4508a27ad491b37042"
+    },
+    {
+      "path": "PROGRESS.md",
+      "bytes": 13135,
+      "sha256": "f5582587188dd972eb1a6f444731112470123bded03519363ab14619faf788cd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4633,
+      "sha256": "f97c910a10efe3c676fc0d1ae39d7724f709ee3e67298902ad7b9ae44b0c430a"
+    },
+    {
+      "path": "references/mcm_outstanding_papers/.gitignore",
+      "bytes": 122,
+      "sha256": "88b9c9fe790b6395e8a23730b740be0f1e380455dc83619d911ebab768976a2e"
+    },
+    {
+      "path": "references/mcm_outstanding_papers/INDEX.md",
+      "bytes": 18895,
+      "sha256": "79175d82ae91e8cfe77dd01449f949d92ec647b1ba769dc13b47085a69da88dd"
+    },
+    {
+      "path": "references/mcm_outstanding_papers/PAPER_REVIEW.md",
+      "bytes": 55202,
+      "sha256": "336cbc482a8c6032b0a4631f4502335eb6a37ca7e420f4e8dcd1ee23f5b18631"
+    },
+    {
+      "path": "references/mcm_outstanding_papers/REPORT_RESTRUCTURE_PLAN.md",
+      "bytes": 15364,
+      "sha256": "063036ec2e65662fe189dfafd922c2aca5d5556701b5c29be4025ac81a0688c6"
+    },
+    {
+      "path": "references/mcm_outstanding_papers/VISUALIZATION_GUIDELINES.md",
+      "bytes": 8949,
+      "sha256": "98b95403402f59e5811b046694f0f1554b6cb45c8fb7509c4e483fe8f98d2b24"
+    },
+    {
+      "path": "references/mcm_outstanding_papers/WRITING_GUIDELINES.md",
+      "bytes": 10636,
+      "sha256": "c1b7365219b24062474fad1bae8a0bbda66bbd612573b346d5ade7966b10464d"
+    },
+    {
+      "path": "report.1docx.docx",
+      "bytes": 1524415,
+      "sha256": "6c3e62ed0b615bc25b32da3776e3a624dea915206cbf65091ee66875095c045a"
+    },
+    {
+      "path": "review/00_github_setup.md",
+      "bytes": 15280,
+      "sha256": "e1e28eb3072fbf7e445c0174e72d02c98fb628cf0ff88e24f265a80bf2bf693d"
+    },
+    {
+      "path": "review/01_model_audit.md",
+      "bytes": 3131,
+      "sha256": "62e4effddb80ca86c4a2f3e4f38cc4e976f83de4ac6f1a79edaa6f63aed84092"
+    },
+    {
+      "path": "review/02_code_audit.md",
+      "bytes": 3056,
+      "sha256": "85d67b8fb8aeab2d5fc61839a92ede953cfa5b69228e40db9111fd3bdcfa1316"
+    },
+    {
+      "path": "review/03_results_audit.md",
+      "bytes": 3193,
+      "sha256": "f6d7743d10713090b62e014a3538a0a90ff67b4dd4a37e24644d69794a5d1da7"
+    },
+    {
+      "path": "review/04_paper_audit.md",
+      "bytes": 4953,
+      "sha256": "be70add3ba2a09a72bf9474155abe8862d7698defa612cb714915b8685908f6e"
+    },
+    {
+      "path": "review/05_consistency_matrix.md",
+      "bytes": 2961,
+      "sha256": "d74108ac9745bbbb11f54504e1692fc2deef6a821a0eee2a9cb643c26a5e6d98"
+    },
+    {
+      "path": "review/06_rubric_assessment.md",
+      "bytes": 2344,
+      "sha256": "1010459d0115ea40b947a72af4a37c609fe336a379f0751b5e07c3fc0d718076"
+    },
+    {
+      "path": "review/07_master_audit_report.md",
+      "bytes": 4678,
+      "sha256": "c48500eec20d1ffa6e7c70d5ac56160ea14c2f07cdb90c4921fd22253279301c"
+    },
+    {
+      "path": "review/baseline/core_index.json",
+      "bytes": 14980,
+      "sha256": "9c8aededf9c250ef95b8d173a37ce1d86af18cd987fe252119a85ad4545e80f4"
+    },
+    {
+      "path": "review/baseline/coverage.md",
+      "bytes": 4833,
+      "sha256": "ea0f9fa7588c27fcb4a33469c272dfea8b694637546388565427ca6af914e4b3"
+    },
+    {
+      "path": "review/baseline/phase1_upload_scope.md",
+      "bytes": 12691,
+      "sha256": "56d442b74514ae1f4e6e4bdc7877d72681ab8a70eb3df077f9ca2056a4b41959"
+    },
+    {
+      "path": "review/baseline/restore_large_results.py",
+      "bytes": 2005,
+      "sha256": "a70bd51cf1a5e33e996f7e5ad853948691ddb817ef7104b94a7882485699d853"
+    },
+    {
+      "path": "review/baseline/skill_environment_summary.md",
+      "bytes": 1221,
+      "sha256": "92a1acf3b2e52f7a5f310a681da6576f190f1efafb956069114c686cf2d6da7e"
+    },
+    {
+      "path": "review/checks/independent_checks.py",
+      "bytes": 4236,
+      "sha256": "196c7061edbc6ad285e5eeafa5c2e96b777176b7fb4df5413c8927a1f2cd92c2"
+    },
+    {
+      "path": "review/checks/restore_latest_results.py",
+      "bytes": 1289,
+      "sha256": "5cd5d6da8a5a9d76795986c2e5683a255dd07eb84dcd4a1885d488287a0f8acc"
+    },
+    {
+      "path": "review/github_setup/tasks.json",
+      "bytes": 7353,
+      "sha256": "1135c475d3f97e33bb2f5781b6d0c4e4632e8f419728f55dd28283709b24bdc5"
+    },
+    {
+      "path": "review/github_setup/upload_preflight.py",
+      "bytes": 4586,
+      "sha256": "60bc6ebdee08b5f1a902bddf936fcd77808a97a964ab42945a0e28fd307e2dee"
+    },
+    {
+      "path": "review/huawei/2026-11-28-report-sync/Lunar_Colony_Report_With_Comments (1).docx",
+      "bytes": 1526211,
+      "sha256": "411057713df8376a6f4d5759ec9787535186c2fb322754e162411827b701539d"
+    },
+    {
+      "path": "review/huawei/2026-11-28-report-sync/report.1docx.docx",
+      "bytes": 1525879,
+      "sha256": "9fa504468ba43e0f48400b482a03b5410c95937748f0bc4b0c764949ef8ff085"
+    },
+    {
+      "path": "review/huawei/2026-11-28-report-sync/差异文档-Lunar_Colony_Report_With_Comments (1).docx",
+      "bytes": 1530605,
+      "sha256": "721ae490e9a7a53f30c8079f645fa78cbbfc3bdd4f98ce3dcb2bd48007072875"
+    },
+    {
+      "path": "review/latest_research_manifest.csv",
+      "bytes": 15033,
+      "sha256": "f16fb8f9782300fb66f6e9671b30d4b5a2215ff0426998a4297eb211968bc0c0"
+    },
+    {
+      "path": "review/latest_sync_report.md",
+      "bytes": 9756,
+      "sha256": "e0e65532de4cb0f90412f997ce782df6b8b5fb38e8df6941bfdba1ae688be71f"
+    },
+    {
+      "path": "review/latest_validation_summary.json",
+      "bytes": 5917,
+      "sha256": "0b7b140652d0722c2fe696b8ff50067cc20506d385094f85ce0fe22ba11abba0"
+    },
+    {
+      "path": "review/main_merge_check.md",
+      "bytes": 2156,
+      "sha256": "b613e8226a6c71edb0c1e5c1fcf1844092fb6b1e104542d43cd704ff8280c744"
+    },
+    {
+      "path": "review/programming_version_diff.md",
+      "bytes": 3016,
+      "sha256": "9a76a2bc7be903794544b12842c1991be019113e08507d574caf7046b08f2f95"
+    },
+    {
+      "path": "review/reference_check.md",
+      "bytes": 1773,
+      "sha256": "9fa6445f5e18773d4aa69eeb8e2c4a389520375303e7117fe381eb5911326e2b"
+    },
+    {
+      "path": "review/report_completion_roadmap.md",
+      "bytes": 1642,
+      "sha256": "1efe1c28d2d198ff92be77aef403bda1283573f77793338ecd621f7e0e1b1b30"
+    },
+    {
+      "path": "review/report_review_matrix.csv",
+      "bytes": 6638,
+      "sha256": "b882cf41d065a66f5409c710430da351c63048aafb6fb6a1db0df87445210fdb"
+    },
+    {
+      "path": "review/report_review_matrix.md",
+      "bytes": 6761,
+      "sha256": "2eae1d8223127a499defaae58ef6aecc778e8f78da12c356e1c44888f80aeb06"
+    },
+    {
+      "path": "XZY修改report版/Lunar_Colony_Report_With_Comments (1).docx",
+      "bytes": 1526211,
+      "sha256": "411057713df8376a6f4d5759ec9787535186c2fb322754e162411827b701539d"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/00_先读.md",
+      "bytes": 7494,
+      "sha256": "1cdfab56c20b30a91b939abcc6407fbadc972b4566b0c72d884ef730c7d2760d"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/evidence_chain/P2_技术复核.json",
+      "bytes": 1290,
+      "sha256": "9da662943eec939eac478048dbef67e9bed8fff079324e027bd968b2374264ce"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/evidence_chain/P2_补充分析复核.json",
+      "bytes": 899,
+      "sha256": "554ae51773472492050a4b524ff0794406eacd02ae176dd610ac510f2bc3c348"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/figures/process_q3_water_preposition.png",
+      "bytes": 96734,
+      "sha256": "703b2b73fb824dce0eff045100df648c8d75fccdb5a07b4be29db595205aac2f"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/figures/process_q3_water_preposition.svg",
+      "bytes": 13220,
+      "sha256": "006518cb654502d8e1df93967be74f2632951f56b86f3fa77bbc86a6e213623e"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/figures/raw_q2_declared_fault_budgets.png",
+      "bytes": 70592,
+      "sha256": "6189806aad8fadf0101348c926e1139276796580ce7ceb62dcd2dde4cbc0ddeb"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/figures/raw_q2_declared_fault_budgets.svg",
+      "bytes": 9296,
+      "sha256": "395472059e909a700aaad2edac91e60f92306b4756e8d8d46cb7f866b1d52ba1"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/figures/result_q1_construction_bounds.png",
+      "bytes": 82785,
+      "sha256": "c3aada1d2db42768d0c0105e9adff716185029737b6659c4de88c1cefc410b4e"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/figures/result_q1_construction_bounds.svg",
+      "bytes": 11612,
+      "sha256": "40c1ebb1b86d09666b72b56399d14ec1faac19313c1b476a67a66eaabc892159"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/figures/result_q4_emissions_budget_frontier.png",
+      "bytes": 98442,
+      "sha256": "f4928b6e8e342e229b12c7f39a52285ec1242758ce7071cf459de3cb3a25fef9"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/figures/result_q4_emissions_budget_frontier.svg",
+      "bytes": 332093,
+      "sha256": "c98e522da81ff937fac6866f2295b8e3dba29bbca43c66a26ffe9e54772d8f6c"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/figures/result_q5_habitation_budget_frontier.png",
+      "bytes": 106555,
+      "sha256": "769a8c88d3ea6f76a06aee2e029b4a9271c9c6c460e1b2d777eb55018900c817"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/figures/result_q5_habitation_budget_frontier.svg",
+      "bytes": 332727,
+      "sha256": "a56082e72338ffa437303d484683cad589f41eca833f621d545d7e1e11176f84"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/archive_comparison.json",
+      "bytes": 4610,
+      "sha256": "42ff8b74477adb9b494bd017fb182334e0bcee54102b9fd1c822f1253c0d4fe9"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/independent_v9.json",
+      "bytes": 3660,
+      "sha256": "d7f6d97669947eefefc67448cd0451766cab529314871d0592e04d5c3f5da90d"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/revision_table_comparison.json",
+      "bytes": 1752,
+      "sha256": "70dec69fbb528dd35029c59b01da144e9125bcbd98152cf7bafadedd804e9065"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/run_record.json",
+      "bytes": 3611,
+      "sha256": "33b36d34fb14593b9584b6f13b2448f01b05f940d1234b7fcf5af55a6df541fe"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/supplemental/high_carbon_grid.csv",
+      "bytes": 633,
+      "sha256": "4ed55e7bdc99c217ac022054c26b06d0ccdc648fc5f9d530f82bc5fce1f47cc6"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/supplemental/low_carbon_grid.csv",
+      "bytes": 755,
+      "sha256": "351aef7d4f98bedcbbcf068acbbc8304983e74b694d7eaa52fd2fc99eb42c83f"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/supplemental/q2_fault_attribution.csv",
+      "bytes": 4187,
+      "sha256": "a178aa9cba4904e9793df2f5af1acfbfb6065815443107dba06b7223806f50db"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/supplemental/q4_q5_joint_screening.csv",
+      "bytes": 13377,
+      "sha256": "4f4f1361f8c8f7911daaafb8ef545016fe6d72bf8731981d2db812ab257f0a7c"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/supplemental/q4_q5_joint_screening_custom.csv",
+      "bytes": 867,
+      "sha256": "f5e239f4635c2adc81afb4efa75f280dc4f3551e659d2e253676e35239c79a40"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/supplemental/verification.json",
+      "bytes": 496,
+      "sha256": "442cbb335102a836b2e97f77598d3a9fbf333719877b3689cbfb3108cfb0f7d1"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/supplemental/复现清单.json",
+      "bytes": 5563,
+      "sha256": "65d4028fe263fbbcd0c27a8bf2f273c3f82833f8908cc42dc6f4b614f393d0c4"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/复现清单.json",
+      "bytes": 17426,
+      "sha256": "8d9dde036d2f2a93ec4a3af25031fdbf2fa0ba26c988fe8953a0b78f627809fb"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/results/论文组结果表.csv",
+      "bytes": 16610,
+      "sha256": "cc2964129a31bf9dfede9e5beba3202528ddc6bdbf25423e9aba28e5a7571778"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/00_运行说明.md",
+      "bytes": 1875,
+      "sha256": "6a305f216609a02373fedf9328d08cb80f923373245c267274e948c8159cfe3d"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/construction_v9.py",
+      "bytes": 25209,
+      "sha256": "410e75baf3b707c1bdc9ee987ea481193aa261e8a3855d8f68e56f3b1327dd3e"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/cost_environment_v9.py",
+      "bytes": 16614,
+      "sha256": "9004b4b28f0296e30af7ca6689ec58a39ff65b12d28780748b95ec65511b1e68"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/fault_attribution_v9.py",
+      "bytes": 5566,
+      "sha256": "d48fcdeef5d0a97eb4cd85e8b70185787bbae09db142dafdb4c11b6c2d119aa8"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/_qa/process_q3_water_preposition_grayscale.png",
+      "bytes": 96579,
+      "sha256": "5085ddee5c763173063f62e9d9d655c80aab88ecae43d24c3e27d7c6a647bcb9"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/_qa/raw_q2_declared_fault_budgets_grayscale.png",
+      "bytes": 70418,
+      "sha256": "4a605cdd5ac1fbe2582245439f7d5bd78055394181fa3bc8316325f75b37703d"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/_qa/result_q1_construction_bounds_grayscale.png",
+      "bytes": 82093,
+      "sha256": "b867301f0d15f188c17d3b587806b0f8d360d64ffe4e011f61515c4db44ef9fa"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/_qa/result_q4_emissions_budget_frontier_grayscale.png",
+      "bytes": 96311,
+      "sha256": "58cc5570cc2cc63352d448db76d5ef7e1f6a7945fd6db0642f099a85b895108b"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/_qa/result_q5_habitation_budget_frontier_grayscale.png",
+      "bytes": 104568,
+      "sha256": "c0fb4f19864cbfd5b46592b0d26a6738b50db9d4951367d5a996fa2bf094e41a"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/process_q3_water_preposition.png",
+      "bytes": 96734,
+      "sha256": "703b2b73fb824dce0eff045100df648c8d75fccdb5a07b4be29db595205aac2f"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/process_q3_water_preposition.svg",
+      "bytes": 13220,
+      "sha256": "006518cb654502d8e1df93967be74f2632951f56b86f3fa77bbc86a6e213623e"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/raw_q2_declared_fault_budgets.png",
+      "bytes": 70592,
+      "sha256": "6189806aad8fadf0101348c926e1139276796580ce7ceb62dcd2dde4cbc0ddeb"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/raw_q2_declared_fault_budgets.svg",
+      "bytes": 9296,
+      "sha256": "395472059e909a700aaad2edac91e60f92306b4756e8d8d46cb7f866b1d52ba1"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/result_q1_construction_bounds.png",
+      "bytes": 82785,
+      "sha256": "c3aada1d2db42768d0c0105e9adff716185029737b6659c4de88c1cefc410b4e"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/result_q1_construction_bounds.svg",
+      "bytes": 11612,
+      "sha256": "40c1ebb1b86d09666b72b56399d14ec1faac19313c1b476a67a66eaabc892159"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/result_q4_emissions_budget_frontier.png",
+      "bytes": 98442,
+      "sha256": "f4928b6e8e342e229b12c7f39a52285ec1242758ce7071cf459de3cb3a25fef9"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/result_q4_emissions_budget_frontier.svg",
+      "bytes": 332093,
+      "sha256": "c98e522da81ff937fac6866f2295b8e3dba29bbca43c66a26ffe9e54772d8f6c"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/result_q5_habitation_budget_frontier.png",
+      "bytes": 106555,
+      "sha256": "769a8c88d3ea6f76a06aee2e029b4a9271c9c6c460e1b2d777eb55018900c817"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/figures/result_q5_habitation_budget_frontier.svg",
+      "bytes": 332727,
+      "sha256": "a56082e72338ffa437303d484683cad589f41eca833f621d545d7e1e11176f84"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/joint_screening_v9.py",
+      "bytes": 5724,
+      "sha256": "326d77a82bdffd89c10308dcd039cf1f21d959b0d9701d4746445e42c5c5dfbc"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/joint_v9.py",
+      "bytes": 30046,
+      "sha256": "3d21d64b393a9114155dafdd4400973e5f7ffc78ac40e00c26a4c19eb59f125b"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/phase_audit_v9.py",
+      "bytes": 18258,
+      "sha256": "3cf3d299c310d54eb93b939f8a088c8b7326c73a2c17ef77d6837b645f3e1378"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/physics_v9.py",
+      "bytes": 18611,
+      "sha256": "470667e401a345caa0f34bac886a71293f807944b5ee1575f3bc6b9eaef390a8"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/plot_handoff.py",
+      "bytes": 7071,
+      "sha256": "a48347fe02ddf72ef85d1c5fea49c41dbb83aa71774f87ba91b192e93a648e7d"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/programming_handoff.py",
+      "bytes": 14748,
+      "sha256": "c4d5fe90389ccd89021843ab068fb7b79785407cc02bc73f1f917351f1f8c012"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/reference/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/reference/physics_v8.py",
+      "bytes": 23610,
+      "sha256": "255302ad87740b5111067682c203f576c657e2e92a734afa7a44b67dcd1bda22"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/reference/water_v8.py",
+      "bytes": 29436,
+      "sha256": "6f35029a00c039499c77389fd7ec57b0edb72ba0312e7c023ccfabd7812c54f6"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/registry_v9.py",
+      "bytes": 1782,
+      "sha256": "5148133225c40e5bb15996878872c3ccf46060ed38a8071e933747aae7142f7d"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/requirements.txt",
+      "bytes": 42,
+      "sha256": "33b47fd69757a483f386efd17afbd8daef346ebfd18c32116c7ecd78fb440e56"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/run_v9.py",
+      "bytes": 3292,
+      "sha256": "38da8bdd6d051798e639a8a0ae6ed9f4cf4a06f2228dbf3acd7b4d3ed575cc93"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/sensitivity_v9.py",
+      "bytes": 13244,
+      "sha256": "869cc13d74bb7996b652f729f0709f22a88c01884626df159239ef7d50de6e9d"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/share_lp_check_v9.py",
+      "bytes": 7258,
+      "sha256": "f2947af63ba5986a3402b4ac3f3afb6d5b3e0feb8feba7d42dc171555241c91f"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/utils/plot_style.py",
+      "bytes": 17654,
+      "sha256": "e9fa501fe72ff89b913e1f777e0b5925a118b95b9d324288c59e906f27592b9a"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/utils/supplemental_io.py",
+      "bytes": 1576,
+      "sha256": "5f417350ca3d9e86cc7c8893ec1347194783ed256558920d42ab29b423d70433"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/verify_v9.py",
+      "bytes": 38142,
+      "sha256": "0b7b3dc34b345300b5d52afafe779ecb43035cb68e056ff73c53a2e95f50d99f"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/复跑程序/water_v9.py",
+      "bytes": 30444,
+      "sha256": "f8d99cdff9ae55e77e508190b069502929907e6e570e6ed0929f167e6bae22a2"
+    },
+    {
+      "path": "月球基地_编程组交付包_修订版/报告核心代码摘录.md",
+      "bytes": 7475,
+      "sha256": "8147df15a736d6d071c53b288a09bb713858635603b0e407937b8099a338d4b8"
+    }
+  ]
+}

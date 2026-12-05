@@ -1,0 +1,189 @@
+{
+  "parent": "review\\20261129_205900_report_plus\\Lunar_Colony_Report_Plus.docx",
+  "parent_sha256": "f7a3b8e9111ce51a8ee7fc8049a647b10a6df799dd54817875e3f8fdd9c02207",
+  "output": "review\\20261205_report_pro\\Lunar_Colony_Report_pro.docx",
+  "output_sha256": "810bb05f185922c1bec3105c848f0adf2563369057fb4e22660d8af5d60df971",
+  "edited_package_parts": [
+    "word/document.xml",
+    "docProps/core.xml"
+  ],
+  "changes": [
+    {
+      "location": "P009",
+      "decision": "D4 water scope",
+      "old": "first-year water inventories",
+      "new": "first-year domestic and medical water inventories"
+    },
+    {
+      "location": "P010",
+      "decision": "D2 confirmed capacity; D3/D4 conditional, architecture-specific abstract",
+      "old": "Under the adopted three-harbour capacity scenario, the smallest ideal construction bounds are 320.12 years for rockets, 893.76 years for the elevator chain and 235.77 years for a selected mixed route. At a fixed 30% elevator share, declared faults increase the construction bound by 42.07 years, or 15.68%. The planning water demand is 1,154.4 tonnes/day. A certified 98% recycling design starts with 21,654.4 tonnes of usable water, compared with 422,356 tonnes for full-year pre-storage, while requiring treatment, power and reliable replenishment.",
+      "new": "For the confirmed three-harbour capacity basis, the smallest ideal construction bounds are 320.12 years for rockets, 893.76 years for the elevator chain and 235.77 years for a selected mixed route. At a fixed 30% elevator share, declared faults increase the construction bound by 42.07 years, or 15.68%. Baseline domestic and medical demand is 1,154.4 tonnes/day. Under the ready-service and operating assumptions, the 98% E recycling design starts with 21,654.4 tonnes of usable water, compared with 422,356 tonnes for full-year pre-storage, while requiring treatment, power and reliable replenishment."
+    },
+    {
+      "location": "P011",
+      "decision": "D2 remove unresolved capacity; D3/D4 abstract conditions",
+      "old": "The capacity interpretation, external ready services and constant future technology remain explicit scenario conditions.",
+      "new": "Ready services, design demand and equipment performance, and constant future technology remain explicit scenario conditions."
+    },
+    {
+      "location": "P041",
+      "decision": "D2 user-confirmed interpretation; no parameter change",
+      "old": "The problem’s singular 179,000 t/year wording leaves per-harbour versus system-wide capacity unresolved. The existing per-harbour interpretation is retained as a scenario, without claiming official clarification or increasing its capacity. The 100 Mt target excludes water processors, tanks and incremental power hardware; these are separately delivered and charged.",
+      "new": "The confirmed capacity basis is three harbours, each with 179,000 t/year of gross lift; numerical capacity inputs are unchanged. The 100 Mt target excludes water processors, tanks and incremental power hardware; these are separately delivered and charged."
+    },
+    {
+      "location": "P045",
+      "decision": "D3 ready services compatible with outages, phase timing and tails",
+      "old": "Rolling fault events may coincide or be correlated. Water covers 365 days of domestic and medical use; agriculture, industry and additional cooling are excluded. Treatment, recovery and isolation are engineering conditions. Apex storage and robotic lunar receivers must be contractually ready before first cargo, but their providers’ deployment mass and time remain outside the ledger.",
+      "new": "Rolling fault events may coincide or be correlated. Under the exogenous ready-service assumption, apex storage and robotic lunar receivers are commissioned before first required use, including phase-specific additions, and meet the model’s capacities and service rules within the stated outage allowances throughout applicable service periods and tails. Provider deployment and renewal mass flows and lead times remain outside the cargo ledger; reservation and upkeep charges remain budgeted. Construction and water-quantity certificates require this assumption and the stated operating conditions."
+    },
+    {
+      "location": "P082",
+      "decision": "D3 budget provisions do not demonstrate physical feasibility",
+      "old": "Appendix C states the coefficients and item boundaries.",
+      "new": "Scenario-based upkeep and service-renewal coefficients procure ready services, without validating provider logistics or hardware life. Appendix C states the coefficients and item boundaries."
+    },
+    {
+      "location": "P108",
+      "decision": "D4 input identity, planning allowance and explicit demand exclusions",
+      "old": "The demand scenario assigns 962 t/day plus a 20% margin, giving G = 1,154.4 t/day and 421,356 t of gross annual service.",
+      "new": "The stipulated domestic and medical baseline uses 9.62 kg/person/day for 100,000 people, or 962 t/day, plus a 20% planning allowance: G = 1,154.4 t/day and 421,356 t/year. The itemized source of 9.62 is not independently verified; the allowance is neither NASA guidance nor a calibrated safety factor. Agriculture, industry and additional cooling are excluded, so this is not total colony water demand."
+    },
+    {
+      "location": "P112",
+      "decision": "D4 processor ratings and exact architecture; retain all results",
+      "old": "The 98% E design reduces initial usable water",
+      "new": "Assuming design ratings of 25 t/day recovered water, 20 t dry mass and 100 kW per processor, the 98% E every-two-day design reduces initial usable water"
+    },
+    {
+      "location": "P113",
+      "decision": "D4 distinguish quantity guarantee from external engineering validity",
+      "old": "quantity certification does not establish water quality or long-term biological performance.",
+      "new": "the quantity certificate assumes effective isolation, timely repair and no additional raw-water quality loss while waiting. It does not validate water quality, equipment ratings or long-term biological performance."
+    },
+    {
+      "location": "P120",
+      "decision": "D4 no claim of all colony water coverage",
+      "old": "These increments answer Q3 without confusing construction completion, preparation and habitation.",
+      "new": "These increments address Q3’s domestic and medical baseline, distinguishing construction completion, preparation and habitation."
+    },
+    {
+      "location": "P146",
+      "decision": "D5 distinguish lookup IDs from certificate hashes",
+      "old": "Policy hashes are run-specific keys and are not used to join different batches.",
+      "new": "Policy IDs are batch-scoped lookup keys, not complete cross-run identities; registry content hashes retain strict integrity checks."
+    },
+    {
+      "location": "P148",
+      "decision": "D5 one-factor scope",
+      "old": "The engineering study contains 19 declared input points on a common coarse decision family:",
+      "new": "The engineering study contains 19 one-factor input points on a common coarse decision family:"
+    },
+    {
+      "location": "P148",
+      "decision": "D4/D5 distinguish redesign from fixed-configuration stress testing",
+      "old": "Each point reselects a policy; it is not a fixed-policy derivative or a confidence interval.",
+      "new": "Each point reconfigures and reselects policies; it does not test spare capacity of the unchanged baseline, estimate failure probabilities or provide a confidence interval."
+    },
+    {
+      "location": "P152",
+      "decision": "D4 reuse existing tests only; D5 thresholds, interactions and reselection scope",
+      "old": "At a 250,000 t apex-storage limit, the central minimum switches from all-E to all-R construction in this coarse family. At a 4,000 kW water-plant limit, the selected design becomes full-year pre-storage. These are changes in the feasible architecture, rather than small continuous cost penalties. The tested values locate examples of switching; they do not identify an exact universal threshold between grid points. The seven one-factor fault removals in Section 4.2 hold or reselect shares explicitly, whereas the grid comparison in Section 4.5 changes coefficients on the same physical catalogue.",
+      "new": "At a 250,000 t apex-storage limit, the central minimum changes from all-E to all-R construction in this coarse family. At a 4,000 kW water-plant limit, full-year pre-storage is selected. These are tested settings, not universal critical values; exact switching locations and uniqueness are not established. The points report feasibility, resource needs and selected policies, without establishing robustness to untested combinations of design parameters. No new fixed-design or joint demand–power stress experiment is claimed. Section 4.2 separately holds or reselects shares for fault removals; Section 4.5 changes coefficients on the same physical catalogue."
+    },
+    {
+      "location": "P157",
+      "decision": "D2 no unresolved capacity; D3 service verification precedes action",
+      "old": "the adopted lift-capacity interpretation, the balanced opportunity calendars, ready-service ratings and the stated fault supports",
+      "new": "the balanced opportunity calendars, contracted commissioning dates, phase-specific ready-service capacities, outage limits, continuity and renewal arrangements, and the stated fault supports"
+    },
+    {
+      "location": "P160",
+      "decision": "D3 ageing versus modeled hull loss/spares; D4 conditional quantity scope",
+      "old": "Three limitations control implementation. First, simplified trajectories and scenario propulsion do not certify three-dimensional transfer windows, finite-thrust performance, structural feasibility or nuclear safety. Second, externally ready storage and receivers and long-term upkeep are prerequisites whose deployment and renewal logistics remain outside the cargo closure. The century-scale results cannot demonstrate that a particular hull survives that span. Third, no measured future demand, price or failure distribution calibrates the scenarios. Water quantity is protected only within the stated supports; quality, cross-compartment contamination and unbounded disruptions require separate evidence.",
+      "new": "Three limitations control implementation. First, simplified trajectories and scenario propulsion do not certify three-dimensional transfer windows, finite-thrust performance, structural feasibility or nuclear safety. Second, ready-service deployment and renewal logistics remain outside cargo closure. Fault-related hull losses and spares are modeled, but sustained hull availability and ageing-related renewal remain unvalidated assumptions; upkeep proves neither individual hull life nor a closed replacement supply chain. Third, future demand, prices and failures lack empirical calibration. Domestic and medical water-quantity certificates require the stated demand, equipment, power, isolation, repair and transport conditions; quality, spreading contamination and unbounded disruptions require separate evidence."
+    },
+    {
+      "location": "P161",
+      "decision": "D2 capacity confirmed; D5 preserve joint-fault proofs while limiting design interactions",
+      "old": "The finite catalogue omits other schedules, trajectories, recovery rates and architectures. Its lowest budget and shortest sufficient bound are conditional catalogue results. Engineering sensitivities cover specified one-factor points, not arbitrary interactions, and the per-harbour capacity ambiguity has not been officially resolved. Cost coefficients exclude financing, learning, inflation and technological change; emissions omit substantial lifecycle and non-CO₂ effects. These limitations affect implementation and ranking, while leaving the reported within-scenario arithmetic reproducible.",
+      "new": "The finite catalogue omits other schedules, trajectories, recovery rates and architectures. Its lowest budget and shortest sufficient bound are conditional catalogue results. One-factor sensitivities establish neither exact switching thresholds nor untested design-parameter interactions; the declared joint-fault guarantees remain within their original supports. Cost coefficients exclude financing, learning, inflation and technological change; emissions omit substantial lifecycle and non-CO₂ effects. These limitations affect implementation and ranking, while leaving the reported within-scenario arithmetic reproducible."
+    },
+    {
+      "location": "P163",
+      "decision": "D3/D4 conditional, scope-specific conclusion; all numbers retained",
+      "old": "Parallel mixed transport gives the smallest evaluated ideal construction bound, 235.77 years, versus 320.12 for R and 893.76 for E. At fixed 30% E, faults increase the bound by 15.68%. A 98% recycling design starts with 21,654.4 t of usable water but requires treatment, power, protected storage and replenishment.",
+      "new": "Conditional on ready services and the stated operating assumptions, parallel mixed transport gives the smallest evaluated ideal construction bound, 235.77 years, versus 320.12 for R and 893.76 for E. At fixed 30% E, faults increase the bound by 15.68%. The 98% E recycling design starts with 21,654.4 t of usable domestic and medical water; its quantity certificate requires the assumed treatment, power, isolation, repair and replenishment conditions."
+    },
+    {
+      "location": "P170",
+      "decision": "D2 confirmed capacity in Letter",
+      "old": "Confirm capacity before committing to a route. Under the adopted three-harbour scenario, even a generous nominal-capacity calculation moves just 42.475 million tonnes in 50 years, below the required 100 million. A decades-scale deadline therefore requires a separately costed capacity-expansion or reduced-material study.",
+      "new": "Use the confirmed capacity basis when choosing a route: three harbours at 179,000 tonnes/year each. Even a generous nominal-capacity calculation moves just 42.475 million tonnes in 50 years, below the required 100 million. A decades-scale deadline therefore requires a separately costed capacity-expansion or reduced-material study."
+    },
+    {
+      "location": "P172",
+      "decision": "D4 Letter water scope and engineering prerequisites",
+      "old": "Evaluate 98% recycling after verifying treatment, power, compartment isolation and replenishment.",
+      "new": "For domestic and medical water, evaluate 98% recycling after verifying treatment, power, compartment isolation, repair and replenishment."
+    },
+    {
+      "location": "P173",
+      "decision": "D2 remove unresolved capacity; D3 actionable ready-service conditions",
+      "old": "Clarify lift capacity and verify contracted storage and receiving readiness, then choose the least-budget qualifying policy.",
+      "new": "Before adopting the schedule, verify contracted storage and receiving commissioning dates, phase capacities, outage limits, continuity and renewal arrangements; then choose the least-budget qualifying policy."
+    },
+    {
+      "location": "P190",
+      "decision": "D3 sufficient upper bound, not exact or globally shortest schedule",
+      "old": "The resulting certificate is conditional on the ready-service contracts of Section 2.2.",
+      "new": "The sufficient completion-time certificate is conditional on Section 2.2’s ready-service assumption and the stated operating scenarios."
+    },
+    {
+      "location": "P208",
+      "decision": "D3 distinguish accounting provisions from physical closure",
+      "old": "Warehouse and receiving prices reserve ready services and do not close their providers’ deployment mass and time.",
+      "new": "Capacity-reservation and upkeep/service-renewal charges procure ready services. They do not explicitly model or demonstrate provider deployment, maintenance or replacement logistics, nor validate hardware service life."
+    },
+    {
+      "location": "P219",
+      "decision": "D5 distinct hash purposes, deterministic content integrity",
+      "old": "Hashes identify the exact batch rather than a globally stable policy identifier.",
+      "new": "File hashes freeze exact artifacts. Policy IDs identify selected choice fields, not all inputs; identical IDs alone do not establish cross-run equivalence. Registry content hashes separately verify certificate integrity."
+    },
+    {
+      "location": "Table1 row3 col2",
+      "decision": "D2 input identity",
+      "old": "Adopted per-harbour scenario",
+      "new": "Confirmed per-harbour basis"
+    },
+    {
+      "location": "Table1 row7 col1",
+      "decision": "D4 demand inputs in existing input table",
+      "old": "1,154.4 t/day; 0.828944",
+      "new": "9.62 kg/person/day × 1.20; 1,154.4 t/day; 0.828944"
+    },
+    {
+      "location": "Table1 row7 col2",
+      "decision": "D4 input evidence identity, not empirical calibration",
+      "old": "Demand and usable-water scenarios",
+      "new": "Stipulated demand; 20% planning allowance; source unverified; packing scenario"
+    },
+    {
+      "location": "Appendix D, after P228",
+      "decision": "D5 six-step cross-run comparison checklist",
+      "old": "",
+      "new": "Future rerun checklist: (1) freeze execution time, source version, input-file hashes and environment; (2) match full mission, construction and water inputs, fault supports, power/storage caps, coefficient cases and candidate domains; (3) align policy content, including mode, shares, water architecture, preparation and packing choices, rather than IDs alone; (4) compare full parameter contents and retain exact registry integrity checks—the C/W fingerprint excludes the separately applied power/storage caps; (5) compare categories and integer counts exactly and floating outputs within predefined, unit-appropriate tolerances; (6) report unexplained differences without altering results or promising cross-platform byte identity. These are future comparison rules, not newly executed experiments."
+    }
+  ],
+  "scope": "Authorized D2-D5 manuscript clarification only. No model, source input, result, figure, equation, or new numerical experiment changed. D4 reuses existing sensitivity cases; proposed new stress cases remain unexecuted.",
+  "initial_candidate_sha256": "6cc02fc8b55254c049f904cee65e3c5032fd1274bd345f6a54b6c7d99fa8f333",
+  "toc_cache_changes": [
+    {
+      "title": "7 Conclusion",
+      "before": "23",
+      "after": "24"
+    }
+  ]
+}

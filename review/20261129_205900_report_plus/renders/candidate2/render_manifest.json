@@ -1,0 +1,171 @@
+{
+  "docx_sha256": "cce30d16cd3e57e2c350b8822a723a261ffcacede583d688bd9b028cff5adc0c",
+  "pdf_sha256": "9dd03e45f3721ef3994a70cf6731be39c82d1f66fb52c2909e0f94dc8775c1b4",
+  "host_renderer": "C:\\Users\\HUAWEI\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1123.11515\\skills\\documents\\render_docx.py",
+  "host_renderer_sha256": "8b48b8f05f30cc6c7b5a7bd8e18e7ea93a61aec1ea601026a3358b2105f0903a",
+  "adapter": "Word16 PDF -> original render_docx.py rasterize -> bundled Poppler",
+  "dpi": 150,
+  "pages": 40,
+  "images": [
+    {
+      "path": "renders/candidate2/page-1.png",
+      "sha256": "3f6f1f3b8652f7a03ded5633920c3770d6112b155511ec4dd470ee55e0e687be"
+    },
+    {
+      "path": "renders/candidate2/page-2.png",
+      "sha256": "d2fd702a552cf4ad3776d3f5cc41ba6fa0e76edb0f3f680a86867b8f0a2ec412"
+    },
+    {
+      "path": "renders/candidate2/page-3.png",
+      "sha256": "ada2e84c0600f769411395ce5642e9ebe99fcee36a9dc0b699494a60c031b731"
+    },
+    {
+      "path": "renders/candidate2/page-4.png",
+      "sha256": "ca76065e4ec8057bb620cb1d99eb1620637ff1c3c40a8cc4e3cacdaa6c11d287"
+    },
+    {
+      "path": "renders/candidate2/page-5.png",
+      "sha256": "12113f87f0fdada81c9b24a98550f33a4cbc4d8db624b1a40809be803277b7c9"
+    },
+    {
+      "path": "renders/candidate2/page-6.png",
+      "sha256": "a83b1360951355ff1a3d00bbf8b8ba00c5d36d4cd93b36cad32004ba922e462a"
+    },
+    {
+      "path": "renders/candidate2/page-7.png",
+      "sha256": "b91865068e1207dca56d0679af9b74cdfbcc94359121015526af10db69d79060"
+    },
+    {
+      "path": "renders/candidate2/page-8.png",
+      "sha256": "c9f4065c232f32d77cedbd24ae68a5fde86d4777fee82dd5bf2cdb297fd3bc00"
+    },
+    {
+      "path": "renders/candidate2/page-9.png",
+      "sha256": "0787e6c6c32628a86528f4fcaed06286c550dad447ce57835a3e3240746d999f"
+    },
+    {
+      "path": "renders/candidate2/page-10.png",
+      "sha256": "bb483b2aa6331530de8e9eed57f05517a5df4ec1f2fa8e61bdea1ccd7bf0cdc2"
+    },
+    {
+      "path": "renders/candidate2/page-11.png",
+      "sha256": "908412c462a81863a7b93a197b4893170cc4bb888ed6c6ae225ec7399061f34d"
+    },
+    {
+      "path": "renders/candidate2/page-12.png",
+      "sha256": "8342c6a9cb87af9cfa918c796cdd8ce25acce1eb182038194c5edf3dec3d9ecb"
+    },
+    {
+      "path": "renders/candidate2/page-13.png",
+      "sha256": "4bc9d1a21a3995c20e092675e92953dd233d8bbb37ff764c917799aea2ac9bfa"
+    },
+    {
+      "path": "renders/candidate2/page-14.png",
+      "sha256": "d796a8cac896931d9ed4daf7013939a33d449c2f1df93c17c4e92bdf53085e01"
+    },
+    {
+      "path": "renders/candidate2/page-15.png",
+      "sha256": "a47f716bd7a041f5d5c1f41789c3dad103ddfbb5d2fe57a1a55bc9e34fb4c5a5"
+    },
+    {
+      "path": "renders/candidate2/page-16.png",
+      "sha256": "0409542025dd1a59b287c694a239e552a446096df66fd3ce8cac2a0e8f11e05d"
+    },
+    {
+      "path": "renders/candidate2/page-17.png",
+      "sha256": "fe9b1b8a4689334605bd7554a1cf8835e8ceccf7690c675527d6bcfaf0cf3fbb"
+    },
+    {
+      "path": "renders/candidate2/page-18.png",
+      "sha256": "0ab6abb194625a6c637a8ab898f531e82043df785c4881d3f4d5e0b884922656"
+    },
+    {
+      "path": "renders/candidate2/page-19.png",
+      "sha256": "42ed275c463270f030118793b0e30e12dd4a549c5185a3aa8dfe52e7d9236982"
+    },
+    {
+      "path": "renders/candidate2/page-20.png",
+      "sha256": "50f57ad7ce29d21a74a00d0f093ffa642047a88dac99e8b47acea8ae7721caf0"
+    },
+    {
+      "path": "renders/candidate2/page-21.png",
+      "sha256": "2d317053818d297553948dec588f2780ae68881fb442b2a789a861a617e48b77"
+    },
+    {
+      "path": "renders/candidate2/page-22.png",
+      "sha256": "e3109f2013e4a543eb6fea7d83ea780e0080f661d1b0b6af5cc08caf5cd45c77"
+    },
+    {
+      "path": "renders/candidate2/page-23.png",
+      "sha256": "184aa56646a61c52c19b0321f3d69967681e87c1baa8e52d6b6e50c5b1879fc6"
+    },
+    {
+      "path": "renders/candidate2/page-24.png",
+      "sha256": "a771cc7647e52666c00561a6b8f89d56f868845c505f2fda8b4a73e35cc6fc49"
+    },
+    {
+      "path": "renders/candidate2/page-25.png",
+      "sha256": "65ff78fe70587cf4ac73b9f440a2de03e9e302ac780563e22f617984735fb39c"
+    },
+    {
+      "path": "renders/candidate2/page-26.png",
+      "sha256": "59080a27be0a34a33168fd5fa058c5c4e306c3bdff7563f0935cf5a48bfc399e"
+    },
+    {
+      "path": "renders/candidate2/page-27.png",
+      "sha256": "7f7f4b278d57dfa7b26953965324100c379a2b82b026b0fdf609b7d55736f754"
+    },
+    {
+      "path": "renders/candidate2/page-28.png",
+      "sha256": "7461d156e123dfd9d050d49db9c62a3a813318a02b56011bbdea15663fe185c5"
+    },
+    {
+      "path": "renders/candidate2/page-29.png",
+      "sha256": "dff83fbbdea3e362e358cd9dd6369e20c16ccb7e87cad19b8a5161e4e7f52715"
+    },
+    {
+      "path": "renders/candidate2/page-30.png",
+      "sha256": "c09b0cc9a59a6d5487b6da4b46c85d8f709ca68d80bb36795c3bfa06a1707156"
+    },
+    {
+      "path": "renders/candidate2/page-31.png",
+      "sha256": "0b3400327ae12520c09de0a196e5e452c8fe57f1af31c3fd95ad0b904d85f0cc"
+    },
+    {
+      "path": "renders/candidate2/page-32.png",
+      "sha256": "85a413d1b79d033d6cecf1de1210d3ef3956d8ebdea4db7a78eca88c0a0e98c3"
+    },
+    {
+      "path": "renders/candidate2/page-33.png",
+      "sha256": "3a16470e9f2065c6abb5489917c26809846796cd9d1b2c3df1706f4526fdfc08"
+    },
+    {
+      "path": "renders/candidate2/page-34.png",
+      "sha256": "140fc096dc840d4c9d86b9fe30345c4df18cc6b968157842647827e140ffcae6"
+    },
+    {
+      "path": "renders/candidate2/page-35.png",
+      "sha256": "6185f77e7a44215aa225ad90e3912bb6edbccac229a610cb6ca5f76121b43d18"
+    },
+    {
+      "path": "renders/candidate2/page-36.png",
+      "sha256": "1506eaac392b44a35b5390e59afa6bad79dd221d29cb726d0235b1f49fbe735c"
+    },
+    {
+      "path": "renders/candidate2/page-37.png",
+      "sha256": "6e1407ecebf9f2b82d8c52adfeccff61375a3debd3ff91b920f1d7e4bac39fba"
+    },
+    {
+      "path": "renders/candidate2/page-38.png",
+      "sha256": "17a049ff3e8ec34041f2d14dd2cb8dd7aa110cfc9b0e7672844ada9489b64301"
+    },
+    {
+      "path": "renders/candidate2/page-39.png",
+      "sha256": "ca69f26cfa198f9fbbb5c5d2a90c6caa68678460094b7bd15c6c65ba43e7ad83"
+    },
+    {
+      "path": "renders/candidate2/page-40.png",
+      "sha256": "728e65cc0cc123ad58a17ebc38b15108799b3d769522262e72cb82ffcbb63cbf"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "file": "joint_v9.py",
+    "line": 431,
+    "code": "(ROOT/'results').mkdir(exist_ok=True)"
+  },
+  {
+    "file": "joint_v9.py",
+    "line": 432,
+    "code": "(ROOT/'results/joint_v9.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')"
+  },
+  {
+    "file": "joint_v9.py",
+    "line": 434,
+    "code": "with (ROOT/'results/policy_summary_v9.csv').open('w',encoding='utf-8-sig',newline='') as f:"
+  },
+  {
+    "file": "physics_v9.py",
+    "line": 277,
+    "code": "(ROOT/'results').mkdir(exist_ok=True)"
+  },
+  {
+    "file": "physics_v9.py",
+    "line": 278,
+    "code": "(ROOT/'results/physics_v9.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')"
+  },
+  {
+    "file": "physics_v9.py",
+    "line": 280,
+    "code": "with (ROOT/'results/physics_v9_catalogue.csv').open('w',encoding='utf-8-sig',newline='') as f:"
+  },
+  {
+    "file": "programming_handoff.py",
+    "line": 261,
+    "code": "with path.open(\"w\", encoding=\"utf-8-sig\", newline=\"\") as stream:"
+  },
+  {
+    "file": "programming_handoff.py",
+    "line": 278,
+    "code": "(RESULTS / \"archive_comparison.json\").write_text("
+  },
+  {
+    "file": "reference\\physics_v8.py",
+    "line": 372,
+    "code": "out.mkdir(parents=True, exist_ok=True)"
+  },
+  {
+    "file": "reference\\physics_v8.py",
+    "line": 387,
+    "code": "(out / \"physics_v8.json\").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding=\"utf-8\")"
+  },
+  {
+    "file": "reference\\physics_v8.py",
+    "line": 388,
+    "code": "with (out / \"physics_v8_missions.csv\").open(\"w\", newline=\"\", encoding=\"utf-8-sig\") as f:"
+  },
+  {
+    "file": "reference\\water_v8.py",
+    "line": 319,
+    "code": "with path.open('w', newline='', encoding='utf-8-sig') as f:"
+  },
+  {
+    "file": "reference\\water_v8.py",
+    "line": 329,
+    "code": "outdir = ROOT / 'results'; outdir.mkdir(exist_ok=True)"
+  },
+  {
+    "file": "reference\\water_v8.py",
+    "line": 463,
+    "code": "(outdir / 'water_v8.json').write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding='utf-8')"
+  },
+  {
+    "file": "registry_v9.py",
+    "line": 25,
+    "code": "Path(path).write_text(json.dumps(payload,ensure_ascii=False,separators=(',',':')),encoding='utf-8')"
+  },
+  {
+    "file": "run_v9.py",
+    "line": 29,
+    "code": "with path.open('rb') as handle:"
+  },
+  {
+    "file": "run_v9.py",
+    "line": 41,
+    "code": "results.mkdir(exist_ok=True)"
+  },
+  {
+    "file": "run_v9.py",
+    "line": 43,
+    "code": "(results / name).unlink(missing_ok=True)"
+  },
+  {
+    "file": "run_v9.py",
+    "line": 75,
+    "code": "(results / 'run_record.json').write_text("
+  },
+  {
+    "file": "sensitivity_v9.py",
+    "line": 188,
+    "code": "(ROOT/'results').mkdir(exist_ok=True)"
+  },
+  {
+    "file": "sensitivity_v9.py",
+    "line": 189,
+    "code": "(ROOT/'results/sensitivity_v9.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')"
+  },
+  {
+    "file": "sensitivity_v9.py",
+    "line": 192,
+    "code": "with (ROOT/'results/sensitivity_v9.csv').open('w',encoding='utf-8-sig',newline='') as f:"
+  },
+  {
+    "file": "share_lp_check_v9.py",
+    "line": 149,
+    "code": "results.mkdir(exist_ok=True)"
+  },
+  {
+    "file": "share_lp_check_v9.py",
+    "line": 150,
+    "code": "(results / 'share_lp_check_v9.json').write_text("
+  },
+  {
+    "file": "utils\\plot_style.py",
+    "line": 445,
+    "code": "output.parent.mkdir(parents=True, exist_ok=True)"
+  },
+  {
+    "file": "utils\\plot_style.py",
+    "line": 469,
+    "code": "stem.parent.mkdir(parents=True, exist_ok=True)"
+  },
+  {
+    "file": "utils\\plot_style.py",
+    "line": 472,
+    "code": "fig.savefig(svg_path)"
+  },
+  {
+    "file": "utils\\plot_style.py",
+    "line": 473,
+    "code": "fig.savefig(png_path, dpi=dpi)"
+  },
+  {
+    "file": "utils\\supplemental_io.py",
+    "line": 28,
+    "code": "path.parent.mkdir(parents=True, exist_ok=True)"
+  },
+  {
+    "file": "utils\\supplemental_io.py",
+    "line": 40,
+    "code": "temporary.unlink(missing_ok=True)"
+  },
+  {
+    "file": "verify_v9.py",
+    "line": 597,
+    "code": "(ROOT/'results/independent_v9.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')"
+  },
+  {
+    "file": "water_v9.py",
+    "line": 489,
+    "code": "(ROOT/'results').mkdir(exist_ok=True)"
+  },
+  {
+    "file": "water_v9.py",
+    "line": 490,
+    "code": "(ROOT/'results/water_v9.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')"
+  }
+]
